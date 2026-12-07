@@ -1,0 +1,589 @@
+{
+  "version": "1.0",
+  "source": "GEOG 392 data center siting project; US counties (CONUS), IM3 Data Center Atlas v2026.11.02",
+  "models": {
+    "model_any": {
+      "intercept": -3.6498898584317785,
+      "factors": {
+        "ELEC_IND_PRICE_CKWH": {
+          "coef_per_sd": -0.1615906850420681,
+          "us_mean": 2.1383665513616217,
+          "us_sd": 0.2959576093020937
+        },
+        "GRID_GEN_MW_50KM": {
+          "coef_per_sd": 0.3092446225545096,
+          "us_mean": 6.327111939566748,
+          "us_sd": 2.217782686547752
+        },
+        "GRID_HV_PLANTS_50KM": {
+          "coef_per_sd": -0.0895030425571036,
+          "us_mean": 1.0414135038273538,
+          "us_sd": 0.8845968022976474
+        },
+        "GRID_DIST_345KV_KM": {
+          "coef_per_sd": -0.1951135492185389,
+          "us_mean": 3.8181210722414094,
+          "us_sd": 0.8228210913018458
+        },
+        "WATER_STRESS": {
+          "coef_per_sd": 0.0073539820418289,
+          "us_mean": 2.0490508365508364,
+          "us_sd": 1.493959115825459
+        },
+        "WATER_IAV": {
+          "coef_per_sd": -0.0693537912149081,
+          "us_mean": 2.295774453024453,
+          "us_sd": 0.8164632207044316
+        },
+        "WATER_SEV": {
+          "coef_per_sd": -0.1415552157407552,
+          "us_mean": 1.1656650579150578,
+          "us_sd": 0.5364906140817758
+        },
+        "WATER_GW_DECLINE": {
+          "coef_per_sd": 0.1088904061097592,
+          "us_mean": 0.5876737451737452,
+          "us_sd": 0.883004871275067
+        },
+        "WATER_DROUGHT": {
+          "coef_per_sd": -0.1159604389839739,
+          "us_mean": 2.0979877734877737,
+          "us_sd": 0.385149019921874
+        },
+        "FLOOD_RIVERINE": {
+          "coef_per_sd": 0.0358676062103091,
+          "us_mean": 0.9661206563706564,
+          "us_sd": 0.6971643091290451
+        },
+        "FLOOD_COASTAL": {
+          "coef_per_sd": -0.0671648052210531,
+          "us_mean": 0.1482239382239382,
+          "us_sd": 0.5054538068718771
+        },
+        "LAND_AG_VALUE_ACRE": {
+          "coef_per_sd": -0.1847837335964447,
+          "us_mean": 8.394442574836981,
+          "us_sd": 0.7200568123681335
+        },
+        "LAND_FARM_SHARE_PCT": {
+          "coef_per_sd": 0.0670476432246093,
+          "us_mean": 48.28101673101674,
+          "us_sd": 30.164900081171428
+        },
+        "LAND_RES_VALUE_ACRE": {
+          "coef_per_sd": 0.1625449904283474,
+          "us_mean": 11.392056360584244,
+          "us_sd": 0.9494983384709345
+        },
+        "CLIMATE_CDD_ANNUAL": {
+          "coef_per_sd": 0.0422770987231392,
+          "us_mean": 1267.4681467181467,
+          "us_sd": 819.4878485538717
+        },
+        "HAZF_EARTHQUAKE": {
+          "coef_per_sd": -0.0105360678166228,
+          "us_mean": 0.0038397685054653,
+          "us_sd": 0.0126124560306854
+        },
+        "HAZF_HURRICANE": {
+          "coef_per_sd": -0.5135739167390829,
+          "us_mean": 0.0429661982069804,
+          "us_sd": 0.0667311814636205
+        },
+        "HAZF_TORNADO": {
+          "coef_per_sd": -0.0162552458658363,
+          "us_mean": 0.2945332820318635,
+          "us_sd": 0.1921396616167145
+        },
+        "HAZF_WILDFIRE": {
+          "coef_per_sd": -0.0312345918148132,
+          "us_mean": 0.0018662816783173,
+          "us_sd": 0.0031879338769954
+        },
+        "HAZF_HAIL": {
+          "coef_per_sd": 0.0278712778380255,
+          "us_mean": 1.3504426872489783,
+          "us_sd": 0.5728308302682671
+        },
+        "HAZF_ICE_STORM": {
+          "coef_per_sd": -0.0434363793374609,
+          "us_mean": 0.4499009633622757,
+          "us_sd": 0.2928440121306704
+        },
+        "HAZF_HEAT_WAVE": {
+          "coef_per_sd": 0.0237559311723259,
+          "us_mean": 1.6713576803619428,
+          "us_sd": 0.7950051319793351
+        },
+        "HAZF_STRONG_WIND": {
+          "coef_per_sd": 0.0836827815247551,
+          "us_mean": 1.2004384103884238,
+          "us_sd": 0.5650709549354781
+        },
+        "HAZF_LIGHTNING": {
+          "coef_per_sd": -0.0780690033324229,
+          "us_mean": 3.782286468795798,
+          "us_sd": 0.4528921653622534
+        },
+        "POP_DENSITY_SQKM": {
+          "coef_per_sd": 1.886388128658176,
+          "us_mean": 3.0115059901150465,
+          "us_sd": 1.5508193163306083
+        },
+        "POP_GROWTH_2020_23": {
+          "coef_per_sd": -0.0678514864248025,
+          "us_mean": 0.7357689832689832,
+          "us_sd": 3.953375797994737
+        },
+        "RUCC_2023": {
+          "coef_per_sd": -0.0560139372908037,
+          "us_mean": 5.2274774774774775,
+          "us_sd": 2.925950847190508
+        },
+        "EDU_BACHELORS_PCT": {
+          "coef_per_sd": 0.3011169599233923,
+          "us_mean": 24.07567567567568,
+          "us_sd": 10.192992600798648
+        },
+        "UNEMP_RATE_2023": {
+          "coef_per_sd": -0.1500796211665544,
+          "us_mean": 3.5701737451737445,
+          "us_sd": 1.1822617965812818
+        },
+        "MED_HH_INCOME_2022": {
+          "coef_per_sd": 0.050834524747701,
+          "us_mean": 11.023180821753256,
+          "us_sd": 0.2389702644376039
+        },
+        "POP_WITHIN_100KM": {
+          "coef_per_sd": -0.076810972179442,
+          "us_mean": 13.6349844350175,
+          "us_sd": 1.3983741982312894
+        },
+        "TAX_DC_INCENTIVE": {
+          "coef_per_sd": 0.0925010136483724,
+          "us_mean": 0.9015444015444016,
+          "us_sd": 0.2979296789317043
+        },
+        "TAX_NO_SALES_TAX": {
+          "coef_per_sd": 0.1762740323577024,
+          "us_mean": 0.0337837837837837,
+          "us_sd": 0.1806721886097424
+        },
+        "AREA_SQKM": {
+          "coef_per_sd": 1.0426690909439966,
+          "us_mean": 7.442409832829059,
+          "us_sd": 0.8660358525833006
+        },
+        "LAND_RES_MISSING": {
+          "coef_per_sd": -0.0167684599437895,
+          "us_mean": 0.2178249678249678,
+          "us_sd": 0.412767793337876
+        }
+      }
+    },
+    "model_large": {
+      "intercept": -4.570270762354677,
+      "factors": {
+        "ELEC_IND_PRICE_CKWH": {
+          "coef_per_sd": -0.3622335570640578,
+          "us_mean": 2.1383665513616217,
+          "us_sd": 0.2959576093020937
+        },
+        "GRID_GEN_MW_50KM": {
+          "coef_per_sd": 0.4802735994914604,
+          "us_mean": 6.327111939566748,
+          "us_sd": 2.217782686547752
+        },
+        "GRID_HV_PLANTS_50KM": {
+          "coef_per_sd": 0.0275700154737479,
+          "us_mean": 1.0414135038273538,
+          "us_sd": 0.8845968022976474
+        },
+        "GRID_DIST_345KV_KM": {
+          "coef_per_sd": -0.1603668503290639,
+          "us_mean": 3.8181210722414094,
+          "us_sd": 0.8228210913018458
+        },
+        "WATER_STRESS": {
+          "coef_per_sd": 0.1771598744726913,
+          "us_mean": 2.0490508365508364,
+          "us_sd": 1.493959115825459
+        },
+        "WATER_IAV": {
+          "coef_per_sd": -0.1377774090744654,
+          "us_mean": 2.295774453024453,
+          "us_sd": 0.8164632207044316
+        },
+        "WATER_SEV": {
+          "coef_per_sd": -0.0845924766817915,
+          "us_mean": 1.1656650579150578,
+          "us_sd": 0.5364906140817758
+        },
+        "WATER_GW_DECLINE": {
+          "coef_per_sd": -0.0323535722254851,
+          "us_mean": 0.5876737451737452,
+          "us_sd": 0.883004871275067
+        },
+        "WATER_DROUGHT": {
+          "coef_per_sd": -0.0647392654191692,
+          "us_mean": 2.0979877734877737,
+          "us_sd": 0.385149019921874
+        },
+        "FLOOD_RIVERINE": {
+          "coef_per_sd": -0.1485233687427265,
+          "us_mean": 0.9661206563706564,
+          "us_sd": 0.6971643091290451
+        },
+        "FLOOD_COASTAL": {
+          "coef_per_sd": -0.154824600136129,
+          "us_mean": 0.1482239382239382,
+          "us_sd": 0.5054538068718771
+        },
+        "LAND_AG_VALUE_ACRE": {
+          "coef_per_sd": -0.2383398635502609,
+          "us_mean": 8.394442574836981,
+          "us_sd": 0.7200568123681335
+        },
+        "LAND_FARM_SHARE_PCT": {
+          "coef_per_sd": 0.0161576107650178,
+          "us_mean": 48.28101673101674,
+          "us_sd": 30.164900081171428
+        },
+        "LAND_RES_VALUE_ACRE": {
+          "coef_per_sd": 0.0577615709052426,
+          "us_mean": 11.392056360584244,
+          "us_sd": 0.9494983384709345
+        },
+        "CLIMATE_CDD_ANNUAL": {
+          "coef_per_sd": 0.2615455159961682,
+          "us_mean": 1267.4681467181467,
+          "us_sd": 819.4878485538717
+        },
+        "HAZF_EARTHQUAKE": {
+          "coef_per_sd": -0.0390925487767993,
+          "us_mean": 0.0038397685054653,
+          "us_sd": 0.0126124560306854
+        },
+        "HAZF_HURRICANE": {
+          "coef_per_sd": -0.7923676967491221,
+          "us_mean": 0.0429661982069804,
+          "us_sd": 0.0667311814636205
+        },
+        "HAZF_TORNADO": {
+          "coef_per_sd": 0.1481943916319595,
+          "us_mean": 0.2945332820318635,
+          "us_sd": 0.1921396616167145
+        },
+        "HAZF_WILDFIRE": {
+          "coef_per_sd": -0.0408442152331415,
+          "us_mean": 0.0018662816783173,
+          "us_sd": 0.0031879338769954
+        },
+        "HAZF_HAIL": {
+          "coef_per_sd": -0.1457506762999611,
+          "us_mean": 1.3504426872489783,
+          "us_sd": 0.5728308302682671
+        },
+        "HAZF_ICE_STORM": {
+          "coef_per_sd": 0.1336236461410517,
+          "us_mean": 0.4499009633622757,
+          "us_sd": 0.2928440121306704
+        },
+        "HAZF_HEAT_WAVE": {
+          "coef_per_sd": -0.0219265892679932,
+          "us_mean": 1.6713576803619428,
+          "us_sd": 0.7950051319793351
+        },
+        "HAZF_STRONG_WIND": {
+          "coef_per_sd": -0.2409272832415335,
+          "us_mean": 1.2004384103884238,
+          "us_sd": 0.5650709549354781
+        },
+        "HAZF_LIGHTNING": {
+          "coef_per_sd": -0.0222161718701248,
+          "us_mean": 3.782286468795798,
+          "us_sd": 0.4528921653622534
+        },
+        "POP_DENSITY_SQKM": {
+          "coef_per_sd": 1.005640680525334,
+          "us_mean": 3.0115059901150465,
+          "us_sd": 1.5508193163306083
+        },
+        "POP_GROWTH_2020_23": {
+          "coef_per_sd": -0.1561758928614693,
+          "us_mean": 0.7357689832689832,
+          "us_sd": 3.953375797994737
+        },
+        "RUCC_2023": {
+          "coef_per_sd": -0.3127342542425962,
+          "us_mean": 5.2274774774774775,
+          "us_sd": 2.925950847190508
+        },
+        "EDU_BACHELORS_PCT": {
+          "coef_per_sd": 0.0386945028962099,
+          "us_mean": 24.07567567567568,
+          "us_sd": 10.192992600798648
+        },
+        "UNEMP_RATE_2023": {
+          "coef_per_sd": -0.107331470014299,
+          "us_mean": 3.5701737451737445,
+          "us_sd": 1.1822617965812818
+        },
+        "MED_HH_INCOME_2022": {
+          "coef_per_sd": 0.4810260063800997,
+          "us_mean": 11.023180821753256,
+          "us_sd": 0.2389702644376039
+        },
+        "POP_WITHIN_100KM": {
+          "coef_per_sd": -0.024527383393722,
+          "us_mean": 13.6349844350175,
+          "us_sd": 1.3983741982312894
+        },
+        "TAX_DC_INCENTIVE": {
+          "coef_per_sd": 0.3828906413276384,
+          "us_mean": 0.9015444015444016,
+          "us_sd": 0.2979296789317043
+        },
+        "TAX_NO_SALES_TAX": {
+          "coef_per_sd": 0.2926764951699386,
+          "us_mean": 0.0337837837837837,
+          "us_sd": 0.1806721886097424
+        },
+        "AREA_SQKM": {
+          "coef_per_sd": 0.4560569589244972,
+          "us_mean": 7.442409832829059,
+          "us_sd": 0.8660358525833006
+        },
+        "LAND_RES_MISSING": {
+          "coef_per_sd": -0.2240041932876851,
+          "us_mean": 0.2178249678249678,
+          "us_sd": 0.412767793337876
+        }
+      }
+    }
+  },
+  "transforms": {
+    "ELEC_IND_PRICE_CKWH": "log",
+    "GRID_GEN_MW_50KM": "log1p",
+    "GRID_HV_PLANTS_50KM": "log1p",
+    "GRID_DIST_345KV_KM": "log1p",
+    "GRID_PROPOSED_MW_50KM": "log1p",
+    "WATER_STRESS": "none",
+    "WATER_IAV": "none",
+    "WATER_SEV": "none",
+    "WATER_GW_DECLINE": "none",
+    "WATER_DROUGHT": "none",
+    "FLOOD_RIVERINE": "none",
+    "FLOOD_COASTAL": "none",
+    "LAND_AG_VALUE_ACRE": "log",
+    "LAND_FARM_SHARE_PCT": "none",
+    "LAND_RES_VALUE_ACRE": "log",
+    "CLIMATE_CDD_ANNUAL": "none",
+    "HAZF_EARTHQUAKE": "log1p",
+    "HAZF_HURRICANE": "log1p",
+    "HAZF_TORNADO": "log1p",
+    "HAZF_WILDFIRE": "log1p",
+    "HAZF_HAIL": "log1p",
+    "HAZF_ICE_STORM": "log1p",
+    "HAZF_HEAT_WAVE": "log1p",
+    "HAZF_STRONG_WIND": "log1p",
+    "HAZF_LIGHTNING": "log1p",
+    "POP_DENSITY_SQKM": "log1p",
+    "POP_GROWTH_2020_23": "none",
+    "RUCC_2023": "none",
+    "EDU_BACHELORS_PCT": "none",
+    "UNEMP_RATE_2023": "none",
+    "MED_HH_INCOME_2022": "log",
+    "POP_WITHIN_100KM": "log",
+    "TAX_DC_INCENTIVE": "none",
+    "TAX_NO_SALES_TAX": "none",
+    "CONN_IX_DIST_KM": "log1p",
+    "CONN_MAJOR_IX_DIST_KM": "log1p",
+    "AREA_SQKM": "log",
+    "LAND_RES_MISSING": "none"
+  },
+  "factors": {
+    "ELEC_IND_PRICE_CKWH": {
+      "group": "Electricity",
+      "direction": -1,
+      "abs_coef": 0.362234,
+      "within_group_weight": 1.0
+    },
+    "GRID_GEN_MW_50KM": {
+      "group": "Grid",
+      "direction": 1,
+      "abs_coef": 0.480274,
+      "within_group_weight": 0.749677
+    },
+    "GRID_DIST_345KV_KM": {
+      "group": "Grid",
+      "direction": -1,
+      "abs_coef": 0.160367,
+      "within_group_weight": 0.250323
+    },
+    "WATER_STRESS": {
+      "group": "Water",
+      "direction": 1,
+      "abs_coef": 0.17716,
+      "within_group_weight": 0.381589
+    },
+    "WATER_IAV": {
+      "group": "Water",
+      "direction": -1,
+      "abs_coef": 0.137777,
+      "within_group_weight": 0.296762
+    },
+    "WATER_SEV": {
+      "group": "Water",
+      "direction": -1,
+      "abs_coef": 0.084592,
+      "within_group_weight": 0.182206
+    },
+    "WATER_DROUGHT": {
+      "group": "Water",
+      "direction": -1,
+      "abs_coef": 0.064739,
+      "within_group_weight": 0.139443
+    },
+    "FLOOD_RIVERINE": {
+      "group": "Hazards",
+      "direction": -1,
+      "abs_coef": 0.148523,
+      "within_group_weight": 0.084187
+    },
+    "FLOOD_COASTAL": {
+      "group": "Hazards",
+      "direction": -1,
+      "abs_coef": 0.154825,
+      "within_group_weight": 0.087759
+    },
+    "LAND_AG_VALUE_ACRE": {
+      "group": "Land",
+      "direction": -1,
+      "abs_coef": 0.23834,
+      "within_group_weight": 0.804926
+    },
+    "LAND_RES_VALUE_ACRE": {
+      "group": "Land",
+      "direction": 1,
+      "abs_coef": 0.057762,
+      "within_group_weight": 0.195074
+    },
+    "CLIMATE_CDD_ANNUAL": {
+      "group": "Climate",
+      "direction": 1,
+      "abs_coef": 0.261546,
+      "within_group_weight": 1.0
+    },
+    "HAZF_HURRICANE": {
+      "group": "Hazards",
+      "direction": -1,
+      "abs_coef": 0.792368,
+      "within_group_weight": 0.449134
+    },
+    "HAZF_TORNADO": {
+      "group": "Hazards",
+      "direction": 1,
+      "abs_coef": 0.148194,
+      "within_group_weight": 0.084
+    },
+    "HAZF_HAIL": {
+      "group": "Hazards",
+      "direction": -1,
+      "abs_coef": 0.145751,
+      "within_group_weight": 0.082615
+    },
+    "HAZF_ICE_STORM": {
+      "group": "Hazards",
+      "direction": 1,
+      "abs_coef": 0.133624,
+      "within_group_weight": 0.075741
+    },
+    "HAZF_STRONG_WIND": {
+      "group": "Hazards",
+      "direction": -1,
+      "abs_coef": 0.240927,
+      "within_group_weight": 0.136564
+    },
+    "POP_DENSITY_SQKM": {
+      "group": "People",
+      "direction": 1,
+      "abs_coef": 1.005641,
+      "within_group_weight": 0.487487
+    },
+    "POP_GROWTH_2020_23": {
+      "group": "People",
+      "direction": -1,
+      "abs_coef": 0.156176,
+      "within_group_weight": 0.075707
+    },
+    "RUCC_2023": {
+      "group": "People",
+      "direction": -1,
+      "abs_coef": 0.312734,
+      "within_group_weight": 0.151599
+    },
+    "UNEMP_RATE_2023": {
+      "group": "People",
+      "direction": -1,
+      "abs_coef": 0.107331,
+      "within_group_weight": 0.052029
+    },
+    "MED_HH_INCOME_2022": {
+      "group": "People",
+      "direction": 1,
+      "abs_coef": 0.481026,
+      "within_group_weight": 0.233179
+    },
+    "TAX_DC_INCENTIVE": {
+      "group": "Tax",
+      "direction": 1,
+      "abs_coef": 0.382891,
+      "within_group_weight": 0.566769
+    },
+    "TAX_NO_SALES_TAX": {
+      "group": "Tax",
+      "direction": 1,
+      "abs_coef": 0.292676,
+      "within_group_weight": 0.433231
+    },
+    "CONN_IX_DIST_KM": {
+      "group": "Connectivity",
+      "direction": -1,
+      "abs_coef": 0.281356,
+      "within_group_weight": 0.599389
+    },
+    "CONN_MAJOR_IX_DIST_KM": {
+      "group": "Connectivity",
+      "direction": -1,
+      "abs_coef": 0.188048,
+      "within_group_weight": 0.400611
+    }
+  },
+  "market_groups": [
+    "People"
+  ],
+  "site_group_weights": {
+    "Electricity": 0.0694,
+    "Grid": 0.419,
+    "Water": 0.052,
+    "Land": 0.0612,
+    "Climate": 0.0293,
+    "Hazards": 0.2794,
+    "Tax": 0.0898,
+    "Connectivity": 0.0
+  },
+  "default_balance_market": 0.5,
+  "group_weights_large_model": {
+    "People": 0.8278,
+    "Grid": 0.1008,
+    "Control": 0.0271,
+    "Hazards": 0.0238,
+    "Electricity": 0.0084,
+    "Land": 0.0081,
+    "Tax": 0.0041,
+    "Climate": 0.0,
+    "Water": 0.0
+  }
+}

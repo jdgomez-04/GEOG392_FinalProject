@@ -1,0 +1,38 @@
+FIELD,GROUP,LABEL,DESCRIPTION,UNITS,TRANSFORM,DIRECTION,USED_IN_SITE_SCORE,USED_IN_MARKET_SCORE,SUGGESTED_GLOBAL_SOURCE
+ELEC_IND_PRICE_CKWH,Electricity,Industrial electricity price,Industrial electricity price,US cents per kWh (any currency works: scoring is relative within your study area),log,-,True,False,National regulator / utility tariffs
+GRID_GEN_MW_50KM,Grid,Generation capacity within 50 km,Operating generation capacity within 50 km of the unit's interior point,MW,log1p,+,True,False,"Global Power Plant Database (WRI), Global Energy Monitor"
+GRID_HV_PLANTS_50KM,Grid,High-voltage (>=230 kV) plants within 50 km,Power plants connected at >=230 kV within 50 km,count,log1p,n/a,False,False,Global Energy Monitor; national grid operator
+GRID_DIST_345KV_KM,Grid,Distance to 345 kV+ grid,Distance to nearest >=345 kV connection point (substation or plant),km,log1p,-,True,False,"OpenStreetMap power=substation/line, Gridfinder"
+GRID_PROPOSED_MW_50KM,Grid,Proposed generation within 50 km,Planned/proposed generation within 50 km,MW,log1p,n/a,False,False,Global Energy Monitor trackers
+WATER_STRESS,Water,Water stress,Aqueduct baseline water stress,0-5 score,none,+,True,False,WRI Aqueduct 4.0 (global)
+WATER_IAV,Water,Year-to-year water supply variability,Aqueduct interannual variability,0-5 score,none,-,True,False,WRI Aqueduct 4.0 (global)
+WATER_SEV,Water,Seasonal water supply variability,Aqueduct seasonal variability,0-5 score,none,-,True,False,WRI Aqueduct 4.0 (global)
+WATER_GW_DECLINE,Water,Groundwater decline,Aqueduct groundwater table decline (0 if none),0-5 score,none,n/a,False,False,WRI Aqueduct 4.0 (global)
+WATER_DROUGHT,Water,Drought risk,Aqueduct drought risk,0-5 score,none,-,True,False,WRI Aqueduct 4.0 (global)
+FLOOD_RIVERINE,Hazards,Riverine flood risk,Aqueduct riverine flood risk,0-5 score,none,-,True,False,WRI Aqueduct 4.0 (global)
+FLOOD_COASTAL,Hazards,Coastal flood risk,Aqueduct coastal flood risk,0-5 score,none,-,True,False,WRI Aqueduct 4.0 (global)
+LAND_AG_VALUE_ACRE,Land,Farmland value per acre,Farmland value per unit area,currency per area,log,-,True,False,National agricultural census / land registry
+LAND_FARM_SHARE_PCT,Land,Share of land in farms,Share of unit area in agriculture,%,none,n/a,False,False,ESA WorldCover cropland share
+LAND_RES_VALUE_ACRE,Land,Residential land value per acre,Residential land value per unit area,currency per area,log,+,True,False,Land registry / property statistics
+CLIMATE_CDD_ANNUAL,Climate,Cooling degree days,Annual cooling degree days,degree-days (base 65F / 18.3C),none,+,True,False,ERA5 / national met service
+HAZF_EARTHQUAKE,Hazards,Earthquake frequency,Annualized earthquake frequency,events/yr,log1p,n/a,False,False,"GEM, USGS; ThinkHazard"
+HAZF_HURRICANE,Hazards,Hurricane frequency,Annualized tropical cyclone frequency,events/yr,log1p,-,True,False,IBTrACS; ThinkHazard
+HAZF_TORNADO,Hazards,Tornado frequency,Annualized tornado frequency,events/yr,log1p,+,True,False,National met service
+HAZF_WILDFIRE,Hazards,Wildfire frequency,Annual burn probability,annual probability,log1p,n/a,False,False,GWIS / FIRMS
+HAZF_HAIL,Hazards,Hail frequency,Annualized hail frequency,events/yr,log1p,-,True,False,National met service
+HAZF_ICE_STORM,Hazards,Ice storm frequency,Annualized ice storm frequency,events/yr,log1p,+,True,False,National met service
+HAZF_HEAT_WAVE,Hazards,Heat wave frequency,Annualized heat wave frequency,events/yr,log1p,n/a,False,False,ERA5-derived
+HAZF_STRONG_WIND,Hazards,Strong wind frequency,Annualized strong wind frequency,events/yr,log1p,-,True,False,ERA5-derived
+HAZF_LIGHTNING,Hazards,Lightning frequency,Annualized lightning frequency,events/yr,log1p,n/a,False,False,WWLLN / satellite lightning climatology
+POP_DENSITY_SQKM,People,Population density,Population density,people per km2,log1p,+,False,True,WorldPop / GHSL / census
+POP_GROWTH_2020_23,People,Population growth 2020-23,Recent population growth (about 3 years),% change,none,-,False,True,Census / WorldPop
+RUCC_2023,People,Rural-urban code (1 metro .. 9 rural),US Rural-Urban Continuum Code (US only; optional elsewhere),1-9 code,none,-,False,True,USDA ERS (US only)
+EDU_BACHELORS_PCT,People,Adults with bachelor's degree,Adults with a bachelor's degree or higher,%,none,n/a,False,False,Census / Barro-Lee / national statistics
+UNEMP_RATE_2023,People,Unemployment rate,Unemployment rate,%,none,-,False,True,Labor force survey
+MED_HH_INCOME_2022,People,Median household income,Median household income,currency,log,+,False,True,Census / national statistics
+POP_WITHIN_100KM,People,Population within 100 km,Population living within 100 km,people,log,n/a,False,False,WorldPop / GHSL
+TAX_DC_INCENTIVE,Tax,State data center tax incentive,Region offers a data center tax incentive,0/1,none,+,True,False,National/regional tax code
+TAX_NO_SALES_TAX,Tax,State has no sales tax,No sales/VAT on equipment (or exempt),0/1,none,+,True,False,Tax code
+CONN_IX_DIST_KM,Connectivity,Distance to internet exchange,Distance to nearest internet exchange point,km,log1p,-,True,False,PeeringDB (global)
+CONN_MAJOR_IX_DIST_KM,Connectivity,Distance to major internet exchange,Distance to nearest exchange with >=50 networks,km,log1p,-,True,False,PeeringDB (global)
+AREA_SQKM,Control,County area (control),Area of the spatial unit (used only by the model modes),km2,log,n/a,False,False,Computed from geometry

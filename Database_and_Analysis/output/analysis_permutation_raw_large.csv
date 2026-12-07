@@ -1,0 +1,2193 @@
+target,variant,model,level,name,fold,weight,auc_drop
+large,full,LR,factor,ELEC_IND_PRICE_CKWH,East North Central,20,-0.01613908872901675
+large,full,LR,factor,GRID_GEN_MW_50KM,East North Central,20,0.007721822541966561
+large,full,LR,factor,GRID_HV_PLANTS_50KM,East North Central,20,0.0006954436450839818
+large,full,LR,factor,GRID_DIST_345KV_KM,East North Central,20,0.0008633093525181046
+large,full,LR,factor,GRID_PROPOSED_MW_50KM,East North Central,20,0.016067146282973743
+large,full,LR,factor,WATER_STRESS,East North Central,20,0.005083932853717133
+large,full,LR,factor,WATER_IAV,East North Central,20,-9.592326139078456e-05
+large,full,LR,factor,WATER_SEV,East North Central,20,9.59232613910066e-05
+large,full,LR,factor,WATER_GW_DECLINE,East North Central,20,0.001270983213429333
+large,full,LR,factor,WATER_DROUGHT,East North Central,20,0.00450839328537187
+large,full,LR,factor,FLOOD_RIVERINE,East North Central,20,0.0005995203836931529
+large,full,LR,factor,FLOOD_COASTAL,East North Central,20,0.0
+large,full,LR,factor,LAND_AG_VALUE_ACRE,East North Central,20,-0.004100719424460286
+large,full,LR,factor,LAND_FARM_SHARE_PCT,East North Central,20,0.0005035971223022572
+large,full,LR,factor,LAND_RES_VALUE_ACRE,East North Central,20,-0.0052757793764987015
+large,full,LR,factor,CLIMATE_CDD_ANNUAL,East North Central,20,-0.0014628297362109244
+large,full,LR,factor,HAZF_EARTHQUAKE,East North Central,20,7.19424460432494e-05
+large,full,LR,factor,HAZF_HURRICANE,East North Central,20,0.001918465227817845
+large,full,LR,factor,HAZF_TORNADO,East North Central,20,0.001822541966427016
+large,full,LR,factor,HAZF_WILDFIRE,East North Central,20,2.39808153477572e-05
+large,full,LR,factor,HAZF_HAIL,East North Central,20,0.0016786570743406281
+large,full,LR,factor,HAZF_ICE_STORM,East North Central,20,-0.003237410071942337
+large,full,LR,factor,HAZF_HEAT_WAVE,East North Central,20,0.0020623501199041883
+large,full,LR,factor,HAZF_STRONG_WIND,East North Central,20,-0.002661870503596964
+large,full,LR,factor,HAZF_LIGHTNING,East North Central,20,0.0012470023980816203
+large,full,LR,factor,POP_DENSITY_SQKM,East North Central,20,0.1351318944844126
+large,full,LR,factor,POP_GROWTH_2020_23,East North Central,20,-0.002685851318944765
+large,full,LR,factor,RUCC_2023,East North Central,20,0.011606714628297455
+large,full,LR,factor,EDU_BACHELORS_PCT,East North Central,20,0.00023980815347728334
+large,full,LR,factor,UNEMP_RATE_2023,East North Central,20,0.004076738609112817
+large,full,LR,factor,MED_HH_INCOME_2022,East North Central,20,0.030047961630695518
+large,full,LR,factor,POP_WITHIN_100KM,East North Central,20,-0.0020383693045562977
+large,full,LR,factor,TAX_DC_INCENTIVE,East North Central,20,0.0
+large,full,LR,factor,TAX_NO_SALES_TAX,East North Central,20,0.0
+large,full,LR,factor,CONN_IX_DIST_KM,East North Central,20,0.022565947242206376
+large,full,LR,factor,CONN_MAJOR_IX_DIST_KM,East North Central,20,0.005443645083932957
+large,full,LR,factor,AREA_SQKM,East North Central,20,-0.0003117505995202663
+large,full,LR,factor,LAND_RES_MISSING,East North Central,20,0.0001199040767387638
+large,full,LR,group,Electricity,East North Central,20,-0.01187050359712214
+large,full,LR,group,Grid,East North Central,20,0.03146282973621115
+large,full,LR,group,Water,East North Central,20,0.010071942446043236
+large,full,LR,group,Hazards,East North Central,20,-0.0033093525179854976
+large,full,LR,group,Land,East North Central,20,-0.001678657074340406
+large,full,LR,group,Climate,East North Central,20,-0.0023501199040766307
+large,full,LR,group,People,East North Central,20,0.21964028776978423
+large,full,LR,group,Tax,East North Central,20,0.0
+large,full,LR,group,Connectivity,East North Central,20,0.04328537170263802
+large,full,LR,group,Control,East North Central,20,0.004604316546762699
+large,full,LR,factor,ELEC_IND_PRICE_CKWH,East South Central,13,-0.005917159763313617
+large,full,LR,factor,GRID_GEN_MW_50KM,East South Central,13,0.009204470742932225
+large,full,LR,factor,GRID_HV_PLANTS_50KM,East South Central,13,-0.0014464168310322379
+large,full,LR,factor,GRID_DIST_345KV_KM,East South Central,13,0.002191540653079138
+large,full,LR,factor,GRID_PROPOSED_MW_50KM,East South Central,13,0.02191540653079116
+large,full,LR,factor,WATER_STRESS,East South Central,13,0.004602235371466157
+large,full,LR,factor,WATER_IAV,East South Central,13,0.0005698005698005382
+large,full,LR,factor,WATER_SEV,East South Central,13,0.001095770326539558
+large,full,LR,factor,WATER_GW_DECLINE,East South Central,13,-0.0002629848783694877
+large,full,LR,factor,WATER_DROUGHT,East South Central,13,0.0010081087004164102
+large,full,LR,factor,FLOOD_RIVERINE,East South Central,13,-0.00030681569143107266
+large,full,LR,factor,FLOOD_COASTAL,East South Central,13,-0.0006136313828621453
+large,full,LR,factor,LAND_AG_VALUE_ACRE,East South Central,13,-0.00021915406530788052
+large,full,LR,factor,LAND_FARM_SHARE_PCT,East South Central,13,-0.0016217400832785334
+large,full,LR,factor,LAND_RES_VALUE_ACRE,East South Central,13,0.0009642778873548474
+large,full,LR,factor,CLIMATE_CDD_ANNUAL,East South Central,13,0.008766162612316442
+large,full,LR,factor,HAZF_EARTHQUAKE,East South Central,13,-0.0004383081306157832
+large,full,LR,factor,HAZF_HURRICANE,East South Central,13,0.008722331799254902
+large,full,LR,factor,HAZF_TORNADO,East South Central,13,-0.01091387245233395
+large,full,LR,factor,HAZF_WILDFIRE,East South Central,13,0.0008766162612316552
+large,full,LR,factor,HAZF_HAIL,East South Central,13,-0.0010081087004164102
+large,full,LR,factor,HAZF_ICE_STORM,East South Central,13,0.0035064650449265766
+large,full,LR,factor,HAZF_HEAT_WAVE,East South Central,13,-0.00539119000657462
+large,full,LR,factor,HAZF_STRONG_WIND,East South Central,13,0.003550295857988206
+large,full,LR,factor,HAZF_LIGHTNING,East South Central,13,-0.0021477098400174864
+large,full,LR,factor,POP_DENSITY_SQKM,East South Central,13,0.09051062897216744
+large,full,LR,factor,POP_GROWTH_2020_23,East South Central,13,0.00021915406530794712
+large,full,LR,factor,RUCC_2023,East South Central,13,0.009248301555993899
+large,full,LR,factor,EDU_BACHELORS_PCT,East South Central,13,-0.0035064650449265545
+large,full,LR,factor,UNEMP_RATE_2023,East South Central,13,0.01130834976988826
+large,full,LR,factor,MED_HH_INCOME_2022,East South Central,13,0.031952662721893496
+large,full,LR,factor,POP_WITHIN_100KM,East South Central,13,-4.383081306154057e-05
+large,full,LR,factor,TAX_DC_INCENTIVE,East South Central,13,0.0
+large,full,LR,factor,TAX_NO_SALES_TAX,East South Central,13,0.0
+large,full,LR,factor,CONN_IX_DIST_KM,East South Central,13,0.016743370589524485
+large,full,LR,factor,CONN_MAJOR_IX_DIST_KM,East South Central,13,-0.0036379574841113537
+large,full,LR,factor,AREA_SQKM,East South Central,13,0.04580319964935351
+large,full,LR,factor,LAND_RES_MISSING,East South Central,13,0.004689896997589349
+large,full,LR,group,Electricity,East South Central,13,-0.0026736795967565287
+large,full,LR,group,Grid,East South Central,13,0.03839579224194607
+large,full,LR,group,Water,East South Central,13,0.0008766162612316774
+large,full,LR,group,Hazards,East South Central,13,0.004777558623712474
+large,full,LR,group,Land,East South Central,13,0.002235371466140679
+large,full,LR,group,Climate,East South Central,13,0.009292132369055439
+large,full,LR,group,People,East South Central,13,0.19263642340565418
+large,full,LR,group,Tax,East South Central,13,0.0
+large,full,LR,group,Connectivity,East South Central,13,0.003111987727372356
+large,full,LR,group,Control,East South Central,13,0.05027394258163489
+large,full,LR,factor,ELEC_IND_PRICE_CKWH,Mid-Atlantic,7,0.011188811188811121
+large,full,LR,factor,GRID_GEN_MW_50KM,Mid-Atlantic,7,0.01738261738261735
+large,full,LR,factor,GRID_HV_PLANTS_50KM,Mid-Atlantic,7,-0.018981018981018984
+large,full,LR,factor,GRID_DIST_345KV_KM,Mid-Atlantic,7,0.01138861138861138
+large,full,LR,factor,GRID_PROPOSED_MW_50KM,Mid-Atlantic,7,-0.006393606393606399
+large,full,LR,factor,WATER_STRESS,Mid-Atlantic,7,-0.012787212787212798
+large,full,LR,factor,WATER_IAV,Mid-Atlantic,7,-0.025774225774225834
+large,full,LR,factor,WATER_SEV,Mid-Atlantic,7,0.00019980019980019302
+large,full,LR,factor,WATER_GW_DECLINE,Mid-Atlantic,7,-0.0019980019980020193
+large,full,LR,factor,WATER_DROUGHT,Mid-Atlantic,7,0.006793206793206763
+large,full,LR,factor,FLOOD_RIVERINE,Mid-Atlantic,7,-0.006393606393606399
+large,full,LR,factor,FLOOD_COASTAL,Mid-Atlantic,7,-0.0273726273726274
+large,full,LR,factor,LAND_AG_VALUE_ACRE,Mid-Atlantic,7,-0.01558441558441559
+large,full,LR,factor,LAND_FARM_SHARE_PCT,Mid-Atlantic,7,-0.003796203796203823
+large,full,LR,factor,LAND_RES_VALUE_ACRE,Mid-Atlantic,7,-0.01218781218781222
+large,full,LR,factor,CLIMATE_CDD_ANNUAL,Mid-Atlantic,7,-0.010989010989011016
+large,full,LR,factor,HAZF_EARTHQUAKE,Mid-Atlantic,7,0.000799200799200861
+large,full,LR,factor,HAZF_HURRICANE,Mid-Atlantic,7,-0.038361638361638396
+large,full,LR,factor,HAZF_TORNADO,Mid-Atlantic,7,-0.01218781218781222
+large,full,LR,factor,HAZF_WILDFIRE,Mid-Atlantic,7,-0.0009990009990010762
+large,full,LR,factor,HAZF_HAIL,Mid-Atlantic,7,0.0025974025974025983
+large,full,LR,factor,HAZF_ICE_STORM,Mid-Atlantic,7,-0.010989010989011016
+large,full,LR,factor,HAZF_HEAT_WAVE,Mid-Atlantic,7,-0.0029970029970030065
+large,full,LR,factor,HAZF_STRONG_WIND,Mid-Atlantic,7,-0.010189810189810244
+large,full,LR,factor,HAZF_LIGHTNING,Mid-Atlantic,7,-0.0007992007992008165
+large,full,LR,factor,POP_DENSITY_SQKM,Mid-Atlantic,7,0.14485514485514484
+large,full,LR,factor,POP_GROWTH_2020_23,Mid-Atlantic,7,-0.007192807192807215
+large,full,LR,factor,RUCC_2023,Mid-Atlantic,7,-0.0025974025974026204
+large,full,LR,factor,EDU_BACHELORS_PCT,Mid-Atlantic,7,-0.0013986013986013956
+large,full,LR,factor,UNEMP_RATE_2023,Mid-Atlantic,7,-0.008591408591408589
+large,full,LR,factor,MED_HH_INCOME_2022,Mid-Atlantic,7,0.03536463536463532
+large,full,LR,factor,POP_WITHIN_100KM,Mid-Atlantic,7,-0.012387612387612412
+large,full,LR,factor,TAX_DC_INCENTIVE,Mid-Atlantic,7,0.0
+large,full,LR,factor,TAX_NO_SALES_TAX,Mid-Atlantic,7,0.0
+large,full,LR,factor,CONN_IX_DIST_KM,Mid-Atlantic,7,0.060939060939060916
+large,full,LR,factor,CONN_MAJOR_IX_DIST_KM,Mid-Atlantic,7,0.021378621378621322
+large,full,LR,factor,AREA_SQKM,Mid-Atlantic,7,0.006193806193806206
+large,full,LR,factor,LAND_RES_MISSING,Mid-Atlantic,7,0.002197802197802168
+large,full,LR,group,Electricity,Mid-Atlantic,7,-0.013586413586413593
+large,full,LR,group,Grid,Mid-Atlantic,7,0.030169830169830148
+large,full,LR,group,Water,Mid-Atlantic,7,-0.015184815184815226
+large,full,LR,group,Hazards,Mid-Atlantic,7,-0.05694305694305697
+large,full,LR,group,Land,Mid-Atlantic,7,-0.015984015984015998
+large,full,LR,group,Climate,Mid-Atlantic,7,-0.00899100899100902
+large,full,LR,group,People,Mid-Atlantic,7,0.2619380619380619
+large,full,LR,group,Tax,Mid-Atlantic,7,0.0
+large,full,LR,group,Connectivity,Mid-Atlantic,7,0.07732267732267731
+large,full,LR,group,Control,Mid-Atlantic,7,-0.012987012987012991
+large,full,LR,factor,ELEC_IND_PRICE_CKWH,Mountain,9,0.0075980392156862475
+large,full,LR,factor,GRID_GEN_MW_50KM,Mountain,9,0.04215686274509802
+large,full,LR,factor,GRID_HV_PLANTS_50KM,Mountain,9,0.0013071895424836555
+large,full,LR,factor,GRID_DIST_345KV_KM,Mountain,9,0.0049836601307189365
+large,full,LR,factor,GRID_PROPOSED_MW_50KM,Mountain,9,0.0261437908496732
+large,full,LR,factor,WATER_STRESS,Mountain,9,0.0035947712418300747
+large,full,LR,factor,WATER_IAV,Mountain,9,-0.002614379084967311
+large,full,LR,factor,WATER_SEV,Mountain,9,0.0017973856209150263
+large,full,LR,factor,WATER_GW_DECLINE,Mountain,9,0.001225490196078427
+large,full,LR,factor,WATER_DROUGHT,Mountain,9,0.0064542483660130715
+large,full,LR,factor,FLOOD_RIVERINE,Mountain,9,0.00032679738562091387
+large,full,LR,factor,FLOOD_COASTAL,Mountain,9,0.0
+large,full,LR,factor,LAND_AG_VALUE_ACRE,Mountain,9,0.002287581699346375
+large,full,LR,factor,LAND_FARM_SHARE_PCT,Mountain,9,0.0013888888888888618
+large,full,LR,factor,LAND_RES_VALUE_ACRE,Mountain,9,-0.0017973856209150707
+large,full,LR,factor,CLIMATE_CDD_ANNUAL,Mountain,9,0.007189542483660128
+large,full,LR,factor,HAZF_EARTHQUAKE,Mountain,9,0.006535947712418277
+large,full,LR,factor,HAZF_HURRICANE,Mountain,9,0.0008169934640522847
+large,full,LR,factor,HAZF_TORNADO,Mountain,9,0.000490196078431393
+large,full,LR,factor,HAZF_WILDFIRE,Mountain,9,-0.012908496732026164
+large,full,LR,factor,HAZF_HAIL,Mountain,9,0.0032679738562091166
+large,full,LR,factor,HAZF_ICE_STORM,Mountain,9,0.0
+large,full,LR,factor,HAZF_HEAT_WAVE,Mountain,9,-0.010620915032679746
+large,full,LR,factor,HAZF_STRONG_WIND,Mountain,9,0.0023692810457516256
+large,full,LR,factor,HAZF_LIGHTNING,Mountain,9,-0.003921568627451011
+large,full,LR,factor,POP_DENSITY_SQKM,Mountain,9,0.12532679738562089
+large,full,LR,factor,POP_GROWTH_2020_23,Mountain,9,0.0002450980392156854
+large,full,LR,factor,RUCC_2023,Mountain,9,0.019035947712418323
+large,full,LR,factor,EDU_BACHELORS_PCT,Mountain,9,-0.0019607843137254832
+large,full,LR,factor,UNEMP_RATE_2023,Mountain,9,-0.002941176470588225
+large,full,LR,factor,MED_HH_INCOME_2022,Mountain,9,0.012418300653594793
+large,full,LR,factor,POP_WITHIN_100KM,Mountain,9,-0.037663398692810456
+large,full,LR,factor,TAX_DC_INCENTIVE,Mountain,9,0.03831699346405224
+large,full,LR,factor,TAX_NO_SALES_TAX,Mountain,9,-0.03423202614379091
+large,full,LR,factor,CONN_IX_DIST_KM,Mountain,9,0.03807189542483658
+large,full,LR,factor,CONN_MAJOR_IX_DIST_KM,Mountain,9,0.005800653594771199
+large,full,LR,factor,AREA_SQKM,Mountain,9,0.015686274509803956
+large,full,LR,factor,LAND_RES_MISSING,Mountain,9,0.017075163398692816
+large,full,LR,group,Electricity,Mountain,9,0.011274509803921594
+large,full,LR,group,Grid,Mountain,9,0.09869281045751636
+large,full,LR,group,Water,Mountain,9,0.014542483660130733
+large,full,LR,group,Hazards,Mountain,9,-0.012990196078431372
+large,full,LR,group,Land,Mountain,9,0.004493464052287566
+large,full,LR,group,Climate,Mountain,9,0.004656862745098023
+large,full,LR,group,People,Mountain,9,0.11985294117647056
+large,full,LR,group,Tax,Mountain,9,0.013725490196078405
+large,full,LR,group,Connectivity,Mountain,9,0.029493464052287543
+large,full,LR,group,Control,Mountain,9,-0.016094771241830053
+large,full,LR,factor,ELEC_IND_PRICE_CKWH,Pacific,9,0.04193548387096777
+large,full,LR,factor,GRID_GEN_MW_50KM,Pacific,9,0.021146953405017998
+large,full,LR,factor,GRID_HV_PLANTS_50KM,Pacific,9,0.0010752688172043444
+large,full,LR,factor,GRID_DIST_345KV_KM,Pacific,9,0.0026881720430107724
+large,full,LR,factor,GRID_PROPOSED_MW_50KM,Pacific,9,0.02240143369175629
+large,full,LR,factor,WATER_STRESS,Pacific,9,4.4408920985006264e-17
+large,full,LR,factor,WATER_IAV,Pacific,9,0.001254480286738402
+large,full,LR,factor,WATER_SEV,Pacific,9,-0.0019713261648745205
+large,full,LR,factor,WATER_GW_DECLINE,Pacific,9,0.001971326164874565
+large,full,LR,factor,WATER_DROUGHT,Pacific,9,-0.0005376344086021501
+large,full,LR,factor,FLOOD_RIVERINE,Pacific,9,0.008243727598566352
+large,full,LR,factor,FLOOD_COASTAL,Pacific,9,0.005376344086021523
+large,full,LR,factor,LAND_AG_VALUE_ACRE,Pacific,9,0.025985663082437327
+large,full,LR,factor,LAND_FARM_SHARE_PCT,Pacific,9,0.00017921146953403522
+large,full,LR,factor,LAND_RES_VALUE_ACRE,Pacific,9,-0.0007168458781361853
+large,full,LR,factor,CLIMATE_CDD_ANNUAL,Pacific,9,-0.0017921146953405076
+large,full,LR,factor,HAZF_EARTHQUAKE,Pacific,9,-0.09229390681003583
+large,full,LR,factor,HAZF_HURRICANE,Pacific,9,0.0012544802867383797
+large,full,LR,factor,HAZF_TORNADO,Pacific,9,-0.003584229390680993
+large,full,LR,factor,HAZF_WILDFIRE,Pacific,9,0.008960573476702538
+large,full,LR,factor,HAZF_HAIL,Pacific,9,-0.00035842293906807043
+large,full,LR,factor,HAZF_ICE_STORM,Pacific,9,0.004301075268817245
+large,full,LR,factor,HAZF_HEAT_WAVE,Pacific,9,0.0023297491039426577
+large,full,LR,factor,HAZF_STRONG_WIND,Pacific,9,-0.00017921146953401302
+large,full,LR,factor,HAZF_LIGHTNING,Pacific,9,0.005376344086021523
+large,full,LR,factor,POP_DENSITY_SQKM,Pacific,9,0.0023297491039427467
+large,full,LR,factor,POP_GROWTH_2020_23,Pacific,9,-0.0014336917562723706
+large,full,LR,factor,RUCC_2023,Pacific,9,0.0016129032258064945
+large,full,LR,factor,EDU_BACHELORS_PCT,Pacific,9,-0.0010752688172042779
+large,full,LR,factor,UNEMP_RATE_2023,Pacific,9,0.02956989247311831
+large,full,LR,factor,MED_HH_INCOME_2022,Pacific,9,0.00035842293906813706
+large,full,LR,factor,POP_WITHIN_100KM,Pacific,9,0.0017921146953405298
+large,full,LR,factor,TAX_DC_INCENTIVE,Pacific,9,0.00017921146953405742
+large,full,LR,factor,TAX_NO_SALES_TAX,Pacific,9,-0.049103942652329716
+large,full,LR,factor,CONN_IX_DIST_KM,Pacific,9,0.014336917562724039
+large,full,LR,factor,CONN_MAJOR_IX_DIST_KM,Pacific,9,0.005017921146953453
+large,full,LR,factor,AREA_SQKM,Pacific,9,0.011469534050179276
+large,full,LR,factor,LAND_RES_MISSING,Pacific,9,-0.0012544802867383354
+large,full,LR,group,Electricity,Pacific,9,0.03978494623655916
+large,full,LR,group,Grid,Pacific,9,0.045340501792114705
+large,full,LR,group,Water,Pacific,9,-0.003225806451612856
+large,full,LR,group,Hazards,Pacific,9,-0.03243727598566302
+large,full,LR,group,Land,Pacific,9,0.013978494623655968
+large,full,LR,group,Climate,Pacific,9,-0.0035842293906809706
+large,full,LR,group,People,Pacific,9,0.04749103942652333
+large,full,LR,group,Tax,Pacific,9,-0.07544802867383509
+large,full,LR,group,Connectivity,Pacific,9,0.014516129032258096
+large,full,LR,group,Control,Pacific,9,0.014516129032258051
+large,full,LR,factor,ELEC_IND_PRICE_CKWH,South Atlantic,25,0.004362344582593325
+large,full,LR,factor,GRID_GEN_MW_50KM,South Atlantic,25,0.011055062166962771
+large,full,LR,factor,GRID_HV_PLANTS_50KM,South Atlantic,25,0.0012078152753109306
+large,full,LR,factor,GRID_DIST_345KV_KM,South Atlantic,25,-0.010912966252220158
+large,full,LR,factor,GRID_PROPOSED_MW_50KM,South Atlantic,25,0.0019325044404974179
+large,full,LR,factor,WATER_STRESS,South Atlantic,25,0.0006962699822380847
+large,full,LR,factor,WATER_IAV,South Atlantic,25,0.00392184724689173
+large,full,LR,factor,WATER_SEV,South Atlantic,25,-0.007261101243339141
+large,full,LR,factor,WATER_GW_DECLINE,South Atlantic,25,-0.0009662522202485313
+large,full,LR,factor,WATER_DROUGHT,South Atlantic,25,-0.0004404973357015063
+large,full,LR,factor,FLOOD_RIVERINE,South Atlantic,25,0.0027708703374778932
+large,full,LR,factor,FLOOD_COASTAL,South Atlantic,25,7.104795737129521e-05
+large,full,LR,factor,LAND_AG_VALUE_ACRE,South Atlantic,25,-0.00019893428063939568
+large,full,LR,factor,LAND_FARM_SHARE_PCT,South Atlantic,25,-0.00066785079928946
+large,full,LR,factor,LAND_RES_VALUE_ACRE,South Atlantic,25,9.946714031978665e-05
+large,full,LR,factor,CLIMATE_CDD_ANNUAL,South Atlantic,25,-0.004575488454706833
+large,full,LR,factor,HAZF_EARTHQUAKE,South Atlantic,25,-0.00048312611012424345
+large,full,LR,factor,HAZF_HURRICANE,South Atlantic,25,0.11836589698046192
+large,full,LR,factor,HAZF_TORNADO,South Atlantic,25,-0.00343872113676722
+large,full,LR,factor,HAZF_WILDFIRE,South Atlantic,25,-0.0003836589698045234
+large,full,LR,factor,HAZF_HAIL,South Atlantic,25,-0.009492007104795652
+large,full,LR,factor,HAZF_ICE_STORM,South Atlantic,25,-0.011040852575488369
+large,full,LR,factor,HAZF_HEAT_WAVE,South Atlantic,25,-0.006010657193605584
+large,full,LR,factor,HAZF_STRONG_WIND,South Atlantic,25,-0.0038365896980460555
+large,full,LR,factor,HAZF_LIGHTNING,South Atlantic,25,8.881784197001253e-17
+large,full,LR,factor,POP_DENSITY_SQKM,South Atlantic,25,0.049719360568383754
+large,full,LR,factor,POP_GROWTH_2020_23,South Atlantic,25,0.0035381882770871174
+large,full,LR,factor,RUCC_2023,South Atlantic,25,0.008483126110124407
+large,full,LR,factor,EDU_BACHELORS_PCT,South Atlantic,25,0.0018614564831262114
+large,full,LR,factor,UNEMP_RATE_2023,South Atlantic,25,-0.0025008880994670467
+large,full,LR,factor,MED_HH_INCOME_2022,South Atlantic,25,0.008113676731794039
+large,full,LR,factor,POP_WITHIN_100KM,South Atlantic,25,-0.0005257548845469362
+large,full,LR,factor,TAX_DC_INCENTIVE,South Atlantic,25,0.0023445825932505437
+large,full,LR,factor,TAX_NO_SALES_TAX,South Atlantic,25,-0.0028134991119004304
+large,full,LR,factor,CONN_IX_DIST_KM,South Atlantic,25,0.007545293072824255
+large,full,LR,factor,CONN_MAJOR_IX_DIST_KM,South Atlantic,25,0.002472468916518733
+large,full,LR,factor,AREA_SQKM,South Atlantic,25,0.011651865008881069
+large,full,LR,factor,LAND_RES_MISSING,South Atlantic,25,0.003424511545293174
+large,full,LR,group,Electricity,South Atlantic,25,0.00451865008881005
+large,full,LR,group,Grid,South Atlantic,25,-0.001349911190053188
+large,full,LR,group,Water,South Atlantic,25,-0.006408525754884442
+large,full,LR,group,Hazards,South Atlantic,25,0.03512611012433402
+large,full,LR,group,Land,South Atlantic,25,0.0004262877442274382
+large,full,LR,group,Climate,South Atlantic,25,-0.0033108348134990085
+large,full,LR,group,People,South Atlantic,25,0.14924333925399655
+large,full,LR,group,Tax,South Atlantic,25,-0.00019893428063932905
+large,full,LR,group,Connectivity,South Atlantic,25,0.019396092362344696
+large,full,LR,group,Control,South Atlantic,25,0.010174067495559602
+large,full,LR,factor,ELEC_IND_PRICE_CKWH,West North Central,14,0.006480605487227909
+large,full,LR,factor,GRID_GEN_MW_50KM,West North Central,14,0.018992431409649835
+large,full,LR,factor,GRID_HV_PLANTS_50KM,West North Central,14,0.0005439924314095901
+large,full,LR,factor,GRID_DIST_345KV_KM,West North Central,14,-0.0009224219489120999
+large,full,LR,factor,GRID_PROPOSED_MW_50KM,West North Central,14,-0.008301797540208277
+large,full,LR,factor,WATER_STRESS,West North Central,14,-0.004210028382213871
+large,full,LR,factor,WATER_IAV,West North Central,14,0.008987701040681051
+large,full,LR,factor,WATER_SEV,West North Central,14,2.365184484378613e-05
+large,full,LR,factor,WATER_GW_DECLINE,West North Central,14,-2.3651844843963764e-05
+large,full,LR,factor,WATER_DROUGHT,West North Central,14,0.0033585619678333733
+large,full,LR,factor,FLOOD_RIVERINE,West North Central,14,2.365184484378613e-05
+large,full,LR,factor,FLOOD_COASTAL,West North Central,14,0.0
+large,full,LR,factor,LAND_AG_VALUE_ACRE,West North Central,14,0.0011116367076631217
+large,full,LR,factor,LAND_FARM_SHARE_PCT,West North Central,14,-0.0053689687795649196
+large,full,LR,factor,LAND_RES_VALUE_ACRE,West North Central,14,-0.0007568590350048199
+large,full,LR,factor,CLIMATE_CDD_ANNUAL,West North Central,14,-0.0042809839167456286
+large,full,LR,factor,HAZF_EARTHQUAKE,West North Central,14,2.3651844843874947e-05
+large,full,LR,factor,HAZF_HURRICANE,West North Central,14,0.001513718070009351
+large,full,LR,factor,HAZF_TORNADO,West North Central,14,0.006622516556291269
+large,full,LR,factor,HAZF_WILDFIRE,West North Central,14,-0.00028382213812678804
+large,full,LR,factor,HAZF_HAIL,West North Central,14,0.0024597918637652818
+large,full,LR,factor,HAZF_ICE_STORM,West North Central,14,-0.0014664143803217566
+large,full,LR,factor,HAZF_HEAT_WAVE,West North Central,14,-0.0007095553453170478
+large,full,LR,factor,HAZF_STRONG_WIND,West North Central,14,0.001229895931882563
+large,full,LR,factor,HAZF_LIGHTNING,West North Central,14,0.00033112582781449353
+large,full,LR,factor,POP_DENSITY_SQKM,West North Central,14,0.04981078524124875
+large,full,LR,factor,POP_GROWTH_2020_23,West North Central,14,-0.003500473036896978
+large,full,LR,factor,RUCC_2023,West North Central,14,0.007473982970671633
+large,full,LR,factor,EDU_BACHELORS_PCT,West North Central,14,0.001986754966887294
+large,full,LR,factor,UNEMP_RATE_2023,West North Central,14,0.002625354777672606
+large,full,LR,factor,MED_HH_INCOME_2022,West North Central,14,0.01738410596026476
+large,full,LR,factor,POP_WITHIN_100KM,West North Central,14,-0.00023651844843910474
+large,full,LR,factor,TAX_DC_INCENTIVE,West North Central,14,0.009697256385998032
+large,full,LR,factor,TAX_NO_SALES_TAX,West North Central,14,0.0
+large,full,LR,factor,CONN_IX_DIST_KM,West North Central,14,0.006551561021759578
+large,full,LR,factor,CONN_MAJOR_IX_DIST_KM,West North Central,14,0.0030274361400188356
+large,full,LR,factor,AREA_SQKM,West North Central,14,0.009295175023651759
+large,full,LR,factor,LAND_RES_MISSING,West North Central,14,0.008183538315988592
+large,full,LR,group,Electricity,West North Central,14,0.004659413434247828
+large,full,LR,group,Grid,West North Central,14,0.02095553453169339
+large,full,LR,group,Water,West North Central,14,0.006575212866603541
+large,full,LR,group,Hazards,West North Central,14,0.012275307473982843
+large,full,LR,group,Land,West North Central,14,-0.0022232734153264876
+large,full,LR,group,Climate,West North Central,14,-0.003476821192053037
+large,full,LR,group,People,West North Central,14,0.15903500473036886
+large,full,LR,group,Tax,West North Central,14,0.01362346263008507
+large,full,LR,group,Connectivity,West North Central,14,0.02171239356669812
+large,full,LR,group,Control,West North Central,14,0.010454115421002741
+large,full,LR,factor,ELEC_IND_PRICE_CKWH,West South Central,19,-0.004784688995215292
+large,full,LR,factor,GRID_GEN_MW_50KM,West South Central,19,0.009429338312521884
+large,full,LR,factor,GRID_HV_PLANTS_50KM,West South Central,19,-0.003244252538219161
+large,full,LR,factor,GRID_DIST_345KV_KM,West South Central,19,0.01054965573579183
+large,full,LR,factor,GRID_PROPOSED_MW_50KM,West South Central,19,0.019325475551406245
+large,full,LR,factor,WATER_STRESS,West South Central,19,0.0053681876531683995
+large,full,LR,factor,WATER_IAV,West South Central,19,-0.0005134788189987249
+large,full,LR,factor,WATER_SEV,West South Central,19,0.001493756564359905
+large,full,LR,factor,WATER_GW_DECLINE,West South Central,19,-0.0018905356517680439
+large,full,LR,factor,WATER_DROUGHT,West South Central,19,0.0014470766717236572
+large,full,LR,factor,FLOOD_RIVERINE,West South Central,19,0.0059283463648033274
+large,full,LR,factor,FLOOD_COASTAL,West South Central,19,-0.0011436573695880136
+large,full,LR,factor,LAND_AG_VALUE_ACRE,West South Central,19,0.014073987629828477
+large,full,LR,factor,LAND_FARM_SHARE_PCT,West South Central,19,0.0024740343097210626
+large,full,LR,factor,LAND_RES_VALUE_ACRE,West South Central,19,0.0005134788189987028
+large,full,LR,factor,CLIMATE_CDD_ANNUAL,West South Central,19,0.0015170965106780176
+large,full,LR,factor,HAZF_EARTHQUAKE,West South Central,19,-0.0002333994631812386
+large,full,LR,factor,HAZF_HURRICANE,West South Central,19,0.027797876064885062
+large,full,LR,factor,HAZF_TORNADO,West South Central,19,0.002544054148675423
+large,full,LR,factor,HAZF_WILDFIRE,West South Central,19,-0.00249737425603922
+large,full,LR,factor,HAZF_HAIL,West South Central,19,0.0040144707667172375
+large,full,LR,factor,HAZF_ICE_STORM,West South Central,19,-0.0025207142023573104
+large,full,LR,factor,HAZF_HEAT_WAVE,West South Central,19,-9.335978527251765e-05
+large,full,LR,factor,HAZF_STRONG_WIND,West South Central,19,0.004224530283580408
+large,full,LR,factor,HAZF_LIGHTNING,West South Central,19,0.005251487921577813
+large,full,LR,factor,POP_DENSITY_SQKM,West South Central,19,0.045582915159295155
+large,full,LR,factor,POP_GROWTH_2020_23,West South Central,19,-0.009102579064068129
+large,full,LR,factor,RUCC_2023,West South Central,19,0.000466798926362455
+large,full,LR,factor,EDU_BACHELORS_PCT,West South Central,19,-0.0006535184969074681
+large,full,LR,factor,UNEMP_RATE_2023,West South Central,19,0.0014937565643598828
+large,full,LR,factor,MED_HH_INCOME_2022,West South Central,19,0.003500991947718535
+large,full,LR,factor,POP_WITHIN_100KM,West South Central,19,0.0032209125919010263
+large,full,LR,factor,TAX_DC_INCENTIVE,West South Central,19,0.0
+large,full,LR,factor,TAX_NO_SALES_TAX,West South Central,19,0.0
+large,full,LR,factor,CONN_IX_DIST_KM,West South Central,19,0.003454312055082309
+large,full,LR,factor,CONN_MAJOR_IX_DIST_KM,West South Central,19,-0.0007235383358618286
+large,full,LR,factor,AREA_SQKM,West South Central,19,0.01629128253005019
+large,full,LR,factor,LAND_RES_MISSING,West South Central,19,-0.01265025090442291
+large,full,LR,group,Electricity,West South Central,19,0.0006301785505893109
+large,full,LR,group,Grid,West South Central,19,0.04140506476835104
+large,full,LR,group,Water,West South Central,19,0.003034193021356035
+large,full,LR,group,Hazards,West South Central,19,0.027401096977476967
+large,full,LR,group,Land,West South Central,19,0.003594351732991008
+large,full,LR,group,Climate,West South Central,19,0.0016104562959505131
+large,full,LR,group,People,West South Central,19,0.1357918076788423
+large,full,LR,group,Tax,West South Central,19,0.0
+large,full,LR,group,Connectivity,West South Central,19,0.0019838954370404948
+large,full,LR,group,Control,West South Central,19,0.012696930797059136
+large,full,GBM,factor,ELEC_IND_PRICE_CKWH,East North Central,20,-0.009424460431654746
+large,full,GBM,factor,GRID_GEN_MW_50KM,East North Central,20,0.006930455635491573
+large,full,GBM,factor,GRID_HV_PLANTS_50KM,East North Central,20,0.004652278177457991
+large,full,GBM,factor,GRID_DIST_345KV_KM,East North Central,20,0.007122302158273319
+large,full,GBM,factor,GRID_PROPOSED_MW_50KM,East North Central,20,0.0006714628297361802
+large,full,GBM,factor,WATER_STRESS,East North Central,20,-0.004100719424460486
+large,full,GBM,factor,WATER_IAV,East North Central,20,0.001055155875299696
+large,full,GBM,factor,WATER_SEV,East North Central,20,0.000959232613908867
+large,full,GBM,factor,WATER_GW_DECLINE,East North Central,20,0.00016786570743403394
+large,full,GBM,factor,WATER_DROUGHT,East North Central,20,0.006187050359712232
+large,full,GBM,factor,FLOOD_RIVERINE,East North Central,20,0.005851318944844053
+large,full,GBM,factor,FLOOD_COASTAL,East North Central,20,0.0
+large,full,GBM,factor,LAND_AG_VALUE_ACRE,East North Central,20,-0.003141486810551619
+large,full,GBM,factor,LAND_FARM_SHARE_PCT,East North Central,20,0.0003117505995203107
+large,full,GBM,factor,LAND_RES_VALUE_ACRE,East North Central,20,0.010935251798561163
+large,full,GBM,factor,CLIMATE_CDD_ANNUAL,East North Central,20,0.0008872901678657064
+large,full,GBM,factor,HAZF_EARTHQUAKE,East North Central,20,-0.0028537170263789324
+large,full,GBM,factor,HAZF_HURRICANE,East North Central,20,0.0005035971223021241
+large,full,GBM,factor,HAZF_TORNADO,East North Central,20,-0.00047961630695445565
+large,full,GBM,factor,HAZF_WILDFIRE,East North Central,20,-0.0010551558752997848
+large,full,GBM,factor,HAZF_HAIL,East North Central,20,-9.592326139093999e-05
+large,full,GBM,factor,HAZF_ICE_STORM,East North Central,20,0.016163069544364462
+large,full,GBM,factor,HAZF_HEAT_WAVE,East North Central,20,0.007697841726618626
+large,full,GBM,factor,HAZF_STRONG_WIND,East North Central,20,0.000839328537170192
+large,full,GBM,factor,HAZF_LIGHTNING,East North Central,20,7.194244604318279e-05
+large,full,GBM,factor,POP_DENSITY_SQKM,East North Central,20,0.04314148681055148
+large,full,GBM,factor,POP_GROWTH_2020_23,East North Central,20,0.007122302158273341
+large,full,GBM,factor,RUCC_2023,East North Central,20,0.011223021582733783
+large,full,GBM,factor,EDU_BACHELORS_PCT,East North Central,20,0.02011990407673849
+large,full,GBM,factor,UNEMP_RATE_2023,East North Central,20,-0.0018465227817746621
+large,full,GBM,factor,MED_HH_INCOME_2022,East North Central,20,0.006019184652278131
+large,full,GBM,factor,POP_WITHIN_100KM,East North Central,20,0.000575539568345329
+large,full,GBM,factor,TAX_DC_INCENTIVE,East North Central,20,0.0
+large,full,GBM,factor,TAX_NO_SALES_TAX,East North Central,20,0.0
+large,full,GBM,factor,CONN_IX_DIST_KM,East North Central,20,0.020671462829736087
+large,full,GBM,factor,CONN_MAJOR_IX_DIST_KM,East North Central,20,0.0071462829736210765
+large,full,GBM,factor,AREA_SQKM,East North Central,20,0.01491606714628293
+large,full,GBM,factor,LAND_RES_MISSING,East North Central,20,0.0009592326139088447
+large,full,GBM,group,Electricity,East North Central,20,-0.009472422062350194
+large,full,GBM,group,Grid,East North Central,20,0.018033573141486726
+large,full,GBM,group,Water,East North Central,20,-4.7961630695536606e-05
+large,full,GBM,group,Hazards,East North Central,20,0.026738609112709734
+large,full,GBM,group,Land,East North Central,20,0.00335731414868099
+large,full,GBM,group,Climate,East North Central,20,0.0014628297362110133
+large,full,GBM,group,People,East North Central,20,0.1706714628297361
+large,full,GBM,group,Tax,East North Central,20,0.0
+large,full,GBM,group,Connectivity,East North Central,20,0.041079136690647354
+large,full,GBM,group,Control,East North Central,20,0.011462829736210888
+large,full,GBM,factor,ELEC_IND_PRICE_CKWH,East South Central,13,0.0002629848783694877
+large,full,GBM,factor,GRID_GEN_MW_50KM,East South Central,13,0.010782380013149217
+large,full,GBM,factor,GRID_HV_PLANTS_50KM,East South Central,13,0.00021915406530790272
+large,full,GBM,factor,GRID_DIST_345KV_KM,East South Central,13,-0.007319745781284204
+large,full,GBM,factor,GRID_PROPOSED_MW_50KM,East South Central,13,-0.004163927240850263
+large,full,GBM,factor,WATER_STRESS,East South Central,13,-0.0018408941485864583
+large,full,GBM,factor,WATER_IAV,East South Central,13,0.009598948060486511
+large,full,GBM,factor,WATER_SEV,East South Central,13,-0.002980495288187601
+large,full,GBM,factor,WATER_GW_DECLINE,East South Central,13,0.0
+large,full,GBM,factor,WATER_DROUGHT,East South Central,13,-0.0018847249616479988
+large,full,GBM,factor,FLOOD_RIVERINE,East South Central,13,0.004339250493096669
+large,full,GBM,factor,FLOOD_COASTAL,East South Central,13,2.2204460492503132e-17
+large,full,GBM,factor,LAND_AG_VALUE_ACRE,East South Central,13,-0.0025421871575717512
+large,full,GBM,factor,LAND_FARM_SHARE_PCT,East South Central,13,0.002323033092263871
+large,full,GBM,factor,LAND_RES_VALUE_ACRE,East South Central,13,0.0049528818759588585
+large,full,GBM,factor,CLIMATE_CDD_ANNUAL,East South Central,13,-0.0019285557747095838
+large,full,GBM,factor,HAZF_EARTHQUAKE,East South Central,13,0.0006574621959238192
+large,full,GBM,factor,HAZF_HURRICANE,East South Central,13,0.004076265614727159
+large,full,GBM,factor,HAZF_TORNADO,East South Central,13,-0.006618452772298911
+large,full,GBM,factor,HAZF_WILDFIRE,East South Central,13,-0.0038571115494192344
+large,full,GBM,factor,HAZF_HAIL,East South Central,13,0.00127109357878592
+large,full,GBM,factor,HAZF_ICE_STORM,East South Central,13,0.008459346920885435
+large,full,GBM,factor,HAZF_HEAT_WAVE,East South Central,13,-0.002849002849002846
+large,full,GBM,factor,HAZF_STRONG_WIND,East South Central,13,0.0010081087004164102
+large,full,GBM,factor,HAZF_LIGHTNING,East South Central,13,-0.007144422529037886
+large,full,GBM,factor,POP_DENSITY_SQKM,East South Central,13,0.014376506684199031
+large,full,GBM,factor,POP_GROWTH_2020_23,East South Central,13,-0.007144422529037886
+large,full,GBM,factor,RUCC_2023,East South Central,13,0.003374972605741866
+large,full,GBM,factor,EDU_BACHELORS_PCT,East South Central,13,0.0003068156914311171
+large,full,GBM,factor,UNEMP_RATE_2023,East South Central,13,0.0017970633355249399
+large,full,GBM,factor,MED_HH_INCOME_2022,East South Central,13,0.0033311417926802367
+large,full,GBM,factor,POP_WITHIN_100KM,East South Central,13,-0.005566513258820937
+large,full,GBM,factor,TAX_DC_INCENTIVE,East South Central,13,0.0
+large,full,GBM,factor,TAX_NO_SALES_TAX,East South Central,13,0.0
+large,full,GBM,factor,CONN_IX_DIST_KM,East South Central,13,-0.0009642778873548031
+large,full,GBM,factor,CONN_MAJOR_IX_DIST_KM,East South Central,13,-0.002410694718387019
+large,full,GBM,factor,AREA_SQKM,East South Central,13,0.015866754328292765
+large,full,GBM,factor,LAND_RES_MISSING,East South Central,13,-8.766162612314777e-05
+large,full,GBM,group,Electricity,East South Central,13,0.0013587552049090456
+large,full,GBM,group,Grid,East South Central,13,0.00547885163269779
+large,full,GBM,group,Water,East South Central,13,0.0031558185404339635
+large,full,GBM,group,Hazards,East South Central,13,0.0009204470742932624
+large,full,GBM,group,Land,East South Central,13,0.006355467893929467
+large,full,GBM,group,Climate,East South Central,13,-0.002673679596756484
+large,full,GBM,group,People,East South Central,13,0.08573307034845497
+large,full,GBM,group,Tax,East South Central,13,0.0
+large,full,GBM,group,Connectivity,East South Central,13,0.0039447731755424265
+large,full,GBM,group,Control,East South Central,13,0.013061582292351548
+large,full,GBM,factor,ELEC_IND_PRICE_CKWH,Mid-Atlantic,7,0.03856143856143861
+large,full,GBM,factor,GRID_GEN_MW_50KM,Mid-Atlantic,7,-0.003196803196803133
+large,full,GBM,factor,GRID_HV_PLANTS_50KM,Mid-Atlantic,7,-0.007592407592407579
+large,full,GBM,factor,GRID_DIST_345KV_KM,Mid-Atlantic,7,0.029770229770229785
+large,full,GBM,factor,GRID_PROPOSED_MW_50KM,Mid-Atlantic,7,-0.018381618381618336
+large,full,GBM,factor,WATER_STRESS,Mid-Atlantic,7,-0.00979020979020977
+large,full,GBM,factor,WATER_IAV,Mid-Atlantic,7,0.0101898101898102
+large,full,GBM,factor,WATER_SEV,Mid-Atlantic,7,0.008791208791208826
+large,full,GBM,factor,WATER_GW_DECLINE,Mid-Atlantic,7,-0.0005994005994004681
+large,full,GBM,factor,WATER_DROUGHT,Mid-Atlantic,7,-0.0031968031968031773
+large,full,GBM,factor,FLOOD_RIVERINE,Mid-Atlantic,7,-0.014585414585414536
+large,full,GBM,factor,FLOOD_COASTAL,Mid-Atlantic,7,-0.029570429570429525
+large,full,GBM,factor,LAND_AG_VALUE_ACRE,Mid-Atlantic,7,-0.002397602397602383
+large,full,GBM,factor,LAND_FARM_SHARE_PCT,Mid-Atlantic,7,-0.0033966033966033706
+large,full,GBM,factor,LAND_RES_VALUE_ACRE,Mid-Atlantic,7,0.015184815184815226
+large,full,GBM,factor,CLIMATE_CDD_ANNUAL,Mid-Atlantic,7,0.014785214785214818
+large,full,GBM,factor,HAZF_EARTHQUAKE,Mid-Atlantic,7,0.0
+large,full,GBM,factor,HAZF_HURRICANE,Mid-Atlantic,7,-0.038761238761238714
+large,full,GBM,factor,HAZF_TORNADO,Mid-Atlantic,7,-0.009590409590409577
+large,full,GBM,factor,HAZF_WILDFIRE,Mid-Atlantic,7,-0.0017982017982017596
+large,full,GBM,factor,HAZF_HAIL,Mid-Atlantic,7,-0.00039960039960038605
+large,full,GBM,factor,HAZF_ICE_STORM,Mid-Atlantic,7,0.020979020979021046
+large,full,GBM,factor,HAZF_HEAT_WAVE,Mid-Atlantic,7,0.009790209790209859
+large,full,GBM,factor,HAZF_STRONG_WIND,Mid-Atlantic,7,-0.004195804195804165
+large,full,GBM,factor,HAZF_LIGHTNING,Mid-Atlantic,7,-0.0035964035964035634
+large,full,GBM,factor,POP_DENSITY_SQKM,Mid-Atlantic,7,0.03236763236763238
+large,full,GBM,factor,POP_GROWTH_2020_23,Mid-Atlantic,7,0.008591408591408634
+large,full,GBM,factor,RUCC_2023,Mid-Atlantic,7,0.0051948051948051965
+large,full,GBM,factor,EDU_BACHELORS_PCT,Mid-Atlantic,7,0.01498501498501501
+large,full,GBM,factor,UNEMP_RATE_2023,Mid-Atlantic,7,0.008591408591408656
+large,full,GBM,factor,MED_HH_INCOME_2022,Mid-Atlantic,7,-0.008791208791208737
+large,full,GBM,factor,POP_WITHIN_100KM,Mid-Atlantic,7,-0.0023976023976023165
+large,full,GBM,factor,TAX_DC_INCENTIVE,Mid-Atlantic,7,0.0
+large,full,GBM,factor,TAX_NO_SALES_TAX,Mid-Atlantic,7,0.0
+large,full,GBM,factor,CONN_IX_DIST_KM,Mid-Atlantic,7,0.09190809190809197
+large,full,GBM,factor,CONN_MAJOR_IX_DIST_KM,Mid-Atlantic,7,0.04715284715284718
+large,full,GBM,factor,AREA_SQKM,Mid-Atlantic,7,-0.01998001998001995
+large,full,GBM,factor,LAND_RES_MISSING,Mid-Atlantic,7,0.0003996003996004305
+large,full,GBM,group,Electricity,Mid-Atlantic,7,0.027972027972028003
+large,full,GBM,group,Grid,Mid-Atlantic,7,0.013586413586413614
+large,full,GBM,group,Water,Mid-Atlantic,7,0.020779220779220786
+large,full,GBM,group,Hazards,Mid-Atlantic,7,-0.07232767232767226
+large,full,GBM,group,Land,Mid-Atlantic,7,0.011788211788211812
+large,full,GBM,group,Climate,Mid-Atlantic,7,0.016983016983017008
+large,full,GBM,group,People,Mid-Atlantic,7,0.1232767232767233
+large,full,GBM,group,Tax,Mid-Atlantic,7,0.0
+large,full,GBM,group,Connectivity,Mid-Atlantic,7,0.16303696303696308
+large,full,GBM,group,Control,Mid-Atlantic,7,-0.02657342657342652
+large,full,GBM,factor,ELEC_IND_PRICE_CKWH,Mountain,9,0.002614379084967311
+large,full,GBM,factor,GRID_GEN_MW_50KM,Mountain,9,0.017892156862745034
+large,full,GBM,factor,GRID_HV_PLANTS_50KM,Mountain,9,-0.0016339869281045915
+large,full,GBM,factor,GRID_DIST_345KV_KM,Mountain,9,0.019852941176470563
+large,full,GBM,factor,GRID_PROPOSED_MW_50KM,Mountain,9,0.0017156862745097757
+large,full,GBM,factor,WATER_STRESS,Mountain,9,0.006862745098039191
+large,full,GBM,factor,WATER_IAV,Mountain,9,0.0011437908496731986
+large,full,GBM,factor,WATER_SEV,Mountain,9,-0.0023692810457516256
+large,full,GBM,factor,WATER_GW_DECLINE,Mountain,9,-0.0004901960784313708
+large,full,GBM,factor,WATER_DROUGHT,Mountain,9,0.004493464052287566
+large,full,GBM,factor,FLOOD_RIVERINE,Mountain,9,-0.005964052287581722
+large,full,GBM,factor,FLOOD_COASTAL,Mountain,9,0.0
+large,full,GBM,factor,LAND_AG_VALUE_ACRE,Mountain,9,0.0011437908496731764
+large,full,GBM,factor,LAND_FARM_SHARE_PCT,Mountain,9,-0.020179738562091522
+large,full,GBM,factor,LAND_RES_VALUE_ACRE,Mountain,9,-0.0009803921568627416
+large,full,GBM,factor,CLIMATE_CDD_ANNUAL,Mountain,9,0.0005718954248365993
+large,full,GBM,factor,HAZF_EARTHQUAKE,Mountain,9,0.006781045751633985
+large,full,GBM,factor,HAZF_HURRICANE,Mountain,9,-8.169934640522847e-05
+large,full,GBM,factor,HAZF_TORNADO,Mountain,9,-0.00661764705882355
+large,full,GBM,factor,HAZF_WILDFIRE,Mountain,9,0.002287581699346397
+large,full,GBM,factor,HAZF_HAIL,Mountain,9,-0.0034313725490195957
+large,full,GBM,factor,HAZF_ICE_STORM,Mountain,9,-0.0007352941176470562
+large,full,GBM,factor,HAZF_HEAT_WAVE,Mountain,9,0.009558823529411708
+large,full,GBM,factor,HAZF_STRONG_WIND,Mountain,9,0.004003267973856195
+large,full,GBM,factor,HAZF_LIGHTNING,Mountain,9,-0.005392156862745079
+large,full,GBM,factor,POP_DENSITY_SQKM,Mountain,9,0.002450980392156854
+large,full,GBM,factor,POP_GROWTH_2020_23,Mountain,9,0.00032679738562091387
+large,full,GBM,factor,RUCC_2023,Mountain,9,0.04534313725490195
+large,full,GBM,factor,EDU_BACHELORS_PCT,Mountain,9,-0.009967320261437896
+large,full,GBM,factor,UNEMP_RATE_2023,Mountain,9,0.008823529411764675
+large,full,GBM,factor,MED_HH_INCOME_2022,Mountain,9,0.015522875816993409
+large,full,GBM,factor,POP_WITHIN_100KM,Mountain,9,-0.004820261437908546
+large,full,GBM,factor,TAX_DC_INCENTIVE,Mountain,9,0.0
+large,full,GBM,factor,TAX_NO_SALES_TAX,Mountain,9,0.0
+large,full,GBM,factor,CONN_IX_DIST_KM,Mountain,9,0.10383986928104576
+large,full,GBM,factor,CONN_MAJOR_IX_DIST_KM,Mountain,9,-0.0014705882352941345
+large,full,GBM,factor,AREA_SQKM,Mountain,9,0.023366013071895363
+large,full,GBM,factor,LAND_RES_MISSING,Mountain,9,0.0016339869281045694
+large,full,GBM,group,Electricity,Mountain,9,0.005228758169934622
+large,full,GBM,group,Grid,Mountain,9,0.08937908496732024
+large,full,GBM,group,Water,Mountain,9,-0.017892156862745145
+large,full,GBM,group,Hazards,Mountain,9,0.008741830065359424
+large,full,GBM,group,Land,Mountain,9,-0.018872549019607866
+large,full,GBM,group,Climate,Mountain,9,0.00032679738562091387
+large,full,GBM,group,People,Mountain,9,0.060130718954248354
+large,full,GBM,group,Tax,Mountain,9,0.0
+large,full,GBM,group,Connectivity,Mountain,9,0.09460784313725483
+large,full,GBM,group,Control,Mountain,9,0.014787581699346375
+large,full,GBM,factor,ELEC_IND_PRICE_CKWH,Pacific,9,0.04354838709677422
+large,full,GBM,factor,GRID_GEN_MW_50KM,Pacific,9,-0.024193548387096732
+large,full,GBM,factor,GRID_HV_PLANTS_50KM,Pacific,9,0.00609318996415773
+large,full,GBM,factor,GRID_DIST_345KV_KM,Pacific,9,0.01218637992831546
+large,full,GBM,factor,GRID_PROPOSED_MW_50KM,Pacific,9,0.08064516129032262
+large,full,GBM,factor,WATER_STRESS,Pacific,9,-0.002150537634408578
+large,full,GBM,factor,WATER_IAV,Pacific,9,-0.0007168458781361853
+large,full,GBM,factor,WATER_SEV,Pacific,9,-0.015949820788530467
+large,full,GBM,factor,WATER_GW_DECLINE,Pacific,9,-0.010394265232974842
+large,full,GBM,factor,WATER_DROUGHT,Pacific,9,-0.008781362007168392
+large,full,GBM,factor,FLOOD_RIVERINE,Pacific,9,-0.002150537634408578
+large,full,GBM,factor,FLOOD_COASTAL,Pacific,9,0.012544802867383575
+large,full,GBM,factor,LAND_AG_VALUE_ACRE,Pacific,9,0.013082437275985726
+large,full,GBM,factor,LAND_FARM_SHARE_PCT,Pacific,9,0.006451612903225823
+large,full,GBM,factor,LAND_RES_VALUE_ACRE,Pacific,9,-0.004480286738351191
+large,full,GBM,factor,CLIMATE_CDD_ANNUAL,Pacific,9,-0.003584229390680993
+large,full,GBM,factor,HAZF_EARTHQUAKE,Pacific,9,0.0021505376344086446
+large,full,GBM,factor,HAZF_HURRICANE,Pacific,9,-0.0003584229390680482
+large,full,GBM,factor,HAZF_TORNADO,Pacific,9,0.0007168458781362519
+large,full,GBM,factor,HAZF_WILDFIRE,Pacific,9,-0.009677419354838656
+large,full,GBM,factor,HAZF_HAIL,Pacific,9,0.0
+large,full,GBM,factor,HAZF_ICE_STORM,Pacific,9,0.013082437275985681
+large,full,GBM,factor,HAZF_HEAT_WAVE,Pacific,9,0.016129032258064547
+large,full,GBM,factor,HAZF_STRONG_WIND,Pacific,9,0.0
+large,full,GBM,factor,HAZF_LIGHTNING,Pacific,9,0.0
+large,full,GBM,factor,POP_DENSITY_SQKM,Pacific,9,-0.020609318996415736
+large,full,GBM,factor,POP_GROWTH_2020_23,Pacific,9,8.881784197001253e-17
+large,full,GBM,factor,RUCC_2023,Pacific,9,0.0030465949820788875
+large,full,GBM,factor,EDU_BACHELORS_PCT,Pacific,9,-0.058781362007168395
+large,full,GBM,factor,UNEMP_RATE_2023,Pacific,9,-0.001254480286738313
+large,full,GBM,factor,MED_HH_INCOME_2022,Pacific,9,0.00394265232974913
+large,full,GBM,factor,POP_WITHIN_100KM,Pacific,9,-0.05483870967741931
+large,full,GBM,factor,TAX_DC_INCENTIVE,Pacific,9,-0.0010752688172042558
+large,full,GBM,factor,TAX_NO_SALES_TAX,Pacific,9,0.0
+large,full,GBM,factor,CONN_IX_DIST_KM,Pacific,9,0.07491039426523301
+large,full,GBM,factor,CONN_MAJOR_IX_DIST_KM,Pacific,9,-0.006630824372759814
+large,full,GBM,factor,AREA_SQKM,Pacific,9,0.04551971326164876
+large,full,GBM,factor,LAND_RES_MISSING,Pacific,9,0.0021505376344086668
+large,full,GBM,group,Electricity,Pacific,9,0.05824372759856635
+large,full,GBM,group,Grid,Pacific,9,0.08924731182795706
+large,full,GBM,group,Water,Pacific,9,-0.053405017921146915
+large,full,GBM,group,Hazards,Pacific,9,0.004301075268817267
+large,full,GBM,group,Land,Pacific,9,0.0005376344086022167
+large,full,GBM,group,Climate,Pacific,9,-0.0028673835125447855
+large,full,GBM,group,People,Pacific,9,-0.06612903225806446
+large,full,GBM,group,Tax,Pacific,9,-0.001254480286738313
+large,full,GBM,group,Connectivity,Pacific,9,0.06630824372759861
+large,full,GBM,group,Control,Pacific,9,0.04139784946236567
+large,full,GBM,factor,ELEC_IND_PRICE_CKWH,South Atlantic,25,0.0036234458259325696
+large,full,GBM,factor,GRID_GEN_MW_50KM,South Atlantic,25,0.0024440497335702417
+large,full,GBM,factor,GRID_HV_PLANTS_50KM,South Atlantic,25,0.0030124333925400037
+large,full,GBM,factor,GRID_DIST_345KV_KM,South Atlantic,25,-0.000170515097690882
+large,full,GBM,factor,GRID_PROPOSED_MW_50KM,South Atlantic,25,0.00015630550621676954
+large,full,GBM,factor,WATER_STRESS,South Atlantic,25,0.001222024866785154
+large,full,GBM,factor,WATER_IAV,South Atlantic,25,0.012390763765541823
+large,full,GBM,factor,WATER_SEV,South Atlantic,25,-0.010245115452930609
+large,full,GBM,factor,WATER_GW_DECLINE,South Atlantic,25,0.0
+large,full,GBM,factor,WATER_DROUGHT,South Atlantic,25,-0.001477797513321466
+large,full,GBM,factor,FLOOD_RIVERINE,South Atlantic,25,-0.0026571936056837275
+large,full,GBM,factor,FLOOD_COASTAL,South Atlantic,25,7.104795737127301e-05
+large,full,GBM,factor,LAND_AG_VALUE_ACRE,South Atlantic,25,0.0066927175843695345
+large,full,GBM,factor,LAND_FARM_SHARE_PCT,South Atlantic,25,-0.006948490230905846
+large,full,GBM,factor,LAND_RES_VALUE_ACRE,South Atlantic,25,0.00947779751332154
+large,full,GBM,factor,CLIMATE_CDD_ANNUAL,South Atlantic,25,-0.0031261101243338805
+large,full,GBM,factor,HAZF_EARTHQUAKE,South Atlantic,25,0.012248667850799366
+large,full,GBM,factor,HAZF_HURRICANE,South Atlantic,25,0.0016767317939610394
+large,full,GBM,factor,HAZF_TORNADO,South Atlantic,25,0.0010799289520426968
+large,full,GBM,factor,HAZF_WILDFIRE,South Atlantic,25,0.002841918294849055
+large,full,GBM,factor,HAZF_HAIL,South Atlantic,25,-0.0027424511545292686
+large,full,GBM,factor,HAZF_ICE_STORM,South Atlantic,25,0.0044049733570160395
+large,full,GBM,factor,HAZF_HEAT_WAVE,South Atlantic,25,-0.015289520426287683
+large,full,GBM,factor,HAZF_STRONG_WIND,South Atlantic,25,-0.003126110124333814
+large,full,GBM,factor,HAZF_LIGHTNING,South Atlantic,25,0.0029698046181172665
+large,full,GBM,factor,POP_DENSITY_SQKM,South Atlantic,25,0.025492007104795777
+large,full,GBM,factor,POP_GROWTH_2020_23,South Atlantic,25,-0.0009378330373001509
+large,full,GBM,factor,RUCC_2023,South Atlantic,25,0.03138898756660748
+large,full,GBM,factor,EDU_BACHELORS_PCT,South Atlantic,25,0.008184724689165267
+large,full,GBM,factor,UNEMP_RATE_2023,South Atlantic,25,0.007587921847246948
+large,full,GBM,factor,MED_HH_INCOME_2022,South Atlantic,25,0.003865008880994747
+large,full,GBM,factor,POP_WITHIN_100KM,South Atlantic,25,0.012191829484902383
+large,full,GBM,factor,TAX_DC_INCENTIVE,South Atlantic,25,0.0
+large,full,GBM,factor,TAX_NO_SALES_TAX,South Atlantic,25,0.0
+large,full,GBM,factor,CONN_IX_DIST_KM,South Atlantic,25,0.022564831261101315
+large,full,GBM,factor,CONN_MAJOR_IX_DIST_KM,South Atlantic,25,0.006976909413854449
+large,full,GBM,factor,AREA_SQKM,South Atlantic,25,-0.0002699822380106243
+large,full,GBM,factor,LAND_RES_MISSING,South Atlantic,25,0.0015346358792185377
+large,full,GBM,group,Electricity,South Atlantic,25,0.005399644760213174
+large,full,GBM,group,Grid,South Atlantic,25,0.009648312611012465
+large,full,GBM,group,Water,South Atlantic,25,-0.0005541740674954943
+large,full,GBM,group,Hazards,South Atlantic,25,-0.01274600355239779
+large,full,GBM,group,Land,South Atlantic,25,0.007616341030195417
+large,full,GBM,group,Climate,South Atlantic,25,-0.008170515097690822
+large,full,GBM,group,People,South Atlantic,25,0.1276305506216697
+large,full,GBM,group,Tax,South Atlantic,25,0.0
+large,full,GBM,group,Connectivity,South Atlantic,25,0.033506216696270075
+large,full,GBM,group,Control,South Atlantic,25,0.000809946714032006
+large,full,GBM,factor,ELEC_IND_PRICE_CKWH,West North Central,14,-0.004020813623462671
+large,full,GBM,factor,GRID_GEN_MW_50KM,West North Central,14,-0.002365184484389804
+large,full,GBM,factor,GRID_HV_PLANTS_50KM,West North Central,14,-0.006220435193945062
+large,full,GBM,factor,GRID_DIST_345KV_KM,West North Central,14,-0.006196783349101231
+large,full,GBM,factor,GRID_PROPOSED_MW_50KM,West North Central,14,-0.0001419110690633829
+large,full,GBM,factor,WATER_STRESS,West North Central,14,0.001963103122043486
+large,full,GBM,factor,WATER_IAV,West North Central,14,-0.00612582781456954
+large,full,GBM,factor,WATER_SEV,West North Central,14,0.00026017029328284647
+large,full,GBM,factor,WATER_GW_DECLINE,West North Central,14,-0.001986754966887405
+large,full,GBM,factor,WATER_DROUGHT,West North Central,14,0.0005439924314096567
+large,full,GBM,factor,FLOOD_RIVERINE,West North Central,14,-0.0026490066225165697
+large,full,GBM,factor,FLOOD_COASTAL,West North Central,14,0.0
+large,full,GBM,factor,LAND_AG_VALUE_ACRE,West North Central,14,-0.00130085146641441
+large,full,GBM,factor,LAND_FARM_SHARE_PCT,West North Central,14,-0.006669820245979241
+large,full,GBM,factor,LAND_RES_VALUE_ACRE,West North Central,14,0.025094607379375543
+large,full,GBM,factor,CLIMATE_CDD_ANNUAL,West North Central,14,7.095553453171367e-05
+large,full,GBM,factor,HAZF_EARTHQUAKE,West North Central,14,-0.005179754020813632
+large,full,GBM,factor,HAZF_HURRICANE,West North Central,14,0.001986754966887405
+large,full,GBM,factor,HAZF_TORNADO,West North Central,14,0.003571428571428581
+large,full,GBM,factor,HAZF_WILDFIRE,West North Central,14,0.0031693472090823073
+large,full,GBM,factor,HAZF_HAIL,West North Central,14,0.00030747398297068516
+large,full,GBM,factor,HAZF_ICE_STORM,West North Central,14,0.0026253547776726284
+large,full,GBM,factor,HAZF_HEAT_WAVE,West North Central,14,0.009342478713339597
+large,full,GBM,factor,HAZF_STRONG_WIND,West North Central,14,0.00037842951750235445
+large,full,GBM,factor,HAZF_LIGHTNING,West North Central,14,-0.000307473982970663
+large,full,GBM,factor,POP_DENSITY_SQKM,West North Central,14,0.02483443708609272
+large,full,GBM,factor,POP_GROWTH_2020_23,West North Central,14,-0.005061494796594168
+large,full,GBM,factor,RUCC_2023,West North Central,14,0.03178807947019868
+large,full,GBM,factor,EDU_BACHELORS_PCT,West North Central,14,0.0073557237464521915
+large,full,GBM,factor,UNEMP_RATE_2023,West North Central,14,-0.0003547776726584573
+large,full,GBM,factor,MED_HH_INCOME_2022,West North Central,14,0.012393566698202485
+large,full,GBM,factor,POP_WITHIN_100KM,West North Central,14,-0.00042573320719014874
+large,full,GBM,factor,TAX_DC_INCENTIVE,West North Central,14,0.0
+large,full,GBM,factor,TAX_NO_SALES_TAX,West North Central,14,0.0
+large,full,GBM,factor,CONN_IX_DIST_KM,West North Central,14,0.0397587511825922
+large,full,GBM,factor,CONN_MAJOR_IX_DIST_KM,West North Central,14,0.003949858088930891
+large,full,GBM,factor,AREA_SQKM,West North Central,14,0.01877956480605485
+large,full,GBM,factor,LAND_RES_MISSING,West North Central,14,0.0
+large,full,GBM,group,Electricity,West North Central,14,-0.004257332071901621
+large,full,GBM,group,Grid,West North Central,14,0.023178807947019854
+large,full,GBM,group,Water,West North Central,14,0.004470198675496695
+large,full,GBM,group,Hazards,West North Central,14,0.021381267738883648
+large,full,GBM,group,Land,West North Central,14,0.015302743614001857
+large,full,GBM,group,Climate,West North Central,14,0.0012062440870388436
+large,full,GBM,group,People,West North Central,14,0.07152317880794704
+large,full,GBM,group,Tax,West North Central,14,0.0
+large,full,GBM,group,Connectivity,West North Central,14,0.050141911069063315
+large,full,GBM,group,Control,West North Central,14,0.018590350047303694
+large,full,GBM,factor,ELEC_IND_PRICE_CKWH,West South Central,19,-0.0006301785505893554
+large,full,GBM,factor,GRID_GEN_MW_50KM,West South Central,19,0.007282063251254511
+large,full,GBM,factor,GRID_HV_PLANTS_50KM,West South Central,19,-0.0085424203524332
+large,full,GBM,factor,GRID_DIST_345KV_KM,West South Central,19,0.00415451044462598
+large,full,GBM,factor,GRID_PROPOSED_MW_50KM,West South Central,19,0.037694013303769404
+large,full,GBM,factor,WATER_STRESS,West South Central,19,-0.01246353133387792
+large,full,GBM,factor,WATER_IAV,West South Central,19,-0.002123935114949305
+large,full,GBM,factor,WATER_SEV,West South Central,19,-0.003197572645582958
+large,full,GBM,factor,WATER_GW_DECLINE,West South Central,19,0.0012603571011786218
+large,full,GBM,factor,WATER_DROUGHT,West South Central,19,0.0004667989263624772
+large,full,GBM,factor,FLOOD_RIVERINE,West South Central,19,0.003827751196172202
+large,full,GBM,factor,FLOOD_COASTAL,West South Central,19,-0.004177850390944116
+large,full,GBM,factor,LAND_AG_VALUE_ACRE,West South Central,19,0.0014237367254055
+large,full,GBM,factor,LAND_FARM_SHARE_PCT,West South Central,19,0.003757731357217886
+large,full,GBM,factor,LAND_RES_VALUE_ACRE,West South Central,19,0.0034076321624459728
+large,full,GBM,factor,CLIMATE_CDD_ANNUAL,West South Central,19,0.0006768584432255587
+large,full,GBM,factor,HAZF_EARTHQUAKE,West South Central,19,-0.0014937565643599493
+large,full,GBM,factor,HAZF_HURRICANE,West South Central,19,0.0051814680826234305
+large,full,GBM,factor,HAZF_TORNADO,West South Central,19,-0.0031508927529466657
+large,full,GBM,factor,HAZF_WILDFIRE,West South Central,19,0.0006535184969074237
+large,full,GBM,factor,HAZF_HAIL,West South Central,19,-7.001983895438268e-05
+large,full,GBM,factor,HAZF_ICE_STORM,West South Central,19,-0.0006768584432255808
+large,full,GBM,factor,HAZF_HEAT_WAVE,West South Central,19,-0.006278445559575218
+large,full,GBM,factor,HAZF_STRONG_WIND,West South Central,19,2.3339946318090554e-05
+large,full,GBM,factor,HAZF_LIGHTNING,West South Central,19,-0.001493756564359927
+large,full,GBM,factor,POP_DENSITY_SQKM,West South Central,19,0.003594351732991008
+large,full,GBM,factor,POP_GROWTH_2020_23,West South Central,19,0.0004901388726805455
+large,full,GBM,factor,RUCC_2023,West South Central,19,-0.006068386042712115
+large,full,GBM,factor,EDU_BACHELORS_PCT,West South Central,19,-0.001096977476951877
+large,full,GBM,factor,UNEMP_RATE_2023,West South Central,19,-0.005531567277395344
+large,full,GBM,factor,MED_HH_INCOME_2022,West South Central,19,0.01015287664838369
+large,full,GBM,factor,POP_WITHIN_100KM,West South Central,19,0.0014470766717236572
+large,full,GBM,factor,TAX_DC_INCENTIVE,West South Central,19,0.0
+large,full,GBM,factor,TAX_NO_SALES_TAX,West South Central,19,0.0
+large,full,GBM,factor,CONN_IX_DIST_KM,West South Central,19,0.007958921694480047
+large,full,GBM,factor,CONN_MAJOR_IX_DIST_KM,West South Central,19,-0.0019372155444042694
+large,full,GBM,factor,AREA_SQKM,West South Central,19,0.014307387093009627
+large,full,GBM,factor,LAND_RES_MISSING,West South Central,19,0.0026374139339479406
+large,full,GBM,group,Electricity,West South Central,19,-0.000583498657953152
+large,full,GBM,group,Grid,West South Central,19,0.039887968257673025
+large,full,GBM,group,Water,West South Central,19,-0.010082856809429375
+large,full,GBM,group,Hazards,West South Central,19,0.0007702182284980763
+large,full,GBM,group,Land,West South Central,19,-0.004201190337262228
+large,full,GBM,group,Climate,West South Central,19,0.0016804761349048735
+large,full,GBM,group,People,West South Central,19,0.019698914692496204
+large,full,GBM,group,Tax,West South Central,19,0.0
+large,full,GBM,group,Connectivity,West South Central,19,0.0028941533434473144
+large,full,GBM,group,Control,West South Central,19,0.021426070720037306
+large,main,LR,factor,ELEC_IND_PRICE_CKWH,East North Central,20,-0.017098321342925594
+large,main,LR,factor,GRID_GEN_MW_50KM,East North Central,20,0.006402877697841714
+large,main,LR,factor,GRID_HV_PLANTS_50KM,East North Central,20,-0.0013189448441247142
+large,main,LR,factor,GRID_DIST_345KV_KM,East North Central,20,0.0008872901678657064
+large,main,LR,factor,WATER_STRESS,East North Central,20,-0.0003357314148681345
+large,main,LR,factor,WATER_IAV,East North Central,20,0.00023980815347719454
+large,main,LR,factor,WATER_SEV,East North Central,20,0.0023501199040767418
+large,main,LR,factor,WATER_GW_DECLINE,East North Central,20,0.0009832134292566464
+large,main,LR,factor,WATER_DROUGHT,East North Central,20,0.0018705035971222639
+large,main,LR,factor,FLOOD_RIVERINE,East North Central,20,0.002422062350119947
+large,main,LR,factor,FLOOD_COASTAL,East North Central,20,0.0
+large,main,LR,factor,LAND_AG_VALUE_ACRE,East North Central,20,-0.0066906474820144
+large,main,LR,factor,LAND_FARM_SHARE_PCT,East North Central,20,-0.0002877697841726423
+large,main,LR,factor,LAND_RES_VALUE_ACRE,East North Central,20,-0.0018465227817745732
+large,main,LR,factor,CLIMATE_CDD_ANNUAL,East North Central,20,-0.0003117505995203773
+large,main,LR,factor,HAZF_EARTHQUAKE,East North Central,20,-7.194244604311618e-05
+large,main,LR,factor,HAZF_HURRICANE,East North Central,20,-0.0013189448441246697
+large,main,LR,factor,HAZF_TORNADO,East North Central,20,-0.004604316546762588
+large,main,LR,factor,HAZF_WILDFIRE,East North Central,20,4.7961630695492194e-05
+large,main,LR,factor,HAZF_HAIL,East North Central,20,0.0004076738609112507
+large,main,LR,factor,HAZF_ICE_STORM,East North Central,20,0.0017026378896882299
+large,main,LR,factor,HAZF_HEAT_WAVE,East North Central,20,0.0006954436450839375
+large,main,LR,factor,HAZF_STRONG_WIND,East North Central,20,0.00023980815347728334
+large,main,LR,factor,HAZF_LIGHTNING,East North Central,20,0.00021582733812945952
+large,main,LR,factor,POP_DENSITY_SQKM,East North Central,20,0.2024940047961631
+large,main,LR,factor,POP_GROWTH_2020_23,East North Central,20,-0.0009112709832134192
+large,main,LR,factor,RUCC_2023,East North Central,20,0.01683453237410073
+large,main,LR,factor,EDU_BACHELORS_PCT,East North Central,20,0.00023980815347723894
+large,main,LR,factor,UNEMP_RATE_2023,East North Central,20,0.00014388489208638777
+large,main,LR,factor,MED_HH_INCOME_2022,East North Central,20,0.051654676258992824
+large,main,LR,factor,POP_WITHIN_100KM,East North Central,20,-0.0019424460431654467
+large,main,LR,factor,TAX_DC_INCENTIVE,East North Central,20,0.0
+large,main,LR,factor,TAX_NO_SALES_TAX,East North Central,20,0.0
+large,main,LR,factor,AREA_SQKM,East North Central,20,7.194244604316057e-05
+large,main,LR,factor,LAND_RES_MISSING,East North Central,20,0.0022302158273381336
+large,main,LR,group,Electricity,East North Central,20,-0.00899280575539565
+large,main,LR,group,Grid,East North Central,20,0.028729016786570694
+large,main,LR,group,Water,East North Central,20,0.004220623501199028
+large,main,LR,group,Hazards,East North Central,20,-0.005635491606714638
+large,main,LR,group,Land,East North Central,20,0.0
+large,main,LR,group,Climate,East North Central,20,0.001151079136690658
+large,main,LR,group,People,East North Central,20,0.3276019184652279
+large,main,LR,group,Tax,East North Central,20,0.0
+large,main,LR,group,Control,East North Central,20,0.007074340527577961
+large,main,LR,factor,ELEC_IND_PRICE_CKWH,East South Central,13,-0.001665570896340185
+large,main,LR,factor,GRID_GEN_MW_50KM,East South Central,13,0.014113521805829454
+large,main,LR,factor,GRID_HV_PLANTS_50KM,East South Central,13,0.0007889546351084631
+large,main,LR,factor,GRID_DIST_345KV_KM,East South Central,13,-4.4408920985006264e-17
+large,main,LR,factor,WATER_STRESS,East South Central,13,0.0015779092702169484
+large,main,LR,factor,WATER_IAV,East South Central,13,0.0008327854481700259
+large,main,LR,factor,WATER_SEV,East South Central,13,0.0016655708963400073
+large,main,LR,factor,WATER_GW_DECLINE,East South Central,13,-0.0004821389436774126
+large,main,LR,factor,WATER_DROUGHT,East South Central,13,-0.0006574621959238413
+large,main,LR,factor,FLOOD_RIVERINE,East South Central,13,0.00048213894367730157
+large,main,LR,factor,FLOOD_COASTAL,East South Central,13,-0.0007012930089853597
+large,main,LR,factor,LAND_AG_VALUE_ACRE,East South Central,13,0.005303528380451383
+large,main,LR,factor,LAND_FARM_SHARE_PCT,East South Central,13,-0.001227262765724335
+large,main,LR,factor,LAND_RES_VALUE_ACRE,East South Central,13,0.0034188034188033845
+large,main,LR,factor,CLIMATE_CDD_ANNUAL,East South Central,13,0.007889546351084764
+large,main,LR,factor,HAZF_EARTHQUAKE,East South Central,13,-4.3830813061651594e-05
+large,main,LR,factor,HAZF_HURRICANE,East South Central,13,0.013324567170720947
+large,main,LR,factor,HAZF_TORNADO,East South Central,13,-0.005785667324128929
+large,main,LR,factor,HAZF_WILDFIRE,East South Central,13,0.0
+large,main,LR,factor,HAZF_HAIL,East South Central,13,-2.2204460492503132e-17
+large,main,LR,factor,HAZF_ICE_STORM,East South Central,13,0.002629848783694877
+large,main,LR,factor,HAZF_HEAT_WAVE,East South Central,13,-0.0028490028490028687
+large,main,LR,factor,HAZF_STRONG_WIND,East South Central,13,0.0021477098400174643
+large,main,LR,factor,HAZF_LIGHTNING,East South Central,13,-0.0013587552049091345
+large,main,LR,factor,POP_DENSITY_SQKM,East South Central,13,0.04006136313828619
+large,main,LR,factor,POP_GROWTH_2020_23,East South Central,13,0.005654174884944063
+large,main,LR,factor,RUCC_2023,East South Central,13,0.001621740083278489
+large,main,LR,factor,EDU_BACHELORS_PCT,East South Central,13,-0.0006136313828622563
+large,main,LR,factor,UNEMP_RATE_2023,East South Central,13,0.002410694718387041
+large,main,LR,factor,MED_HH_INCOME_2022,East South Central,13,0.028709182555336343
+large,main,LR,factor,POP_WITHIN_100KM,East South Central,13,-8.766162612312556e-05
+large,main,LR,factor,TAX_DC_INCENTIVE,East South Central,13,0.0
+large,main,LR,factor,TAX_NO_SALES_TAX,East South Central,13,0.0
+large,main,LR,factor,AREA_SQKM,East South Central,13,0.03339907955292563
+large,main,LR,factor,LAND_RES_MISSING,East South Central,13,0.007582730659653691
+large,main,LR,group,Electricity,East South Central,13,-0.00135875520490909
+large,main,LR,group,Grid,East South Central,13,0.018145956607495007
+large,main,LR,group,Water,East South Central,13,-0.0007889546351085519
+large,main,LR,group,Hazards,East South Central,13,0.002279202279202219
+large,main,LR,group,Land,East South Central,13,0.010344071882533345
+large,main,LR,group,Climate,East South Central,13,0.005347359193512991
+large,main,LR,group,People,East South Central,13,0.24207758053911896
+large,main,LR,group,Tax,East South Central,13,0.0
+large,main,LR,group,Control,East South Central,13,0.029410475564321636
+large,main,LR,factor,ELEC_IND_PRICE_CKWH,Mid-Atlantic,7,-0.006993006993006978
+large,main,LR,factor,GRID_GEN_MW_50KM,Mid-Atlantic,7,0.027972027972028003
+large,main,LR,factor,GRID_HV_PLANTS_50KM,Mid-Atlantic,7,0.0027972027972028137
+large,main,LR,factor,GRID_DIST_345KV_KM,Mid-Atlantic,7,0.017782217782217825
+large,main,LR,factor,WATER_STRESS,Mid-Atlantic,7,-0.003996003996003949
+large,main,LR,factor,WATER_IAV,Mid-Atlantic,7,-0.015184815184815136
+large,main,LR,factor,WATER_SEV,Mid-Atlantic,7,0.0015984015984015886
+large,main,LR,factor,WATER_GW_DECLINE,Mid-Atlantic,7,0.0011988011988012248
+large,main,LR,factor,WATER_DROUGHT,Mid-Atlantic,7,0.0013986013986013956
+large,main,LR,factor,FLOOD_RIVERINE,Mid-Atlantic,7,-0.0043956043956043574
+large,main,LR,factor,FLOOD_COASTAL,Mid-Atlantic,7,-0.055944055944055916
+large,main,LR,factor,LAND_AG_VALUE_ACRE,Mid-Atlantic,7,-0.02097902097902098
+large,main,LR,factor,LAND_FARM_SHARE_PCT,Mid-Atlantic,7,-0.0027972027972028137
+large,main,LR,factor,LAND_RES_VALUE_ACRE,Mid-Atlantic,7,0.008391608391608418
+large,main,LR,factor,CLIMATE_CDD_ANNUAL,Mid-Atlantic,7,0.005194805194805219
+large,main,LR,factor,HAZF_EARTHQUAKE,Mid-Atlantic,7,0.0
+large,main,LR,factor,HAZF_HURRICANE,Mid-Atlantic,7,-0.08691308691308694
+large,main,LR,factor,HAZF_TORNADO,Mid-Atlantic,7,-0.006793206793206763
+large,main,LR,factor,HAZF_WILDFIRE,Mid-Atlantic,7,-0.00039960039960038605
+large,main,LR,factor,HAZF_HAIL,Mid-Atlantic,7,0.0039960039960040385
+large,main,LR,factor,HAZF_ICE_STORM,Mid-Atlantic,7,-0.0017982017982018038
+large,main,LR,factor,HAZF_HEAT_WAVE,Mid-Atlantic,7,0.001998001998001997
+large,main,LR,factor,HAZF_STRONG_WIND,Mid-Atlantic,7,-0.007192807192807149
+large,main,LR,factor,HAZF_LIGHTNING,Mid-Atlantic,7,0.0007992007992008165
+large,main,LR,factor,POP_DENSITY_SQKM,Mid-Atlantic,7,0.12687312687312693
+large,main,LR,factor,POP_GROWTH_2020_23,Mid-Atlantic,7,-0.0025974025974026204
+large,main,LR,factor,RUCC_2023,Mid-Atlantic,7,0.005394605394605412
+large,main,LR,factor,EDU_BACHELORS_PCT,Mid-Atlantic,7,0.005594405594405627
+large,main,LR,factor,UNEMP_RATE_2023,Mid-Atlantic,7,0.0009990009990010317
+large,main,LR,factor,MED_HH_INCOME_2022,Mid-Atlantic,7,0.040559440559440586
+large,main,LR,factor,POP_WITHIN_100KM,Mid-Atlantic,7,-0.001998001998001997
+large,main,LR,factor,TAX_DC_INCENTIVE,Mid-Atlantic,7,0.0
+large,main,LR,factor,TAX_NO_SALES_TAX,Mid-Atlantic,7,0.0
+large,main,LR,factor,AREA_SQKM,Mid-Atlantic,7,-0.014385614385614365
+large,main,LR,factor,LAND_RES_MISSING,Mid-Atlantic,7,-0.002797202797202747
+large,main,LR,group,Electricity,Mid-Atlantic,7,-0.0003996003996004083
+large,main,LR,group,Grid,Mid-Atlantic,7,0.058541458541458556
+large,main,LR,group,Water,Mid-Atlantic,7,-0.0035964035964035634
+large,main,LR,group,Hazards,Mid-Atlantic,7,-0.0657342657342657
+large,main,LR,group,Land,Mid-Atlantic,7,-0.022377622377622374
+large,main,LR,group,Climate,Mid-Atlantic,7,0.011388611388611403
+large,main,LR,group,People,Mid-Atlantic,7,0.2901098901098901
+large,main,LR,group,Tax,Mid-Atlantic,7,0.0
+large,main,LR,group,Control,Mid-Atlantic,7,-0.0065934065934065925
+large,main,LR,factor,ELEC_IND_PRICE_CKWH,Mountain,9,0.011274509803921506
+large,main,LR,factor,GRID_GEN_MW_50KM,Mountain,9,0.04232026143790846
+large,main,LR,factor,GRID_HV_PLANTS_50KM,Mountain,9,0.0017156862745096868
+large,main,LR,factor,GRID_DIST_345KV_KM,Mountain,9,0.00669934640522869
+large,main,LR,factor,WATER_STRESS,Mountain,9,0.009395424836601229
+large,main,LR,factor,WATER_IAV,Mountain,9,-0.0035947712418301636
+large,main,LR,factor,WATER_SEV,Mountain,9,0.002614379084967222
+large,main,LR,factor,WATER_GW_DECLINE,Mountain,9,-0.0005718954248366215
+large,main,LR,factor,WATER_DROUGHT,Mountain,9,0.0031045751633986597
+large,main,LR,factor,FLOOD_RIVERINE,Mountain,9,0.00196078431372535
+large,main,LR,factor,FLOOD_COASTAL,Mountain,9,0.0005718954248365993
+large,main,LR,factor,LAND_AG_VALUE_ACRE,Mountain,9,-0.013235294117647168
+large,main,LR,factor,LAND_FARM_SHARE_PCT,Mountain,9,-0.00024509803921575203
+large,main,LR,factor,LAND_RES_VALUE_ACRE,Mountain,9,0.0070261437908495815
+large,main,LR,factor,CLIMATE_CDD_ANNUAL,Mountain,9,0.0015522875816993188
+large,main,LR,factor,HAZF_EARTHQUAKE,Mountain,9,0.005147058823529327
+large,main,LR,factor,HAZF_HURRICANE,Mountain,9,-0.0006535947712419165
+large,main,LR,factor,HAZF_TORNADO,Mountain,9,-0.001388888888888995
+large,main,LR,factor,HAZF_WILDFIRE,Mountain,9,-0.005065359477124299
+large,main,LR,factor,HAZF_HAIL,Mountain,9,0.0008986928104574466
+large,main,LR,factor,HAZF_ICE_STORM,Mountain,9,-0.00032679738562091387
+large,main,LR,factor,HAZF_HEAT_WAVE,Mountain,9,-0.005882352941176561
+large,main,LR,factor,HAZF_STRONG_WIND,Mountain,9,0.00539215686274499
+large,main,LR,factor,HAZF_LIGHTNING,Mountain,9,-0.0049836601307190476
+large,main,LR,factor,POP_DENSITY_SQKM,Mountain,9,0.17459150326797376
+large,main,LR,factor,POP_GROWTH_2020_23,Mountain,9,-0.0009803921568628082
+large,main,LR,factor,RUCC_2023,Mountain,9,0.03521241830065347
+large,main,LR,factor,EDU_BACHELORS_PCT,Mountain,9,-0.0013888888888889505
+large,main,LR,factor,UNEMP_RATE_2023,Mountain,9,-0.001225490196078516
+large,main,LR,factor,MED_HH_INCOME_2022,Mountain,9,0.045098039215686184
+large,main,LR,factor,POP_WITHIN_100KM,Mountain,9,-0.013643790849673288
+large,main,LR,factor,TAX_DC_INCENTIVE,Mountain,9,0.04101307189542476
+large,main,LR,factor,TAX_NO_SALES_TAX,Mountain,9,-0.03210784313725497
+large,main,LR,factor,AREA_SQKM,Mountain,9,-0.0205065359477125
+large,main,LR,factor,LAND_RES_MISSING,Mountain,9,0.0111928104575163
+large,main,LR,group,Electricity,Mountain,9,0.011846405228758105
+large,main,LR,group,Grid,Mountain,9,0.06364379084967312
+large,main,LR,group,Water,Mountain,9,0.0025326797385619936
+large,main,LR,group,Hazards,Mountain,9,-0.019281045751634095
+large,main,LR,group,Land,Mountain,9,0.004738562091503184
+large,main,LR,group,Climate,Mountain,9,0.0009803921568626972
+large,main,LR,group,People,Mountain,9,0.20890522875816986
+large,main,LR,group,Tax,Mountain,9,0.004901960784313664
+large,main,LR,group,Control,Mountain,9,-0.026143790849673332
+large,main,LR,factor,ELEC_IND_PRICE_CKWH,Pacific,9,0.041756272401433744
+large,main,LR,factor,GRID_GEN_MW_50KM,Pacific,9,0.018279569892473202
+large,main,LR,factor,GRID_HV_PLANTS_50KM,Pacific,9,0.006093189964157764
+large,main,LR,factor,GRID_DIST_345KV_KM,Pacific,9,0.0028673835125448523
+large,main,LR,factor,WATER_STRESS,Pacific,9,-0.004838709677419261
+large,main,LR,factor,WATER_IAV,Pacific,9,-0.0008960573476701761
+large,main,LR,factor,WATER_SEV,Pacific,9,-0.003225806451612834
+large,main,LR,factor,WATER_GW_DECLINE,Pacific,9,-0.00035842293906802604
+large,main,LR,factor,WATER_DROUGHT,Pacific,9,-0.0035842293906809264
+large,main,LR,factor,FLOOD_RIVERINE,Pacific,9,0.007347670250896133
+large,main,LR,factor,FLOOD_COASTAL,Pacific,9,0.005555555555555669
+large,main,LR,factor,LAND_AG_VALUE_ACRE,Pacific,9,0.01774193548387105
+large,main,LR,factor,LAND_FARM_SHARE_PCT,Pacific,9,0.00017921146953407962
+large,main,LR,factor,LAND_RES_VALUE_ACRE,Pacific,9,-0.0017921146953404632
+large,main,LR,factor,CLIMATE_CDD_ANNUAL,Pacific,9,-0.0017921146953404187
+large,main,LR,factor,HAZF_EARTHQUAKE,Pacific,9,-0.06648745519713253
+large,main,LR,factor,HAZF_HURRICANE,Pacific,9,0.0
+large,main,LR,factor,HAZF_TORNADO,Pacific,9,-0.0021505376344085336
+large,main,LR,factor,HAZF_WILDFIRE,Pacific,9,0.0005376344086021834
+large,main,LR,factor,HAZF_HAIL,Pacific,9,-0.004121863799283099
+large,main,LR,factor,HAZF_ICE_STORM,Pacific,9,0.008781362007168525
+large,main,LR,factor,HAZF_HEAT_WAVE,Pacific,9,-0.0003584229390680038
+large,main,LR,factor,HAZF_STRONG_WIND,Pacific,9,-0.003046594982078843
+large,main,LR,factor,HAZF_LIGHTNING,Pacific,9,0.0030465949820789096
+large,main,LR,factor,POP_DENSITY_SQKM,Pacific,9,0.005197132616487532
+large,main,LR,factor,POP_GROWTH_2020_23,Pacific,9,-0.00878136200716837
+large,main,LR,factor,RUCC_2023,Pacific,9,0.016129032258064578
+large,main,LR,factor,EDU_BACHELORS_PCT,Pacific,9,-0.0026881720430106835
+large,main,LR,factor,UNEMP_RATE_2023,Pacific,9,0.007885304659498327
+large,main,LR,factor,MED_HH_INCOME_2022,Pacific,9,0.007526881720430178
+large,main,LR,factor,POP_WITHIN_100KM,Pacific,9,-0.0003584229390680482
+large,main,LR,factor,TAX_DC_INCENTIVE,Pacific,9,0.017562724014336985
+large,main,LR,factor,TAX_NO_SALES_TAX,Pacific,9,-0.051075268817204214
+large,main,LR,factor,AREA_SQKM,Pacific,9,-0.001971326164874454
+large,main,LR,factor,LAND_RES_MISSING,Pacific,9,0.001075268817204389
+large,main,LR,group,Electricity,Pacific,9,0.03691756272401442
+large,main,LR,group,Grid,Pacific,9,0.031003584229390757
+large,main,LR,group,Water,Pacific,9,-0.006272401433691654
+large,main,LR,group,Hazards,Pacific,9,-0.037992831541218575
+large,main,LR,group,Land,Pacific,9,0.012903225806451679
+large,main,LR,group,Climate,Pacific,9,-0.003225806451612856
+large,main,LR,group,People,Pacific,9,0.06863799283154129
+large,main,LR,group,Tax,Pacific,9,-0.0105734767025089
+large,main,LR,group,Control,Pacific,9,0.0025089605734767927
+large,main,LR,factor,ELEC_IND_PRICE_CKWH,South Atlantic,25,0.001804618117229051
+large,main,LR,factor,GRID_GEN_MW_50KM,South Atlantic,25,-0.005101243339254058
+large,main,LR,factor,GRID_HV_PLANTS_50KM,South Atlantic,25,-0.0009804618117230212
+large,main,LR,factor,GRID_DIST_345KV_KM,South Atlantic,25,-0.003509769094138626
+large,main,LR,factor,WATER_STRESS,South Atlantic,25,8.52575488453633e-05
+large,main,LR,factor,WATER_IAV,South Atlantic,25,2.8419182948424825e-05
+large,main,LR,factor,WATER_SEV,South Atlantic,25,-0.01122557726465372
+large,main,LR,factor,WATER_GW_DECLINE,South Atlantic,25,-1.4209591474312334e-05
+large,main,LR,factor,WATER_DROUGHT,South Atlantic,25,-0.0027140319715808882
+large,main,LR,factor,FLOOD_RIVERINE,South Atlantic,25,0.0015062166962699131
+large,main,LR,factor,FLOOD_COASTAL,South Atlantic,25,0.00021314387211357477
+large,main,LR,factor,LAND_AG_VALUE_ACRE,South Atlantic,25,-0.00017051509769103746
+large,main,LR,factor,LAND_FARM_SHARE_PCT,South Atlantic,25,-0.00289875666074606
+large,main,LR,factor,LAND_RES_VALUE_ACRE,South Atlantic,25,0.0007957371225576715
+large,main,LR,factor,CLIMATE_CDD_ANNUAL,South Atlantic,25,-0.005655417406749619
+large,main,LR,factor,HAZF_EARTHQUAKE,South Atlantic,25,-0.0018046181172292064
+large,main,LR,factor,HAZF_HURRICANE,South Atlantic,25,0.1444831261101243
+large,main,LR,factor,HAZF_TORNADO,South Atlantic,25,-0.0028419182948490997
+large,main,LR,factor,HAZF_WILDFIRE,South Atlantic,25,-0.0010941385435169204
+large,main,LR,factor,HAZF_HAIL,South Atlantic,25,-0.0061811722912966886
+large,main,LR,factor,HAZF_ICE_STORM,South Atlantic,25,-0.017250444049733638
+large,main,LR,factor,HAZF_HEAT_WAVE,South Atlantic,25,0.0022024866785079087
+large,main,LR,factor,HAZF_STRONG_WIND,South Atlantic,25,-0.008213143872113738
+large,main,LR,factor,HAZF_LIGHTNING,South Atlantic,25,-0.001676731793961017
+large,main,LR,factor,POP_DENSITY_SQKM,South Atlantic,25,0.09233392539964466
+large,main,LR,factor,POP_GROWTH_2020_23,South Atlantic,25,-0.0017619893428064692
+large,main,LR,factor,RUCC_2023,South Atlantic,25,0.0110124333925399
+large,main,LR,factor,EDU_BACHELORS_PCT,South Atlantic,25,-0.0008952042628775248
+large,main,LR,factor,UNEMP_RATE_2023,South Atlantic,25,-0.0021882770870338187
+large,main,LR,factor,MED_HH_INCOME_2022,South Atlantic,25,0.024028419182948423
+large,main,LR,factor,POP_WITHIN_100KM,South Atlantic,25,-0.001236234458259422
+large,main,LR,factor,TAX_DC_INCENTIVE,South Atlantic,25,0.0028703374777974576
+large,main,LR,factor,TAX_NO_SALES_TAX,South Atlantic,25,-0.002841918294849077
+large,main,LR,factor,AREA_SQKM,South Atlantic,25,0.015460035523978611
+large,main,LR,factor,LAND_RES_MISSING,South Atlantic,25,0.0006962699822379292
+large,main,LR,group,Electricity,South Atlantic,25,0.003495559502664247
+large,main,LR,group,Grid,South Atlantic,25,-0.006763765541740785
+large,main,LR,group,Water,South Atlantic,25,-0.007772646536412164
+large,main,LR,group,Hazards,South Atlantic,25,0.0646820603907637
+large,main,LR,group,Land,South Atlantic,25,0.002245115452930646
+large,main,LR,group,Climate,South Atlantic,25,0.0002984014209590491
+large,main,LR,group,People,South Atlantic,25,0.23119005328596795
+large,main,LR,group,Tax,South Atlantic,25,0.00045470692717581863
+large,main,LR,group,Control,South Atlantic,25,0.006920071047957288
+large,main,LR,factor,ELEC_IND_PRICE_CKWH,West North Central,14,0.006882686849574315
+large,main,LR,factor,GRID_GEN_MW_50KM,West North Central,14,0.02471617786187332
+large,main,LR,factor,GRID_HV_PLANTS_50KM,West North Central,14,-0.0008278145695363559
+large,main,LR,factor,GRID_DIST_345KV_KM,West North Central,14,-0.002507095553453076
+large,main,LR,factor,WATER_STRESS,West North Central,14,-0.0003311258278144713
+large,main,LR,factor,WATER_IAV,West North Central,14,0.002412488174077687
+large,main,LR,factor,WATER_SEV,West North Central,14,0.0003074739829707074
+large,main,LR,factor,WATER_GW_DECLINE,West North Central,14,-0.0005203405865656041
+large,main,LR,factor,WATER_DROUGHT,West North Central,14,-0.0011116367076631438
+large,main,LR,factor,FLOOD_RIVERINE,West North Central,14,0.00021286660359514097
+large,main,LR,factor,FLOOD_COASTAL,West North Central,14,0.0
+large,main,LR,factor,LAND_AG_VALUE_ACRE,West North Central,14,-0.002554399243140937
+large,main,LR,factor,LAND_FARM_SHARE_PCT,West North Central,14,-0.004304635761589348
+large,main,LR,factor,LAND_RES_VALUE_ACRE,West North Central,14,0.00021286660359514097
+large,main,LR,factor,CLIMATE_CDD_ANNUAL,West North Central,14,-0.010761589403973426
+large,main,LR,factor,HAZF_EARTHQUAKE,West North Central,14,0.0004020813623463404
+large,main,LR,factor,HAZF_HURRICANE,West North Central,14,0.002010406811731391
+large,main,LR,factor,HAZF_TORNADO,West North Central,14,0.0007568590350047532
+large,main,LR,factor,HAZF_WILDFIRE,West North Central,14,-2.365184484385274e-05
+large,main,LR,factor,HAZF_HAIL,West North Central,14,0.0028382213812677692
+large,main,LR,factor,HAZF_ICE_STORM,West North Central,14,-0.003973509933774766
+large,main,LR,factor,HAZF_HEAT_WAVE,West North Central,14,-0.0005203405865656929
+large,main,LR,factor,HAZF_STRONG_WIND,West North Central,14,-0.0004020813623461628
+large,main,LR,factor,HAZF_LIGHTNING,West North Central,14,0.0003547776726585461
+large,main,LR,factor,POP_DENSITY_SQKM,West North Central,14,0.10387890255439931
+large,main,LR,factor,POP_GROWTH_2020_23,West North Central,14,-0.0021996215704824127
+large,main,LR,factor,RUCC_2023,West North Central,14,0.006504257332071983
+large,main,LR,factor,EDU_BACHELORS_PCT,West North Central,14,0.0033112582781457565
+large,main,LR,factor,UNEMP_RATE_2023,West North Central,14,0.00011825922421957458
+large,main,LR,factor,MED_HH_INCOME_2022,West North Central,14,0.02265846736045416
+large,main,LR,factor,POP_WITHIN_100KM,West North Central,14,-0.0003074739829706186
+large,main,LR,factor,TAX_DC_INCENTIVE,West North Central,14,0.012393566698202551
+large,main,LR,factor,TAX_NO_SALES_TAX,West North Central,14,0.0
+large,main,LR,factor,AREA_SQKM,West North Central,14,0.008183538315988703
+large,main,LR,factor,LAND_RES_MISSING,West North Central,14,0.0025543992431410257
+large,main,LR,group,Electricity,West North Central,14,0.008822138126773927
+large,main,LR,group,Grid,West North Central,14,0.04886471144749296
+large,main,LR,group,Water,West North Central,14,-0.00503784295175016
+large,main,LR,group,Hazards,West North Central,14,0.007497634815515686
+large,main,LR,group,Land,West North Central,14,-0.002246925260170185
+large,main,LR,group,Climate,West North Central,14,-0.012582781456953528
+large,main,LR,group,People,West North Central,14,0.3376064333017977
+large,main,LR,group,Tax,West North Central,14,0.018188268684957508
+large,main,LR,group,Control,West North Central,14,0.00520340586565764
+large,main,LR,factor,ELEC_IND_PRICE_CKWH,West South Central,19,-0.01017621659470187
+large,main,LR,factor,GRID_GEN_MW_50KM,West South Central,19,0.005578247170031458
+large,main,LR,factor,GRID_HV_PLANTS_50KM,West South Central,19,0.0006535184969074015
+large,main,LR,factor,GRID_DIST_345KV_KM,West South Central,19,0.011483253588516673
+large,main,LR,factor,WATER_STRESS,West South Central,19,0.005274827867895837
+large,main,LR,factor,WATER_IAV,West South Central,19,-0.00011669973159069701
+large,main,LR,factor,WATER_SEV,West South Central,19,0.00014003967790867655
+large,main,LR,factor,WATER_GW_DECLINE,West South Central,19,-0.00618508577430279
+large,main,LR,factor,WATER_DROUGHT,West South Central,19,0.0006301785505892887
+large,main,LR,factor,FLOOD_RIVERINE,West South Central,19,0.0031975726455829136
+large,main,LR,factor,FLOOD_COASTAL,West South Central,19,-0.00039677908740809453
+large,main,LR,factor,LAND_AG_VALUE_ACRE,West South Central,19,0.007865561909207574
+large,main,LR,factor,LAND_FARM_SHARE_PCT,West South Central,19,0.002660753880266009
+large,main,LR,factor,LAND_RES_VALUE_ACRE,West South Central,19,-0.0010736375306337643
+large,main,LR,factor,CLIMATE_CDD_ANNUAL,West South Central,19,-0.0006768584432256253
+large,main,LR,factor,HAZF_EARTHQUAKE,West South Central,19,4.667989263622552e-05
+large,main,LR,factor,HAZF_HURRICANE,West South Central,19,0.018111798342863715
+large,main,LR,factor,HAZF_TORNADO,West South Central,19,-0.0003500991947718912
+large,main,LR,factor,HAZF_WILDFIRE,West South Central,19,-0.0063251254522115104
+large,main,LR,factor,HAZF_HAIL,West South Central,19,-0.0005834986579531298
+large,main,LR,factor,HAZF_ICE_STORM,West South Central,19,-0.006278445559575241
+large,main,LR,factor,HAZF_HEAT_WAVE,West South Central,19,-0.002660753880266142
+large,main,LR,factor,HAZF_STRONG_WIND,West South Central,19,0.002964173182401586
+large,main,LR,factor,HAZF_LIGHTNING,West South Central,19,0.002497374256039131
+large,main,LR,factor,POP_DENSITY_SQKM,West South Central,19,0.10442291982728436
+large,main,LR,factor,POP_GROWTH_2020_23,West South Central,19,-0.00872913992297828
+large,main,LR,factor,RUCC_2023,West South Central,19,0.0017504959738591675
+large,main,LR,factor,EDU_BACHELORS_PCT,West South Central,19,-0.002030575329676787
+large,main,LR,factor,UNEMP_RATE_2023,West South Central,19,-0.0018205158128136833
+large,main,LR,factor,MED_HH_INCOME_2022,West South Central,19,0.005181468082623364
+large,main,LR,factor,POP_WITHIN_100KM,West South Central,19,9.335978527245104e-05
+large,main,LR,factor,TAX_DC_INCENTIVE,West South Central,19,0.0
+large,main,LR,factor,TAX_NO_SALES_TAX,West South Central,19,0.0
+large,main,LR,factor,AREA_SQKM,West South Central,19,0.005928346364803305
+large,main,LR,factor,LAND_RES_MISSING,West South Central,19,-0.005368187653168444
+large,main,LR,group,Electricity,West South Central,19,-0.012043412300151757
+large,main,LR,group,Grid,West South Central,19,0.021239351149492335
+large,main,LR,group,Water,West South Central,19,0.00191387559808609
+large,main,LR,group,Hazards,West South Central,19,0.016127902905823267
+large,main,LR,group,Land,West South Central,19,-0.002287314739176183
+large,main,LR,group,Climate,West South Central,19,-0.0013537168864512284
+large,main,LR,group,People,West South Central,19,0.22291982728439716
+large,main,LR,group,Tax,West South Central,19,0.0
+large,main,LR,group,Control,West South Central,19,0.008005601587116296
+large,main,GBM,factor,ELEC_IND_PRICE_CKWH,East North Central,20,-0.016858513189448466
+large,main,GBM,factor,GRID_GEN_MW_50KM,East North Central,20,-0.0001678657074341894
+large,main,GBM,factor,GRID_HV_PLANTS_50KM,East North Central,20,-0.0007913669064748774
+large,main,GBM,factor,GRID_DIST_345KV_KM,East North Central,20,-0.002781774580335816
+large,main,GBM,factor,WATER_STRESS,East North Central,20,-0.007601918465227908
+large,main,GBM,factor,WATER_IAV,East North Central,20,0.004844124700239716
+large,main,GBM,factor,WATER_SEV,East North Central,20,0.0029976019184651424
+large,main,GBM,factor,WATER_GW_DECLINE,East North Central,20,0.0012470023980814648
+large,main,GBM,factor,WATER_DROUGHT,East North Central,20,0.008129496402877611
+large,main,GBM,factor,FLOOD_RIVERINE,East North Central,20,0.003597122302158162
+large,main,GBM,factor,FLOOD_COASTAL,East North Central,20,0.0
+large,main,GBM,factor,LAND_AG_VALUE_ACRE,East North Central,20,-0.0031894484412471114
+large,main,GBM,factor,LAND_FARM_SHARE_PCT,East North Central,20,0.0014628297362109688
+large,main,GBM,factor,LAND_RES_VALUE_ACRE,East North Central,20,0.009640287769784095
+large,main,GBM,factor,CLIMATE_CDD_ANNUAL,East North Central,20,0.0009112709832133969
+large,main,GBM,factor,HAZF_EARTHQUAKE,East North Central,20,-0.006522781774580455
+large,main,GBM,factor,HAZF_HURRICANE,East North Central,20,0.0013189448441245366
+large,main,GBM,factor,HAZF_TORNADO,East North Central,20,-0.0022781774580336476
+large,main,GBM,factor,HAZF_WILDFIRE,East North Central,20,-9.592326139096219e-05
+large,main,GBM,factor,HAZF_HAIL,East North Central,20,0.0002877697841725535
+large,main,GBM,factor,HAZF_ICE_STORM,East North Central,20,0.009040767386091098
+large,main,GBM,factor,HAZF_HEAT_WAVE,East North Central,20,0.001031175059951961
+large,main,GBM,factor,HAZF_STRONG_WIND,East North Central,20,-0.0008153477218226346
+large,main,GBM,factor,HAZF_LIGHTNING,East North Central,20,0.00035971223021578067
+large,main,GBM,factor,POP_DENSITY_SQKM,East North Central,20,0.08083932853717017
+large,main,GBM,factor,POP_GROWTH_2020_23,East North Central,20,-0.003285371702638029
+large,main,GBM,factor,RUCC_2023,East North Central,20,0.018081534772182196
+large,main,GBM,factor,EDU_BACHELORS_PCT,East North Central,20,0.0035971223021581842
+large,main,GBM,factor,UNEMP_RATE_2023,East North Central,20,-0.0009832134292567351
+large,main,GBM,factor,MED_HH_INCOME_2022,East North Central,20,0.002565947242206201
+large,main,GBM,factor,POP_WITHIN_100KM,East North Central,20,0.000719424460431628
+large,main,GBM,factor,TAX_DC_INCENTIVE,East North Central,20,0.0
+large,main,GBM,factor,TAX_NO_SALES_TAX,East North Central,20,0.0
+large,main,GBM,factor,AREA_SQKM,East North Central,20,0.0018705035971222418
+large,main,GBM,factor,LAND_RES_MISSING,East North Central,20,0.0006474820143884674
+large,main,GBM,group,Electricity,East North Central,20,-0.022230215827338175
+large,main,GBM,group,Grid,East North Central,20,0.028177458033573057
+large,main,GBM,group,Water,East North Central,20,0.000575539568345218
+large,main,GBM,group,Hazards,East North Central,20,0.04455635491606704
+large,main,GBM,group,Land,East North Central,20,0.010407673860911192
+large,main,GBM,group,Climate,East North Central,20,0.0007673860911270092
+large,main,GBM,group,People,East North Central,20,0.22513189448441243
+large,main,GBM,group,Tax,East North Central,20,0.0
+large,main,GBM,group,Control,East North Central,20,0.010383693045563459
+large,main,GBM,factor,ELEC_IND_PRICE_CKWH,East South Central,13,0.004076265614727248
+large,main,GBM,factor,GRID_GEN_MW_50KM,East South Central,13,0.00298049528818769
+large,main,GBM,factor,GRID_HV_PLANTS_50KM,East South Central,13,0.0013149243918475495
+large,main,GBM,factor,GRID_DIST_345KV_KM,East South Central,13,-0.010387902695594952
+large,main,GBM,factor,WATER_STRESS,East South Central,13,0.006486960333114267
+large,main,GBM,factor,WATER_IAV,East South Central,13,0.01630506245890868
+large,main,GBM,factor,WATER_SEV,East South Central,13,-0.007144422529037797
+large,main,GBM,factor,WATER_GW_DECLINE,East South Central,13,0.0
+large,main,GBM,factor,WATER_DROUGHT,East South Central,13,-0.0010519395134778841
+large,main,GBM,factor,FLOOD_RIVERINE,East South Central,13,0.006136313828621565
+large,main,GBM,factor,FLOOD_COASTAL,East South Central,13,-0.0008327854481700037
+large,main,GBM,factor,LAND_AG_VALUE_ACRE,East South Central,13,-0.01021257944334859
+large,main,GBM,factor,LAND_FARM_SHARE_PCT,East South Central,13,-0.002410694718387019
+large,main,GBM,factor,LAND_RES_VALUE_ACRE,East South Central,13,0.004558404558404594
+large,main,GBM,factor,CLIMATE_CDD_ANNUAL,East South Central,13,-0.0016217400832784668
+large,main,GBM,factor,HAZF_EARTHQUAKE,East South Central,13,0.000701293008985382
+large,main,GBM,factor,HAZF_HURRICANE,East South Central,13,0.008897655051501285
+large,main,GBM,factor,HAZF_TORNADO,East South Central,13,0.00021915406530799154
+large,main,GBM,factor,HAZF_WILDFIRE,East South Central,13,-0.0004383081306156944
+large,main,GBM,factor,HAZF_HAIL,East South Central,13,-0.002629848783694855
+large,main,GBM,factor,HAZF_ICE_STORM,East South Central,13,0.009774271312732896
+large,main,GBM,factor,HAZF_HEAT_WAVE,East South Central,13,0.0012272627657243795
+large,main,GBM,factor,HAZF_STRONG_WIND,East South Central,13,-0.0017532325224632217
+large,main,GBM,factor,HAZF_LIGHTNING,East South Central,13,-0.006443129520052526
+large,main,GBM,factor,POP_DENSITY_SQKM,East South Central,13,0.023493315801008153
+large,main,GBM,factor,POP_GROWTH_2020_23,East South Central,13,-0.0014902476440936895
+large,main,GBM,factor,RUCC_2023,East South Central,13,0.03528380451457382
+large,main,GBM,factor,EDU_BACHELORS_PCT,East South Central,13,-0.00845934692088528
+large,main,GBM,factor,UNEMP_RATE_2023,East South Central,13,0.00582949813719047
+large,main,GBM,factor,MED_HH_INCOME_2022,East South Central,13,0.01665570896340136
+large,main,GBM,factor,POP_WITHIN_100KM,East South Central,13,-0.0011396011396010764
+large,main,GBM,factor,TAX_DC_INCENTIVE,East South Central,13,0.0
+large,main,GBM,factor,TAX_NO_SALES_TAX,East South Central,13,0.0
+large,main,GBM,factor,AREA_SQKM,East South Central,13,0.004032434801665663
+large,main,GBM,factor,LAND_RES_MISSING,East South Central,13,0.0011834319526627724
+large,main,GBM,group,Electricity,East South Central,13,0.002936664475126127
+large,main,GBM,group,Grid,East South Central,13,-0.006706114398422014
+large,main,GBM,group,Water,East South Central,13,0.01100153407845721
+large,main,GBM,group,Hazards,East South Central,13,0.01757615603769458
+large,main,GBM,group,Land,East South Central,13,-0.0056541748849440856
+large,main,GBM,group,Climate,East South Central,13,0.00254218715757184
+large,main,GBM,group,People,East South Central,13,0.20692526846373002
+large,main,GBM,group,Tax,East South Central,13,0.0
+large,main,GBM,group,Control,East South Central,13,0.004032434801665641
+large,main,GBM,factor,ELEC_IND_PRICE_CKWH,Mid-Atlantic,7,0.0149850149850149
+large,main,GBM,factor,GRID_GEN_MW_50KM,Mid-Atlantic,7,-0.0013986013986015066
+large,main,GBM,factor,GRID_HV_PLANTS_50KM,Mid-Atlantic,7,-0.0029970029970030954
+large,main,GBM,factor,GRID_DIST_345KV_KM,Mid-Atlantic,7,-0.00599400599400608
+large,main,GBM,factor,WATER_STRESS,Mid-Atlantic,7,-0.030769230769230882
+large,main,GBM,factor,WATER_IAV,Mid-Atlantic,7,0.0019980019980019082
+large,main,GBM,factor,WATER_SEV,Mid-Atlantic,7,0.003396603396603326
+large,main,GBM,factor,WATER_GW_DECLINE,Mid-Atlantic,7,-0.000999000999001054
+large,main,GBM,factor,WATER_DROUGHT,Mid-Atlantic,7,0.0015984015984015
+large,main,GBM,factor,FLOOD_RIVERINE,Mid-Atlantic,7,-0.006993006993007112
+large,main,GBM,factor,FLOOD_COASTAL,Mid-Atlantic,7,-0.01738261738261746
+large,main,GBM,factor,LAND_AG_VALUE_ACRE,Mid-Atlantic,7,-0.005394605394605523
+large,main,GBM,factor,LAND_FARM_SHARE_PCT,Mid-Atlantic,7,-0.0043956043956045136
+large,main,GBM,factor,LAND_RES_VALUE_ACRE,Mid-Atlantic,7,0.0461538461538461
+large,main,GBM,factor,CLIMATE_CDD_ANNUAL,Mid-Atlantic,7,0.003596403596403519
+large,main,GBM,factor,HAZF_EARTHQUAKE,Mid-Atlantic,7,0.0017982017982017373
+large,main,GBM,factor,HAZF_HURRICANE,Mid-Atlantic,7,-0.10469530469530479
+large,main,GBM,factor,HAZF_TORNADO,Mid-Atlantic,7,-0.005194805194805285
+large,main,GBM,factor,HAZF_WILDFIRE,Mid-Atlantic,7,-0.0029970029970030287
+large,main,GBM,factor,HAZF_HAIL,Mid-Atlantic,7,-0.005194805194805285
+large,main,GBM,factor,HAZF_ICE_STORM,Mid-Atlantic,7,0.014785214785214685
+large,main,GBM,factor,HAZF_HEAT_WAVE,Mid-Atlantic,7,0.04615384615384603
+large,main,GBM,factor,HAZF_STRONG_WIND,Mid-Atlantic,7,-0.005594405594405693
+large,main,GBM,factor,HAZF_LIGHTNING,Mid-Atlantic,7,-0.004995004995005048
+large,main,GBM,factor,POP_DENSITY_SQKM,Mid-Atlantic,7,0.06913086913086901
+large,main,GBM,factor,POP_GROWTH_2020_23,Mid-Atlantic,7,-0.0009990009990010983
+large,main,GBM,factor,RUCC_2023,Mid-Atlantic,7,0.010989010989010861
+large,main,GBM,factor,EDU_BACHELORS_PCT,Mid-Atlantic,7,0.0047952047952047215
+large,main,GBM,factor,UNEMP_RATE_2023,Mid-Atlantic,7,0.017982017982017883
+large,main,GBM,factor,MED_HH_INCOME_2022,Mid-Atlantic,7,0.004595404595404506
+large,main,GBM,factor,POP_WITHIN_100KM,Mid-Atlantic,7,-0.0017982017982018927
+large,main,GBM,factor,TAX_DC_INCENTIVE,Mid-Atlantic,7,0.0
+large,main,GBM,factor,TAX_NO_SALES_TAX,Mid-Atlantic,7,0.0
+large,main,GBM,factor,AREA_SQKM,Mid-Atlantic,7,0.0023976023976023165
+large,main,GBM,factor,LAND_RES_MISSING,Mid-Atlantic,7,0.0
+large,main,GBM,group,Electricity,Mid-Atlantic,7,0.06633366633366626
+large,main,GBM,group,Grid,Mid-Atlantic,7,-0.0017982017982019149
+large,main,GBM,group,Water,Mid-Atlantic,7,-0.007792207792207906
+large,main,GBM,group,Hazards,Mid-Atlantic,7,-0.0931068931068932
+large,main,GBM,group,Land,Mid-Atlantic,7,0.061138861138861
+large,main,GBM,group,Climate,Mid-Atlantic,7,0.008991008991008886
+large,main,GBM,group,People,Mid-Atlantic,7,0.1774225774225773
+large,main,GBM,group,Tax,Mid-Atlantic,7,0.0
+large,main,GBM,group,Control,Mid-Atlantic,7,-0.04715284715284727
+large,main,GBM,factor,ELEC_IND_PRICE_CKWH,Mountain,9,-0.008660130718954218
+large,main,GBM,factor,GRID_GEN_MW_50KM,Mountain,9,0.08406862745098043
+large,main,GBM,factor,GRID_HV_PLANTS_50KM,Mountain,9,-0.001552287581699363
+large,main,GBM,factor,GRID_DIST_345KV_KM,Mountain,9,0.04501633986928109
+large,main,GBM,factor,WATER_STRESS,Mountain,9,0.007352941176470651
+large,main,GBM,factor,WATER_IAV,Mountain,9,0.009803921568627482
+large,main,GBM,factor,WATER_SEV,Mountain,9,-0.00040849673202614234
+large,main,GBM,factor,WATER_GW_DECLINE,Mountain,9,-0.0009803921568627416
+large,main,GBM,factor,WATER_DROUGHT,Mountain,9,0.004901960784313752
+large,main,GBM,factor,FLOOD_RIVERINE,Mountain,9,-0.0025326797385620157
+large,main,GBM,factor,FLOOD_COASTAL,Mountain,9,0.0
+large,main,GBM,factor,LAND_AG_VALUE_ACRE,Mountain,9,-0.01650326797385617
+large,main,GBM,factor,LAND_FARM_SHARE_PCT,Mountain,9,-0.02810457516339866
+large,main,GBM,factor,LAND_RES_VALUE_ACRE,Mountain,9,0.0022058823529411908
+large,main,GBM,factor,CLIMATE_CDD_ANNUAL,Mountain,9,0.006781045751633985
+large,main,GBM,factor,HAZF_EARTHQUAKE,Mountain,9,0.014542483660130756
+large,main,GBM,factor,HAZF_HURRICANE,Mountain,9,-0.0051470588235293935
+large,main,GBM,factor,HAZF_TORNADO,Mountain,9,0.010539215686274538
+large,main,GBM,factor,HAZF_WILDFIRE,Mountain,9,8.169934640529508e-05
+large,main,GBM,factor,HAZF_HAIL,Mountain,9,-0.005228758169934622
+large,main,GBM,factor,HAZF_ICE_STORM,Mountain,9,-0.0035947712418300526
+large,main,GBM,factor,HAZF_HEAT_WAVE,Mountain,9,0.009722222222222276
+large,main,GBM,factor,HAZF_STRONG_WIND,Mountain,9,0.012418300653594772
+large,main,GBM,factor,HAZF_LIGHTNING,Mountain,9,-0.017483660130719003
+large,main,GBM,factor,POP_DENSITY_SQKM,Mountain,9,0.058986928104575155
+large,main,GBM,factor,POP_GROWTH_2020_23,Mountain,9,0.004820261437908524
+large,main,GBM,factor,RUCC_2023,Mountain,9,0.09779411764705884
+large,main,GBM,factor,EDU_BACHELORS_PCT,Mountain,9,-0.018218954248365993
+large,main,GBM,factor,UNEMP_RATE_2023,Mountain,9,0.0005718954248365993
+large,main,GBM,factor,MED_HH_INCOME_2022,Mountain,9,0.018300653594771267
+large,main,GBM,factor,POP_WITHIN_100KM,Mountain,9,-0.00800653594771239
+large,main,GBM,factor,TAX_DC_INCENTIVE,Mountain,9,0.0
+large,main,GBM,factor,TAX_NO_SALES_TAX,Mountain,9,0.0
+large,main,GBM,factor,AREA_SQKM,Mountain,9,0.017075163398692816
+large,main,GBM,factor,LAND_RES_MISSING,Mountain,9,0.0
+large,main,GBM,group,Electricity,Mountain,9,-0.012173202614379087
+large,main,GBM,group,Grid,Mountain,9,0.13537581699346407
+large,main,GBM,group,Water,Mountain,9,0.017728758169934668
+large,main,GBM,group,Hazards,Mountain,9,0.047712418300653606
+large,main,GBM,group,Land,Mountain,9,-0.04452614379084967
+large,main,GBM,group,Climate,Mountain,9,0.0026960784313726062
+large,main,GBM,group,People,Mountain,9,0.09256535947712419
+large,main,GBM,group,Tax,Mountain,9,0.0
+large,main,GBM,group,Control,Mountain,9,-0.019934640522875812
+large,main,GBM,factor,ELEC_IND_PRICE_CKWH,Pacific,9,0.05071684587813622
+large,main,GBM,factor,GRID_GEN_MW_50KM,Pacific,9,0.036379928315412216
+large,main,GBM,factor,GRID_HV_PLANTS_50KM,Pacific,9,0.01738351254480295
+large,main,GBM,factor,GRID_DIST_345KV_KM,Pacific,9,0.006272401433691832
+large,main,GBM,factor,WATER_STRESS,Pacific,9,0.004659498207885337
+large,main,GBM,factor,WATER_IAV,Pacific,9,0.008422939068100387
+large,main,GBM,factor,WATER_SEV,Pacific,9,-0.004838709677419284
+large,main,GBM,factor,WATER_GW_DECLINE,Pacific,9,-0.006989247311827929
+large,main,GBM,factor,WATER_DROUGHT,Pacific,9,-0.012544802867383442
+large,main,GBM,factor,FLOOD_RIVERINE,Pacific,9,0.005913978494623695
+large,main,GBM,factor,FLOOD_COASTAL,Pacific,9,-0.007168458781361986
+large,main,GBM,factor,LAND_AG_VALUE_ACRE,Pacific,9,0.006451612903225867
+large,main,GBM,factor,LAND_FARM_SHARE_PCT,Pacific,9,-0.003942652329749085
+large,main,GBM,factor,LAND_RES_VALUE_ACRE,Pacific,9,0.0026881720430107724
+large,main,GBM,factor,CLIMATE_CDD_ANNUAL,Pacific,9,-0.002150537634408578
+large,main,GBM,factor,HAZF_EARTHQUAKE,Pacific,9,-0.009318996415770543
+large,main,GBM,factor,HAZF_HURRICANE,Pacific,9,0.0017921146953405298
+large,main,GBM,factor,HAZF_TORNADO,Pacific,9,0.0007168458781362074
+large,main,GBM,factor,HAZF_WILDFIRE,Pacific,9,-0.010931899641576991
+large,main,GBM,factor,HAZF_HAIL,Pacific,9,0.0
+large,main,GBM,factor,HAZF_ICE_STORM,Pacific,9,0.018996415770609332
+large,main,GBM,factor,HAZF_HEAT_WAVE,Pacific,9,0.011827956989247346
+large,main,GBM,factor,HAZF_STRONG_WIND,Pacific,9,0.0
+large,main,GBM,factor,HAZF_LIGHTNING,Pacific,9,0.0
+large,main,GBM,factor,POP_DENSITY_SQKM,Pacific,9,-0.003942652329749064
+large,main,GBM,factor,POP_GROWTH_2020_23,Pacific,9,4.4408920985006264e-17
+large,main,GBM,factor,RUCC_2023,Pacific,9,0.003763440860215084
+large,main,GBM,factor,EDU_BACHELORS_PCT,Pacific,9,-0.03154121863799279
+large,main,GBM,factor,UNEMP_RATE_2023,Pacific,9,-0.01129032258064513
+large,main,GBM,factor,MED_HH_INCOME_2022,Pacific,9,0.006093189964157775
+large,main,GBM,factor,POP_WITHIN_100KM,Pacific,9,-0.006272401433691721
+large,main,GBM,factor,TAX_DC_INCENTIVE,Pacific,9,0.005555555555555603
+large,main,GBM,factor,TAX_NO_SALES_TAX,Pacific,9,0.0
+large,main,GBM,factor,AREA_SQKM,Pacific,9,0.02311827956989252
+large,main,GBM,factor,LAND_RES_MISSING,Pacific,9,0.0
+large,main,GBM,group,Electricity,Pacific,9,0.043369175627240186
+large,main,GBM,group,Grid,Pacific,9,0.05000000000000008
+large,main,GBM,group,Water,Pacific,9,-0.02526881720430101
+large,main,GBM,group,Hazards,Pacific,9,0.020609318996415826
+large,main,GBM,group,Land,Pacific,9,0.0010752688172043002
+large,main,GBM,group,Climate,Pacific,9,-0.0037634408602150284
+large,main,GBM,group,People,Pacific,9,-0.03870967741935479
+large,main,GBM,group,Tax,Pacific,9,0.0034050179211470243
+large,main,GBM,group,Control,Pacific,9,0.033691756272401466
+large,main,GBM,factor,ELEC_IND_PRICE_CKWH,South Atlantic,25,0.002884547069271792
+large,main,GBM,factor,GRID_GEN_MW_50KM,South Atlantic,25,-0.002373001776198902
+large,main,GBM,factor,GRID_HV_PLANTS_50KM,South Atlantic,25,0.003893428063943194
+large,main,GBM,factor,GRID_DIST_345KV_KM,South Atlantic,25,-0.005371225577264704
+large,main,GBM,factor,WATER_STRESS,South Atlantic,25,-0.0007388987566607552
+large,main,GBM,factor,WATER_IAV,South Atlantic,25,0.004461811722913001
+large,main,GBM,factor,WATER_SEV,South Atlantic,25,-0.006394316163410263
+large,main,GBM,factor,WATER_GW_DECLINE,South Atlantic,25,0.0
+large,main,GBM,factor,WATER_DROUGHT,South Atlantic,25,-0.009534635879218456
+large,main,GBM,factor,FLOOD_RIVERINE,South Atlantic,25,-0.0026571936056838607
+large,main,GBM,factor,FLOOD_COASTAL,South Atlantic,25,0.00045470692717581863
+large,main,GBM,factor,LAND_AG_VALUE_ACRE,South Atlantic,25,-0.0014067495559502152
+large,main,GBM,factor,LAND_FARM_SHARE_PCT,South Atlantic,25,-0.0029555950266429987
+large,main,GBM,factor,LAND_RES_VALUE_ACRE,South Atlantic,25,0.01455062166962704
+large,main,GBM,factor,CLIMATE_CDD_ANNUAL,South Atlantic,25,-0.010927175843694492
+large,main,GBM,factor,HAZF_EARTHQUAKE,South Atlantic,25,0.01695204262877441
+large,main,GBM,factor,HAZF_HURRICANE,South Atlantic,25,-0.00018472468916517216
+large,main,GBM,factor,HAZF_TORNADO,South Atlantic,25,-0.0037087033747779776
+large,main,GBM,factor,HAZF_WILDFIRE,South Atlantic,25,0.001648312611012437
+large,main,GBM,factor,HAZF_HAIL,South Atlantic,25,-0.005200710479573711
+large,main,GBM,factor,HAZF_ICE_STORM,South Atlantic,25,-0.010287744227353457
+large,main,GBM,factor,HAZF_HEAT_WAVE,South Atlantic,25,-0.02625932504440496
+large,main,GBM,factor,HAZF_STRONG_WIND,South Atlantic,25,-0.006408525754884531
+large,main,GBM,factor,HAZF_LIGHTNING,South Atlantic,25,0.004035523978685673
+large,main,GBM,factor,POP_DENSITY_SQKM,South Atlantic,25,0.037939609236234496
+large,main,GBM,factor,POP_GROWTH_2020_23,South Atlantic,25,-0.0026145648312611014
+large,main,GBM,factor,RUCC_2023,South Atlantic,25,0.022238010657193597
+large,main,GBM,factor,EDU_BACHELORS_PCT,South Atlantic,25,0.0031687388987566623
+large,main,GBM,factor,UNEMP_RATE_2023,South Atlantic,25,-0.0026003552397868336
+large,main,GBM,factor,MED_HH_INCOME_2022,South Atlantic,25,-0.002586145648312654
+large,main,GBM,factor,POP_WITHIN_100KM,South Atlantic,25,0.01104085257548848
+large,main,GBM,factor,TAX_DC_INCENTIVE,South Atlantic,25,0.0
+large,main,GBM,factor,TAX_NO_SALES_TAX,South Atlantic,25,0.0
+large,main,GBM,factor,AREA_SQKM,South Atlantic,25,-0.007928952042628733
+large,main,GBM,factor,LAND_RES_MISSING,South Atlantic,25,0.0010230905861456697
+large,main,GBM,group,Electricity,South Atlantic,25,0.0055275310834813855
+large,main,GBM,group,Grid,South Atlantic,25,0.01962344582593254
+large,main,GBM,group,Water,South Atlantic,25,-0.010941385435168738
+large,main,GBM,group,Hazards,South Atlantic,25,-0.027964476021314334
+large,main,GBM,group,Land,South Atlantic,25,0.0017904085257548718
+large,main,GBM,group,Climate,South Atlantic,25,-0.008980461811722917
+large,main,GBM,group,People,South Atlantic,25,0.23822380106571933
+large,main,GBM,group,Tax,South Atlantic,25,0.0
+large,main,GBM,group,Control,South Atlantic,25,-0.0007957371225576937
+large,main,GBM,factor,ELEC_IND_PRICE_CKWH,West North Central,14,0.002909176915799394
+large,main,GBM,factor,GRID_GEN_MW_50KM,West North Central,14,0.012109744560075675
+large,main,GBM,factor,GRID_HV_PLANTS_50KM,West North Central,14,-0.002649006622516592
+large,main,GBM,factor,GRID_DIST_345KV_KM,West North Central,14,0.0214049195837275
+large,main,GBM,factor,WATER_STRESS,West North Central,14,-0.008774834437086109
+large,main,GBM,factor,WATER_IAV,West North Central,14,-0.013079470198675525
+large,main,GBM,factor,WATER_SEV,West North Central,14,-0.0010406811731315635
+large,main,GBM,factor,WATER_GW_DECLINE,West North Central,14,-0.005085146641438087
+large,main,GBM,factor,WATER_DROUGHT,West North Central,14,-0.00894039735099339
+large,main,GBM,factor,FLOOD_RIVERINE,West North Central,14,-0.0006859035004730618
+large,main,GBM,factor,FLOOD_COASTAL,West North Central,14,0.0
+large,main,GBM,factor,LAND_AG_VALUE_ACRE,West North Central,14,0.0016792809839167421
+large,main,GBM,factor,LAND_FARM_SHARE_PCT,West North Central,14,-0.00856196783349108
+large,main,GBM,factor,LAND_RES_VALUE_ACRE,West North Central,14,0.035052034058656555
+large,main,GBM,factor,CLIMATE_CDD_ANNUAL,West North Central,14,0.0007805108798485838
+large,main,GBM,factor,HAZF_EARTHQUAKE,West North Central,14,-0.0051561021759697345
+large,main,GBM,factor,HAZF_HURRICANE,West North Central,14,0.000969725638599761
+large,main,GBM,factor,HAZF_TORNADO,West North Central,14,-0.0013481551561021821
+large,main,GBM,factor,HAZF_WILDFIRE,West North Central,14,0.005298013245033073
+large,main,GBM,factor,HAZF_HAIL,West North Central,14,0.0015610217596972343
+large,main,GBM,factor,HAZF_ICE_STORM,West North Central,14,0.0007332071901607673
+large,main,GBM,factor,HAZF_HEAT_WAVE,West North Central,14,0.008088930936612981
+large,main,GBM,factor,HAZF_STRONG_WIND,West North Central,14,0.00496688741721849
+large,main,GBM,factor,HAZF_LIGHTNING,West North Central,14,0.0005912961210973843
+large,main,GBM,factor,POP_DENSITY_SQKM,West North Central,14,0.06702932828760644
+large,main,GBM,factor,POP_GROWTH_2020_23,West North Central,14,-0.0077105014191107156
+large,main,GBM,factor,RUCC_2023,West North Central,14,0.10435193945127716
+large,main,GBM,factor,EDU_BACHELORS_PCT,West North Central,14,0.006835383159886433
+large,main,GBM,factor,UNEMP_RATE_2023,West North Central,14,0.00515610217596969
+large,main,GBM,factor,MED_HH_INCOME_2022,West North Central,14,0.016367076631977295
+large,main,GBM,factor,POP_WITHIN_100KM,West North Central,14,0.0006149479659413037
+large,main,GBM,factor,TAX_DC_INCENTIVE,West North Central,14,-2.3651844843897153e-05
+large,main,GBM,factor,TAX_NO_SALES_TAX,West North Central,14,0.0
+large,main,GBM,factor,AREA_SQKM,West North Central,14,0.03994796594134335
+large,main,GBM,factor,LAND_RES_MISSING,West North Central,14,0.0
+large,main,GBM,group,Electricity,West North Central,14,-0.007473982970671788
+large,main,GBM,group,Grid,West North Central,14,0.016887417218543033
+large,main,GBM,group,Water,West North Central,14,-0.021333964049195853
+large,main,GBM,group,Hazards,West North Central,14,-0.0037133396404919862
+large,main,GBM,group,Land,West North Central,14,0.00700094607379369
+large,main,GBM,group,Climate,West North Central,14,-0.0037133396404919862
+large,main,GBM,group,People,West North Central,14,0.23982970671712392
+large,main,GBM,group,Tax,West North Central,14,-2.3651844843897153e-05
+large,main,GBM,group,Control,West North Central,14,0.0439924314096499
+large,main,GBM,factor,ELEC_IND_PRICE_CKWH,West South Central,19,-0.0019138755980861344
+large,main,GBM,factor,GRID_GEN_MW_50KM,West South Central,19,0.016898121134321452
+large,main,GBM,factor,GRID_HV_PLANTS_50KM,West South Central,19,-0.006675224646983269
+large,main,GBM,factor,GRID_DIST_345KV_KM,West South Central,19,0.012276811763333017
+large,main,GBM,factor,WATER_STRESS,West South Central,19,-0.010666355467382371
+large,main,GBM,factor,WATER_IAV,West South Central,19,0.001330376940133071
+large,main,GBM,factor,WATER_SEV,West South Central,19,-0.0075621426070719535
+large,main,GBM,factor,WATER_GW_DECLINE,West South Central,19,-0.00011669973159051938
+large,main,GBM,factor,WATER_DROUGHT,West South Central,19,0.0009335978527249544
+large,main,GBM,factor,FLOOD_RIVERINE,West South Central,19,0.004364569961489128
+large,main,GBM,factor,FLOOD_COASTAL,West South Central,19,-0.002660753880266009
+large,main,GBM,factor,LAND_AG_VALUE_ACRE,West South Central,19,0.0038510911424904258
+large,main,GBM,factor,LAND_FARM_SHARE_PCT,West South Central,19,-0.00387443108880845
+large,main,GBM,factor,LAND_RES_VALUE_ACRE,West South Central,19,0.000140039677908832
+large,main,GBM,factor,CLIMATE_CDD_ANNUAL,West South Central,19,-0.0004901388726806122
+large,main,GBM,factor,HAZF_EARTHQUAKE,West South Central,19,-0.0012603571011786218
+large,main,GBM,factor,HAZF_HURRICANE,West South Central,19,0.024717003150892848
+large,main,GBM,factor,HAZF_TORNADO,West South Central,19,0.00021005951686312586
+large,main,GBM,factor,HAZF_WILDFIRE,West South Central,19,0.0026374139339480295
+large,main,GBM,factor,HAZF_HAIL,West South Central,19,-0.000350099194771758
+large,main,GBM,factor,HAZF_ICE_STORM,West South Central,19,0.002193954953903643
+large,main,GBM,factor,HAZF_HEAT_WAVE,West South Central,19,-0.006861944217528259
+large,main,GBM,factor,HAZF_STRONG_WIND,West South Central,19,0.0021939549539035986
+large,main,GBM,factor,HAZF_LIGHTNING,West South Central,19,-0.00044345898004429787
+large,main,GBM,factor,POP_DENSITY_SQKM,West South Central,19,-0.0038044112498540673
+large,main,GBM,factor,POP_GROWTH_2020_23,West South Central,19,0.002357334578130521
+large,main,GBM,factor,RUCC_2023,West South Central,19,0.014377406931964098
+large,main,GBM,factor,EDU_BACHELORS_PCT,West South Central,19,-0.0036176916793090987
+large,main,GBM,factor,UNEMP_RATE_2023,West South Central,19,-0.005834986579530787
+large,main,GBM,factor,MED_HH_INCOME_2022,West South Central,19,0.01932547555140631
+large,main,GBM,factor,POP_WITHIN_100KM,West South Central,19,0.00319757264558298
+large,main,GBM,factor,TAX_DC_INCENTIVE,West South Central,19,0.0
+large,main,GBM,factor,TAX_NO_SALES_TAX,West South Central,19,0.0
+large,main,GBM,factor,AREA_SQKM,West South Central,19,0.02866145407865568
+large,main,GBM,factor,LAND_RES_MISSING,West South Central,19,0.003080872913992372
+large,main,GBM,group,Electricity,West South Central,19,-0.004854708834169652
+large,main,GBM,group,Grid,West South Central,19,0.009546038044112536
+large,main,GBM,group,Water,West South Central,19,-0.01836853775236309
+large,main,GBM,group,Hazards,West South Central,19,0.006325125452211489
+large,main,GBM,group,Land,West South Central,19,0.0028474734508110665
+large,main,GBM,group,Climate,West South Central,19,-0.0008168981211343018
+large,main,GBM,group,People,West South Central,19,0.12183451978060453
+large,main,GBM,group,Tax,West South Central,19,0.0
+large,main,GBM,group,Control,West South Central,19,0.016127902905823378
+large,main_regprice,LR,factor,ELEC_IND_PRICE_CKWH,East North Central,20,-9.592326139085117e-05
+large,main_regprice,LR,factor,GRID_GEN_MW_50KM,East North Central,20,0.009496402877697884
+large,main_regprice,LR,factor,GRID_HV_PLANTS_50KM,East North Central,20,-0.0025179856115107313
+large,main_regprice,LR,factor,GRID_DIST_345KV_KM,East North Central,20,0.000863309352518038
+large,main_regprice,LR,factor,WATER_STRESS,East North Central,20,-0.0028537170263788435
+large,main_regprice,LR,factor,WATER_IAV,East North Central,20,0.0
+large,main_regprice,LR,factor,WATER_SEV,East North Central,20,0.004508393285371759
+large,main_regprice,LR,factor,WATER_GW_DECLINE,East North Central,20,0.00026378896882490733
+large,main_regprice,LR,factor,WATER_DROUGHT,East North Central,20,0.0023980815347722562
+large,main_regprice,LR,factor,FLOOD_RIVERINE,East North Central,20,0.00043165467625903007
+large,main_regprice,LR,factor,FLOOD_COASTAL,East North Central,20,0.0
+large,main_regprice,LR,factor,LAND_AG_VALUE_ACRE,East North Central,20,-0.007362110311750558
+large,main_regprice,LR,factor,LAND_FARM_SHARE_PCT,East North Central,20,-0.0022541966426858017
+large,main_regprice,LR,factor,LAND_RES_VALUE_ACRE,East North Central,20,-0.004220623501199028
+large,main_regprice,LR,factor,CLIMATE_CDD_ANNUAL,East North Central,20,-0.0029496402877697394
+large,main_regprice,LR,factor,HAZF_EARTHQUAKE,East North Central,20,0.0007434052757793408
+large,main_regprice,LR,factor,HAZF_HURRICANE,East North Central,20,-0.003621103117505964
+large,main_regprice,LR,factor,HAZF_TORNADO,East North Central,20,-0.004868105515587517
+large,main_regprice,LR,factor,HAZF_WILDFIRE,East North Central,20,0.00014388489208636557
+large,main_regprice,LR,factor,HAZF_HAIL,East North Central,20,0.0015827338129497104
+large,main_regprice,LR,factor,HAZF_ICE_STORM,East North Central,20,0.0051079136690648005
+large,main_regprice,LR,factor,HAZF_HEAT_WAVE,East North Central,20,0.0009112709832134414
+large,main_regprice,LR,factor,HAZF_STRONG_WIND,East North Central,20,-0.0005755395683452625
+large,main_regprice,LR,factor,HAZF_LIGHTNING,East North Central,20,0.0006235011990407546
+large,main_regprice,LR,factor,POP_DENSITY_SQKM,East North Central,20,0.21218225419664272
+large,main_regprice,LR,factor,POP_GROWTH_2020_23,East North Central,20,-0.0003597122302158029
+large,main_regprice,LR,factor,RUCC_2023,East North Central,20,0.009832134292565997
+large,main_regprice,LR,factor,EDU_BACHELORS_PCT,East North Central,20,-0.00021582733812943732
+large,main_regprice,LR,factor,UNEMP_RATE_2023,East North Central,20,0.00038369304556364894
+large,main_regprice,LR,factor,MED_HH_INCOME_2022,East North Central,20,0.05570743405275782
+large,main_regprice,LR,factor,POP_WITHIN_100KM,East North Central,20,-0.0021342925659472156
+large,main_regprice,LR,factor,TAX_DC_INCENTIVE,East North Central,20,0.0
+large,main_regprice,LR,factor,TAX_NO_SALES_TAX,East North Central,20,0.0
+large,main_regprice,LR,factor,AREA_SQKM,East North Central,20,0.000815347721822568
+large,main_regprice,LR,factor,LAND_RES_MISSING,East North Central,20,0.0018225419664269049
+large,main_regprice,LR,factor,ELEC_RETAIL_CHOICE,East North Central,20,0.007505995203836924
+large,main_regprice,LR,group,Electricity,East North Central,20,-0.006426858513189448
+large,main_regprice,LR,group,Grid,East North Central,20,0.028752997601918497
+large,main_regprice,LR,group,Water,East North Central,20,0.008537170263789019
+large,main_regprice,LR,group,Hazards,East North Central,20,0.0020143884892086738
+large,main_regprice,LR,group,Land,East North Central,20,-0.007242206235011972
+large,main_regprice,LR,group,Climate,East North Central,20,0.00014388489208640997
+large,main_regprice,LR,group,People,East North Central,20,0.3339088729016787
+large,main_regprice,LR,group,Tax,East North Central,20,0.0
+large,main_regprice,LR,group,Control,East North Central,20,0.0005275779376499035
+large,main_regprice,LR,factor,ELEC_IND_PRICE_CKWH,East South Central,13,-0.0017094017094017033
+large,main_regprice,LR,factor,GRID_GEN_MW_50KM,East South Central,13,0.004426912119219839
+large,main_regprice,LR,factor,GRID_HV_PLANTS_50KM,East South Central,13,0.0010081087004164325
+large,main_regprice,LR,factor,GRID_DIST_345KV_KM,East South Central,13,-0.0009642778873547808
+large,main_regprice,LR,factor,WATER_STRESS,East South Central,13,0.00043830813061584983
+large,main_regprice,LR,factor,WATER_IAV,East South Central,13,-0.00039447731755426485
+large,main_regprice,LR,factor,WATER_SEV,East South Central,13,-0.0011396011396010985
+large,main_regprice,LR,factor,WATER_GW_DECLINE,East South Central,13,-0.0002629848783694655
+large,main_regprice,LR,factor,WATER_DROUGHT,East South Central,13,-0.0008327854481700259
+large,main_regprice,LR,factor,FLOOD_RIVERINE,East South Central,13,-0.001665570896340074
+large,main_regprice,LR,factor,FLOOD_COASTAL,East South Central,13,0.0009204470742932624
+large,main_regprice,LR,factor,LAND_AG_VALUE_ACRE,East South Central,13,0.00035064650449265764
+large,main_regprice,LR,factor,LAND_FARM_SHARE_PCT,East South Central,13,0.0003944773175542871
+large,main_regprice,LR,factor,LAND_RES_VALUE_ACRE,East South Central,13,0.00043830813061584983
+large,main_regprice,LR,factor,CLIMATE_CDD_ANNUAL,East South Central,13,0.004295419680035062
+large,main_regprice,LR,factor,HAZF_EARTHQUAKE,East South Central,13,0.0003944773175542871
+large,main_regprice,LR,factor,HAZF_HURRICANE,East South Central,13,0.021827744904668035
+large,main_regprice,LR,factor,HAZF_TORNADO,East South Central,13,-0.0033311417926802146
+large,main_regprice,LR,factor,HAZF_WILDFIRE,East South Central,13,-4.383081306156278e-05
+large,main_regprice,LR,factor,HAZF_HAIL,East South Central,13,-4.383081306158498e-05
+large,main_regprice,LR,factor,HAZF_ICE_STORM,East South Central,13,0.0025421871575718622
+large,main_regprice,LR,factor,HAZF_HEAT_WAVE,East South Central,13,-0.0042515888669734546
+large,main_regprice,LR,factor,HAZF_STRONG_WIND,East South Central,13,0.0027613412228796987
+large,main_regprice,LR,factor,HAZF_LIGHTNING,East South Central,13,-0.0014902476440937784
+large,main_regprice,LR,factor,POP_DENSITY_SQKM,East South Central,13,0.05509533201840897
+large,main_regprice,LR,factor,POP_GROWTH_2020_23,East South Central,13,0.0002629848783695099
+large,main_regprice,LR,factor,RUCC_2023,East South Central,13,0.0008327854481700702
+large,main_regprice,LR,factor,EDU_BACHELORS_PCT,East South Central,13,-8.766162612316997e-05
+large,main_regprice,LR,factor,UNEMP_RATE_2023,East South Central,13,-0.0016655708963400962
+large,main_regprice,LR,factor,MED_HH_INCOME_2022,East South Central,13,0.047600262984878385
+large,main_regprice,LR,factor,POP_WITHIN_100KM,East South Central,13,4.4408920985006264e-17
+large,main_regprice,LR,factor,TAX_DC_INCENTIVE,East South Central,13,0.0
+large,main_regprice,LR,factor,TAX_NO_SALES_TAX,East South Central,13,0.0
+large,main_regprice,LR,factor,AREA_SQKM,East South Central,13,0.023975454744685477
+large,main_regprice,LR,factor,LAND_RES_MISSING,East South Central,13,0.00030681569143107266
+large,main_regprice,LR,factor,ELEC_RETAIL_CHOICE,East South Central,13,0.0
+large,main_regprice,LR,group,Electricity,East South Central,13,-0.005522682445759331
+large,main_regprice,LR,group,Grid,East South Central,13,0.011264518956826675
+large,main_regprice,LR,group,Water,East South Central,13,-0.003199649353495504
+large,main_regprice,LR,group,Hazards,East South Central,13,0.02038132807363573
+large,main_regprice,LR,group,Land,East South Central,13,-0.0008766162612316331
+large,main_regprice,LR,group,Climate,East South Central,13,0.006267806267806342
+large,main_regprice,LR,group,People,East South Central,13,0.2987946526408065
+large,main_regprice,LR,group,Tax,East South Central,13,0.0
+large,main_regprice,LR,group,Control,East South Central,13,0.026649134341442025
+large,main_regprice,LR,factor,ELEC_IND_PRICE_CKWH,Mid-Atlantic,7,0.0
+large,main_regprice,LR,factor,GRID_GEN_MW_50KM,Mid-Atlantic,7,0.05094905094905093
+large,main_regprice,LR,factor,GRID_HV_PLANTS_50KM,Mid-Atlantic,7,0.0017982017982017817
+large,main_regprice,LR,factor,GRID_DIST_345KV_KM,Mid-Atlantic,7,0.011588411588411595
+large,main_regprice,LR,factor,WATER_STRESS,Mid-Atlantic,7,0.006793206793206785
+large,main_regprice,LR,factor,WATER_IAV,Mid-Atlantic,7,-0.014785214785214818
+large,main_regprice,LR,factor,WATER_SEV,Mid-Atlantic,7,0.006993006993006934
+large,main_regprice,LR,factor,WATER_GW_DECLINE,Mid-Atlantic,7,0.0005994005994005791
+large,main_regprice,LR,factor,WATER_DROUGHT,Mid-Atlantic,7,0.002597402597402576
+large,main_regprice,LR,factor,FLOOD_RIVERINE,Mid-Atlantic,7,-0.00019980019980023745
+large,main_regprice,LR,factor,FLOOD_COASTAL,Mid-Atlantic,7,-0.04595404595404597
+large,main_regprice,LR,factor,LAND_AG_VALUE_ACRE,Mid-Atlantic,7,-0.014785214785214796
+large,main_regprice,LR,factor,LAND_FARM_SHARE_PCT,Mid-Atlantic,7,-0.008391608391608418
+large,main_regprice,LR,factor,LAND_RES_VALUE_ACRE,Mid-Atlantic,7,0.001598401598401611
+large,main_regprice,LR,factor,CLIMATE_CDD_ANNUAL,Mid-Atlantic,7,0.009790209790209791
+large,main_regprice,LR,factor,HAZF_EARTHQUAKE,Mid-Atlantic,7,-0.0017982017982017596
+large,main_regprice,LR,factor,HAZF_HURRICANE,Mid-Atlantic,7,-0.0627372627372627
+large,main_regprice,LR,factor,HAZF_TORNADO,Mid-Atlantic,7,-0.010789210789210801
+large,main_regprice,LR,factor,HAZF_WILDFIRE,Mid-Atlantic,7,-2.2204460492503132e-17
+large,main_regprice,LR,factor,HAZF_HAIL,Mid-Atlantic,7,0.003796203796203734
+large,main_regprice,LR,factor,HAZF_ICE_STORM,Mid-Atlantic,7,0.0003996003996004083
+large,main_regprice,LR,factor,HAZF_HEAT_WAVE,Mid-Atlantic,7,0.0005994005994005791
+large,main_regprice,LR,factor,HAZF_STRONG_WIND,Mid-Atlantic,7,-0.01698301698301703
+large,main_regprice,LR,factor,HAZF_LIGHTNING,Mid-Atlantic,7,0.0009990009990010096
+large,main_regprice,LR,factor,POP_DENSITY_SQKM,Mid-Atlantic,7,0.13026973026973027
+large,main_regprice,LR,factor,POP_GROWTH_2020_23,Mid-Atlantic,7,-0.006793206793206785
+large,main_regprice,LR,factor,RUCC_2023,Mid-Atlantic,7,-0.010189810189810179
+large,main_regprice,LR,factor,EDU_BACHELORS_PCT,Mid-Atlantic,7,0.001998001998001997
+large,main_regprice,LR,factor,UNEMP_RATE_2023,Mid-Atlantic,7,0.00039960039960038605
+large,main_regprice,LR,factor,MED_HH_INCOME_2022,Mid-Atlantic,7,0.08331668331668336
+large,main_regprice,LR,factor,POP_WITHIN_100KM,Mid-Atlantic,7,-0.0005994005994005791
+large,main_regprice,LR,factor,TAX_DC_INCENTIVE,Mid-Atlantic,7,0.0
+large,main_regprice,LR,factor,TAX_NO_SALES_TAX,Mid-Atlantic,7,0.0
+large,main_regprice,LR,factor,AREA_SQKM,Mid-Atlantic,7,-0.013586413586413614
+large,main_regprice,LR,factor,LAND_RES_MISSING,Mid-Atlantic,7,0.0005994005994006014
+large,main_regprice,LR,factor,ELEC_RETAIL_CHOICE,Mid-Atlantic,7,0.0
+large,main_regprice,LR,group,Electricity,Mid-Atlantic,7,0.0
+large,main_regprice,LR,group,Grid,Mid-Atlantic,7,0.10069930069930069
+large,main_regprice,LR,group,Water,Mid-Atlantic,7,-0.0165834165834166
+large,main_regprice,LR,group,Hazards,Mid-Atlantic,7,-0.08491508491508488
+large,main_regprice,LR,group,Land,Mid-Atlantic,7,-0.02517482517482521
+large,main_regprice,LR,group,Climate,Mid-Atlantic,7,0.005394605394605412
+large,main_regprice,LR,group,People,Mid-Atlantic,7,0.23996003996003998
+large,main_regprice,LR,group,Tax,Mid-Atlantic,7,0.0
+large,main_regprice,LR,group,Control,Mid-Atlantic,7,-0.02317682317682319
+large,main_regprice,LR,factor,ELEC_IND_PRICE_CKWH,Mountain,9,0.009477124183006547
+large,main_regprice,LR,factor,GRID_GEN_MW_50KM,Mountain,9,0.045669934640522845
+large,main_regprice,LR,factor,GRID_HV_PLANTS_50KM,Mountain,9,0.00106209150326797
+large,main_regprice,LR,factor,GRID_DIST_345KV_KM,Mountain,9,0.004330065359477109
+large,main_regprice,LR,factor,WATER_STRESS,Mountain,9,0.00816993464052287
+large,main_regprice,LR,factor,WATER_IAV,Mountain,9,-0.0005718954248365993
+large,main_regprice,LR,factor,WATER_SEV,Mountain,9,-8.169934640522847e-05
+large,main_regprice,LR,factor,WATER_GW_DECLINE,Mountain,9,-0.0008986928104575354
+large,main_regprice,LR,factor,WATER_DROUGHT,Mountain,9,0.0012254901960784491
+large,main_regprice,LR,factor,FLOOD_RIVERINE,Mountain,9,0.0032679738562090945
+large,main_regprice,LR,factor,FLOOD_COASTAL,Mountain,9,0.0
+large,main_regprice,LR,factor,LAND_AG_VALUE_ACRE,Mountain,9,-0.016748366013071926
+large,main_regprice,LR,factor,LAND_FARM_SHARE_PCT,Mountain,9,-0.0018790849673202992
+large,main_regprice,LR,factor,LAND_RES_VALUE_ACRE,Mountain,9,0.0031862745098039545
+large,main_regprice,LR,factor,CLIMATE_CDD_ANNUAL,Mountain,9,0.0040032679738562175
+large,main_regprice,LR,factor,HAZF_EARTHQUAKE,Mountain,9,-0.0002450980392156854
+large,main_regprice,LR,factor,HAZF_HURRICANE,Mountain,9,-0.00016339869281045694
+large,main_regprice,LR,factor,HAZF_TORNADO,Mountain,9,-0.0024509803921568983
+large,main_regprice,LR,factor,HAZF_WILDFIRE,Mountain,9,-0.007271241830065334
+large,main_regprice,LR,factor,HAZF_HAIL,Mountain,9,0.0035947712418300526
+large,main_regprice,LR,factor,HAZF_ICE_STORM,Mountain,9,-0.0004901960784313708
+large,main_regprice,LR,factor,HAZF_HEAT_WAVE,Mountain,9,-0.007271241830065422
+large,main_regprice,LR,factor,HAZF_STRONG_WIND,Mountain,9,0.006372549019607843
+large,main_regprice,LR,factor,HAZF_LIGHTNING,Mountain,9,-0.009395424836601274
+large,main_regprice,LR,factor,POP_DENSITY_SQKM,Mountain,9,0.15326797385620913
+large,main_regprice,LR,factor,POP_GROWTH_2020_23,Mountain,9,-0.002777777777777768
+large,main_regprice,LR,factor,RUCC_2023,Mountain,9,0.022303921568627462
+large,main_regprice,LR,factor,EDU_BACHELORS_PCT,Mountain,9,-0.0016339869281045694
+large,main_regprice,LR,factor,UNEMP_RATE_2023,Mountain,9,-0.0004901960784313486
+large,main_regprice,LR,factor,MED_HH_INCOME_2022,Mountain,9,0.022957516339869265
+large,main_regprice,LR,factor,POP_WITHIN_100KM,Mountain,9,-0.008333333333333304
+large,main_regprice,LR,factor,TAX_DC_INCENTIVE,Mountain,9,-0.020179738562091497
+large,main_regprice,LR,factor,TAX_NO_SALES_TAX,Mountain,9,-0.03357843137254901
+large,main_regprice,LR,factor,AREA_SQKM,Mountain,9,-0.024836601307189565
+large,main_regprice,LR,factor,LAND_RES_MISSING,Mountain,9,0.016258169934640555
+large,main_regprice,LR,factor,ELEC_RETAIL_CHOICE,Mountain,9,0.0
+large,main_regprice,LR,group,Electricity,Mountain,9,0.008823529411764675
+large,main_regprice,LR,group,Grid,Mountain,9,0.061764705882352944
+large,main_regprice,LR,group,Water,Mountain,9,0.014787581699346419
+large,main_regprice,LR,group,Hazards,Mountain,9,-0.011192810457516345
+large,main_regprice,LR,group,Land,Mountain,9,0.005392156862745056
+large,main_regprice,LR,group,Climate,Mountain,9,0.001225490196078405
+large,main_regprice,LR,group,People,Mountain,9,0.22736928104575158
+large,main_regprice,LR,group,Tax,Mountain,9,0.019035947712418254
+large,main_regprice,LR,group,Control,Mountain,9,-0.009722222222222233
+large,main_regprice,LR,factor,ELEC_IND_PRICE_CKWH,Pacific,9,0.04426523297491035
+large,main_regprice,LR,factor,GRID_GEN_MW_50KM,Pacific,9,0.01774193548387093
+large,main_regprice,LR,factor,GRID_HV_PLANTS_50KM,Pacific,9,0.0019713261648745205
+large,main_regprice,LR,factor,GRID_DIST_345KV_KM,Pacific,9,0.0021505376344086004
+large,main_regprice,LR,factor,WATER_STRESS,Pacific,9,0.0026881720430107503
+large,main_regprice,LR,factor,WATER_IAV,Pacific,9,-0.002329749103942613
+large,main_regprice,LR,factor,WATER_SEV,Pacific,9,-0.00788530465949826
+large,main_regprice,LR,factor,WATER_GW_DECLINE,Pacific,9,-0.0019713261648744984
+large,main_regprice,LR,factor,WATER_DROUGHT,Pacific,9,-0.002329749103942613
+large,main_regprice,LR,factor,FLOOD_RIVERINE,Pacific,9,0.007885304659498216
+large,main_regprice,LR,factor,FLOOD_COASTAL,Pacific,9,0.00788530465949817
+large,main_regprice,LR,factor,LAND_AG_VALUE_ACRE,Pacific,9,0.018100358422939045
+large,main_regprice,LR,factor,LAND_FARM_SHARE_PCT,Pacific,9,0.0016129032258064724
+large,main_regprice,LR,factor,LAND_RES_VALUE_ACRE,Pacific,9,-0.0005376344086021722
+large,main_regprice,LR,factor,CLIMATE_CDD_ANNUAL,Pacific,9,-0.0035842293906810595
+large,main_regprice,LR,factor,HAZF_EARTHQUAKE,Pacific,9,-0.014157706093190026
+large,main_regprice,LR,factor,HAZF_HURRICANE,Pacific,9,2.2204460492503132e-17
+large,main_regprice,LR,factor,HAZF_TORNADO,Pacific,9,0.0008960573476702649
+large,main_regprice,LR,factor,HAZF_WILDFIRE,Pacific,9,0.008781362007168492
+large,main_regprice,LR,factor,HAZF_HAIL,Pacific,9,-0.00035842293906813706
+large,main_regprice,LR,factor,HAZF_ICE_STORM,Pacific,9,0.005555555555555513
+large,main_regprice,LR,factor,HAZF_HEAT_WAVE,Pacific,9,-0.0019713261648746094
+large,main_regprice,LR,factor,HAZF_STRONG_WIND,Pacific,9,-0.0017921146953405076
+large,main_regprice,LR,factor,HAZF_LIGHTNING,Pacific,9,0.006451612903225779
+large,main_regprice,LR,factor,POP_DENSITY_SQKM,Pacific,9,0.024372759856630833
+large,main_regprice,LR,factor,POP_GROWTH_2020_23,Pacific,9,-0.00878136200716848
+large,main_regprice,LR,factor,RUCC_2023,Pacific,9,0.002508960573476671
+large,main_regprice,LR,factor,EDU_BACHELORS_PCT,Pacific,9,-0.0037634408602150726
+large,main_regprice,LR,factor,UNEMP_RATE_2023,Pacific,9,0.006272401433691699
+large,main_regprice,LR,factor,MED_HH_INCOME_2022,Pacific,9,0.019892473118279554
+large,main_regprice,LR,factor,POP_WITHIN_100KM,Pacific,9,-0.003046594982078865
+large,main_regprice,LR,factor,TAX_DC_INCENTIVE,Pacific,9,0.023118279569892465
+large,main_regprice,LR,factor,TAX_NO_SALES_TAX,Pacific,9,-0.01702508960573481
+large,main_regprice,LR,factor,AREA_SQKM,Pacific,9,-0.0017921146953405298
+large,main_regprice,LR,factor,LAND_RES_MISSING,Pacific,9,-0.0008960573476702205
+large,main_regprice,LR,factor,ELEC_RETAIL_CHOICE,Pacific,9,0.0
+large,main_regprice,LR,group,Electricity,Pacific,9,0.04014336917562722
+large,main_regprice,LR,group,Grid,Pacific,9,0.022580645161290335
+large,main_regprice,LR,group,Water,Pacific,9,-0.0059139784946236505
+large,main_regprice,LR,group,Hazards,Pacific,9,-0.01845878136200718
+large,main_regprice,LR,group,Land,Pacific,9,0.018458781362007137
+large,main_regprice,LR,group,Climate,Pacific,9,-0.005197132616487488
+large,main_regprice,LR,group,People,Pacific,9,0.014874551971326134
+large,main_regprice,LR,group,Tax,Pacific,9,-0.04820788530465949
+large,main_regprice,LR,group,Control,Pacific,9,0.006810035842293893
+large,main_regprice,LR,factor,ELEC_IND_PRICE_CKWH,South Atlantic,25,0.0035239786856127832
+large,main_regprice,LR,factor,GRID_GEN_MW_50KM,South Atlantic,25,-0.0011793960923623503
+large,main_regprice,LR,factor,GRID_HV_PLANTS_50KM,South Atlantic,25,-0.00011367673179394356
+large,main_regprice,LR,factor,GRID_DIST_345KV_KM,South Atlantic,25,-0.005470692717584403
+large,main_regprice,LR,factor,WATER_STRESS,South Atlantic,25,-0.0005825932504440523
+large,main_regprice,LR,factor,WATER_IAV,South Atlantic,25,0.004916518650088774
+large,main_regprice,LR,factor,WATER_SEV,South Atlantic,25,-0.008923623445825956
+large,main_regprice,LR,factor,WATER_GW_DECLINE,South Atlantic,25,-0.0008383658969804309
+large,main_regprice,LR,factor,WATER_DROUGHT,South Atlantic,25,-0.00031261101243340583
+large,main_regprice,LR,factor,FLOOD_RIVERINE,South Atlantic,25,0.0002699822380106687
+large,main_regprice,LR,factor,FLOOD_COASTAL,South Atlantic,25,-1.4209591474223516e-05
+large,main_regprice,LR,factor,LAND_AG_VALUE_ACRE,South Atlantic,25,0.00011367673179394356
+large,main_regprice,LR,factor,LAND_FARM_SHARE_PCT,South Atlantic,25,-0.0026998223801065757
+large,main_regprice,LR,factor,LAND_RES_VALUE_ACRE,South Atlantic,25,0.0019325044404973069
+large,main_regprice,LR,factor,CLIMATE_CDD_ANNUAL,South Atlantic,25,-0.008326820603907636
+large,main_regprice,LR,factor,HAZF_EARTHQUAKE,South Atlantic,25,-0.0005541740674955831
+large,main_regprice,LR,factor,HAZF_HURRICANE,South Atlantic,25,0.14402841918294845
+large,main_regprice,LR,factor,HAZF_TORNADO,South Atlantic,25,0.00045470692717581863
+large,main_regprice,LR,factor,HAZF_WILDFIRE,South Atlantic,25,-0.000497335701598578
+large,main_regprice,LR,factor,HAZF_HAIL,South Atlantic,25,-0.007531083481349921
+large,main_regprice,LR,factor,HAZF_ICE_STORM,South Atlantic,25,-0.024000000000000042
+large,main_regprice,LR,factor,HAZF_HEAT_WAVE,South Atlantic,25,-0.00015630550621672512
+large,main_regprice,LR,factor,HAZF_STRONG_WIND,South Atlantic,25,-0.005399644760213174
+large,main_regprice,LR,factor,HAZF_LIGHTNING,South Atlantic,25,-0.0010230905861456918
+large,main_regprice,LR,factor,POP_DENSITY_SQKM,South Atlantic,25,0.08811367673179397
+large,main_regprice,LR,factor,POP_GROWTH_2020_23,South Atlantic,25,0.003040852575488473
+large,main_regprice,LR,factor,RUCC_2023,South Atlantic,25,0.015928952042628765
+large,main_regprice,LR,factor,EDU_BACHELORS_PCT,South Atlantic,25,0.00811367673179395
+large,main_regprice,LR,factor,UNEMP_RATE_2023,South Atlantic,25,0.0011225577264653674
+large,main_regprice,LR,factor,MED_HH_INCOME_2022,South Atlantic,25,0.023147424511545278
+large,main_regprice,LR,factor,POP_WITHIN_100KM,South Atlantic,25,0.0007531083481349787
+large,main_regprice,LR,factor,TAX_DC_INCENTIVE,South Atlantic,25,0.0015772646536412083
+large,main_regprice,LR,factor,TAX_NO_SALES_TAX,South Atlantic,25,-0.00045470692717581863
+large,main_regprice,LR,factor,AREA_SQKM,South Atlantic,25,0.012916518650088804
+large,main_regprice,LR,factor,LAND_RES_MISSING,South Atlantic,25,0.0016341030195381467
+large,main_regprice,LR,factor,ELEC_RETAIL_CHOICE,South Atlantic,25,-0.0015204262877442476
+large,main_regprice,LR,group,Electricity,South Atlantic,25,0.0003552397868560986
+large,main_regprice,LR,group,Grid,South Atlantic,25,-2.2204460492503132e-17
+large,main_regprice,LR,group,Water,South Atlantic,25,-0.0073463587921847266
+large,main_regprice,LR,group,Hazards,South Atlantic,25,0.0595666074600355
+large,main_regprice,LR,group,Land,South Atlantic,25,0.0037513321492007147
+large,main_regprice,LR,group,Climate,South Atlantic,25,-0.002586145648312654
+large,main_regprice,LR,group,People,South Atlantic,25,0.25570159857904085
+large,main_regprice,LR,group,Tax,South Atlantic,25,-0.0007531083481349787
+large,main_regprice,LR,group,Control,South Atlantic,25,0.012191829484902317
+large,main_regprice,LR,factor,ELEC_IND_PRICE_CKWH,West North Central,14,0.005227057710501448
+large,main_regprice,LR,factor,GRID_GEN_MW_50KM,West North Central,14,0.01885052034058654
+large,main_regprice,LR,factor,GRID_HV_PLANTS_50KM,West North Central,14,-0.00018921475875117723
+large,main_regprice,LR,factor,GRID_DIST_345KV_KM,West North Central,14,-0.002956480605487255
+large,main_regprice,LR,factor,WATER_STRESS,West North Central,14,0.005983916745506157
+large,main_regprice,LR,factor,WATER_IAV,West North Central,14,0.007426679280983883
+large,main_regprice,LR,factor,WATER_SEV,West North Central,14,0.0006149479659413703
+large,main_regprice,LR,factor,WATER_GW_DECLINE,West North Central,14,-0.001466414380321668
+large,main_regprice,LR,factor,WATER_DROUGHT,West North Central,14,-0.0014664143803217121
+large,main_regprice,LR,factor,FLOOD_RIVERINE,West North Central,14,0.0003784295175023322
+large,main_regprice,LR,factor,FLOOD_COASTAL,West North Central,14,0.0
+large,main_regprice,LR,factor,LAND_AG_VALUE_ACRE,West North Central,14,-0.0003311258278145601
+large,main_regprice,LR,factor,LAND_FARM_SHARE_PCT,West North Central,14,0.0006622516556291647
+large,main_regprice,LR,factor,LAND_RES_VALUE_ACRE,West North Central,14,-2.3651844843897153e-05
+large,main_regprice,LR,factor,CLIMATE_CDD_ANNUAL,West North Central,14,-0.009035004730368956
+large,main_regprice,LR,factor,HAZF_EARTHQUAKE,West North Central,14,0.0008041627246925031
+large,main_regprice,LR,factor,HAZF_HURRICANE,West North Central,14,0.0033822138126773592
+large,main_regprice,LR,factor,HAZF_TORNADO,West North Central,14,0.007970671712393563
+large,main_regprice,LR,factor,HAZF_WILDFIRE,West North Central,14,-0.00023651844843897152
+large,main_regprice,LR,factor,HAZF_HAIL,West North Central,14,0.0017502365184484336
+large,main_regprice,LR,factor,HAZF_ICE_STORM,West North Central,14,-0.0017502365184484336
+large,main_regprice,LR,factor,HAZF_HEAT_WAVE,West North Central,14,0.00037842951750235445
+large,main_regprice,LR,factor,HAZF_STRONG_WIND,West North Central,14,0.0032403027436139764
+large,main_regprice,LR,factor,HAZF_LIGHTNING,West North Central,14,0.000993377483443747
+large,main_regprice,LR,factor,POP_DENSITY_SQKM,West North Central,14,0.0987937559129612
+large,main_regprice,LR,factor,POP_GROWTH_2020_23,West North Central,14,-0.002507095553453187
+large,main_regprice,LR,factor,RUCC_2023,West North Central,14,0.01080889309366131
+large,main_regprice,LR,factor,EDU_BACHELORS_PCT,West North Central,14,0.0033349101229895872
+large,main_regprice,LR,factor,UNEMP_RATE_2023,West North Central,14,-0.00023651844843899372
+large,main_regprice,LR,factor,MED_HH_INCOME_2022,West North Central,14,0.02237464522232737
+large,main_regprice,LR,factor,POP_WITHIN_100KM,West North Central,14,-2.3651844843874947e-05
+large,main_regprice,LR,factor,TAX_DC_INCENTIVE,West North Central,14,0.008325449385052064
+large,main_regprice,LR,factor,TAX_NO_SALES_TAX,West North Central,14,0.0
+large,main_regprice,LR,factor,AREA_SQKM,West North Central,14,0.007994323557237504
+large,main_regprice,LR,factor,LAND_RES_MISSING,West North Central,14,0.002578051087984856
+large,main_regprice,LR,factor,ELEC_RETAIL_CHOICE,West North Central,14,0.0
+large,main_regprice,LR,group,Electricity,West North Central,14,0.006385998107852409
+large,main_regprice,LR,group,Grid,West North Central,14,0.025236518448439015
+large,main_regprice,LR,group,Water,West North Central,14,-0.004635761589403953
+large,main_regprice,LR,group,Hazards,West North Central,14,0.01809366130558181
+large,main_regprice,LR,group,Land,West North Central,14,-0.007521286660359494
+large,main_regprice,LR,group,Climate,West North Central,14,-0.0053926206244086835
+large,main_regprice,LR,group,People,West North Central,14,0.3222800378429517
+large,main_regprice,LR,group,Tax,West North Central,14,0.015539262062440874
+large,main_regprice,LR,group,Control,West North Central,14,0.005842005676442752
+large,main_regprice,LR,factor,ELEC_IND_PRICE_CKWH,West South Central,19,-0.013653868596102226
+large,main_regprice,LR,factor,GRID_GEN_MW_50KM,West South Central,19,0.01813513828918196
+large,main_regprice,LR,factor,GRID_HV_PLANTS_50KM,West South Central,19,0.0027074337729023233
+large,main_regprice,LR,factor,GRID_DIST_345KV_KM,West South Central,19,0.012043412300151735
+large,main_regprice,LR,factor,WATER_STRESS,West South Central,19,0.005391527599486512
+large,main_regprice,LR,factor,WATER_IAV,West South Central,19,0.0010502975843155627
+large,main_regprice,LR,factor,WATER_SEV,West South Central,19,0.0013070369938149584
+large,main_regprice,LR,factor,WATER_GW_DECLINE,West South Central,19,-0.009872797292566227
+large,main_regprice,LR,factor,WATER_DROUGHT,West South Central,19,-0.0002800793558174641
+large,main_regprice,LR,factor,FLOOD_RIVERINE,West South Central,19,0.0036877115182635256
+large,main_regprice,LR,factor,FLOOD_COASTAL,West South Central,19,0.0016571361885868274
+large,main_regprice,LR,factor,LAND_AG_VALUE_ACRE,West South Central,19,0.007748862177617011
+large,main_regprice,LR,factor,LAND_FARM_SHARE_PCT,West South Central,19,0.002987513128719832
+large,main_regprice,LR,factor,LAND_RES_VALUE_ACRE,West South Central,19,-0.0032675924845372295
+large,main_regprice,LR,factor,CLIMATE_CDD_ANNUAL,West South Central,19,0.00046679892636249944
+large,main_regprice,LR,factor,HAZF_EARTHQUAKE,West South Central,19,4.6679892636269925e-05
+large,main_regprice,LR,factor,HAZF_HURRICANE,West South Central,19,0.016127902905823333
+large,main_regprice,LR,factor,HAZF_TORNADO,West South Central,19,0.0038977710351266294
+large,main_regprice,LR,factor,HAZF_WILDFIRE,West South Central,19,-0.0026607538802660537
+large,main_regprice,LR,factor,HAZF_HAIL,West South Central,19,0.00212393511494926
+large,main_regprice,LR,factor,HAZF_ICE_STORM,West South Central,19,-0.009312638580931277
+large,main_regprice,LR,factor,HAZF_HEAT_WAVE,West South Central,19,-0.0011436573695880804
+large,main_regprice,LR,factor,HAZF_STRONG_WIND,West South Central,19,0.008939199439841339
+large,main_regprice,LR,factor,HAZF_LIGHTNING,West South Central,19,0.00037343914108998175
+large,main_regprice,LR,factor,POP_DENSITY_SQKM,West South Central,19,0.09578713968957878
+large,main_regprice,LR,factor,POP_GROWTH_2020_23,West South Central,19,-0.004691329209942752
+large,main_regprice,LR,factor,RUCC_2023,West South Central,19,0.007212043412300195
+large,main_regprice,LR,factor,EDU_BACHELORS_PCT,West South Central,19,-0.0008635780137705718
+large,main_regprice,LR,factor,UNEMP_RATE_2023,West South Central,19,0.00035009919477182463
+large,main_regprice,LR,factor,MED_HH_INCOME_2022,West South Central,19,0.010502975843155581
+large,main_regprice,LR,factor,POP_WITHIN_100KM,West South Central,19,0.00044345898004436444
+large,main_regprice,LR,factor,TAX_DC_INCENTIVE,West South Central,19,0.0
+large,main_regprice,LR,factor,TAX_NO_SALES_TAX,West South Central,19,0.0
+large,main_regprice,LR,factor,AREA_SQKM,West South Central,19,0.014354066985645985
+large,main_regprice,LR,factor,LAND_RES_MISSING,West South Central,19,0.0012370171548605757
+large,main_regprice,LR,factor,ELEC_RETAIL_CHOICE,West South Central,19,-0.01346714902555719
+large,main_regprice,LR,group,Electricity,West South Central,19,-0.019978994048313693
+large,main_regprice,LR,group,Grid,West South Central,19,0.032792624576963546
+large,main_regprice,LR,group,Water,West South Central,19,0.0024740343097211072
+large,main_regprice,LR,group,Hazards,West South Central,19,0.05484887384759014
+large,main_regprice,LR,group,Land,West South Central,19,0.011273194071653702
+large,main_regprice,LR,group,Climate,West South Central,19,0.001353716886451184
+large,main_regprice,LR,group,People,West South Central,19,0.2108063951452912
+large,main_regprice,LR,group,Tax,West South Central,19,0.0
+large,main_regprice,LR,group,Control,West South Central,19,0.01103979460847242
+large,main_regprice,GBM,factor,ELEC_IND_PRICE_CKWH,East North Central,20,0.0006235011990406881
+large,main_regprice,GBM,factor,GRID_GEN_MW_50KM,East North Central,20,0.00021582733812939293
+large,main_regprice,GBM,factor,GRID_HV_PLANTS_50KM,East North Central,20,0.004460431654676245
+large,main_regprice,GBM,factor,GRID_DIST_345KV_KM,East North Central,20,0.010431654676258928
+large,main_regprice,GBM,factor,WATER_STRESS,East North Central,20,-0.0017745803357315237
+large,main_regprice,GBM,factor,WATER_IAV,East North Central,20,0.009256594724220534
+large,main_regprice,GBM,factor,WATER_SEV,East North Central,20,0.0022781774580335366
+large,main_regprice,GBM,factor,WATER_GW_DECLINE,East North Central,20,0.000671462829736158
+large,main_regprice,GBM,factor,WATER_DROUGHT,East North Central,20,0.0048681055155874505
+large,main_regprice,GBM,factor,FLOOD_RIVERINE,East North Central,20,0.008105515587529921
+large,main_regprice,GBM,factor,FLOOD_COASTAL,East North Central,20,0.0
+large,main_regprice,GBM,factor,LAND_AG_VALUE_ACRE,East North Central,20,-0.0005995203836931306
+large,main_regprice,GBM,factor,LAND_FARM_SHARE_PCT,East North Central,20,0.0022781774580334924
+large,main_regprice,GBM,factor,LAND_RES_VALUE_ACRE,East North Central,20,0.00894484412470018
+large,main_regprice,GBM,factor,CLIMATE_CDD_ANNUAL,East North Central,20,0.0035971223021581842
+large,main_regprice,GBM,factor,HAZF_EARTHQUAKE,East North Central,20,-0.005227817745803387
+large,main_regprice,GBM,factor,HAZF_HURRICANE,East North Central,20,-0.00038369304556364894
+large,main_regprice,GBM,factor,HAZF_TORNADO,East North Central,20,-0.0030455635491607237
+large,main_regprice,GBM,factor,HAZF_WILDFIRE,East North Central,20,-9.592326139096219e-05
+large,main_regprice,GBM,factor,HAZF_HAIL,East North Central,20,0.0005515587529975275
+large,main_regprice,GBM,factor,HAZF_ICE_STORM,East North Central,20,0.012470023980815292
+large,main_regprice,GBM,factor,HAZF_HEAT_WAVE,East North Central,20,0.0058992805755395
+large,main_regprice,GBM,factor,HAZF_STRONG_WIND,East North Central,20,-0.0011270983213429897
+large,main_regprice,GBM,factor,HAZF_LIGHTNING,East North Central,20,-7.19424460432272e-05
+large,main_regprice,GBM,factor,POP_DENSITY_SQKM,East North Central,20,0.07618705035971218
+large,main_regprice,GBM,factor,POP_GROWTH_2020_23,East North Central,20,0.0007194244604316058
+large,main_regprice,GBM,factor,RUCC_2023,East North Central,20,0.048177458033573095
+large,main_regprice,GBM,factor,EDU_BACHELORS_PCT,East North Central,20,-0.0033093525179856533
+large,main_regprice,GBM,factor,UNEMP_RATE_2023,East North Central,20,0.006139088729016762
+large,main_regprice,GBM,factor,MED_HH_INCOME_2022,East North Central,20,0.002517985611510709
+large,main_regprice,GBM,factor,POP_WITHIN_100KM,East North Central,20,0.001103117505995188
+large,main_regprice,GBM,factor,TAX_DC_INCENTIVE,East North Central,20,0.0
+large,main_regprice,GBM,factor,TAX_NO_SALES_TAX,East North Central,20,0.0
+large,main_regprice,GBM,factor,AREA_SQKM,East North Central,20,0.006522781774580255
+large,main_regprice,GBM,factor,LAND_RES_MISSING,East North Central,20,-0.0002877697841727533
+large,main_regprice,GBM,factor,ELEC_RETAIL_CHOICE,East North Central,20,9.592326139087337e-05
+large,main_regprice,GBM,group,Electricity,East North Central,20,0.00021582733812941512
+large,main_regprice,GBM,group,Grid,East North Central,20,0.01693045563549156
+large,main_regprice,GBM,group,Water,East North Central,20,0.00407673860911264
+large,main_regprice,GBM,group,Hazards,East North Central,20,0.015707434052757763
+large,main_regprice,GBM,group,Land,East North Central,20,0.011223021582733783
+large,main_regprice,GBM,group,Climate,East North Central,20,0.00505995203836922
+large,main_regprice,GBM,group,People,East North Central,20,0.2829976019184651
+large,main_regprice,GBM,group,Tax,East North Central,20,0.0
+large,main_regprice,GBM,group,Control,East North Central,20,0.00935251798561143
+large,main_regprice,GBM,factor,ELEC_IND_PRICE_CKWH,East South Central,13,0.0045584045584045494
+large,main_regprice,GBM,factor,GRID_GEN_MW_50KM,East South Central,13,0.003287310979618674
+large,main_regprice,GBM,factor,GRID_HV_PLANTS_50KM,East South Central,13,0.0015779092702169705
+large,main_regprice,GBM,factor,GRID_DIST_345KV_KM,East South Central,13,-0.0036379574841113095
+large,main_regprice,GBM,factor,WATER_STRESS,East South Central,13,0.002454525531448648
+large,main_regprice,GBM,factor,WATER_IAV,East South Central,13,0.00802103879026963
+large,main_regprice,GBM,factor,WATER_SEV,East South Central,13,-0.00035064650449265764
+large,main_regprice,GBM,factor,WATER_GW_DECLINE,East South Central,13,0.0
+large,main_regprice,GBM,factor,WATER_DROUGHT,East South Central,13,-0.00021915406530788052
+large,main_regprice,GBM,factor,FLOOD_RIVERINE,East South Central,13,0.005215866754328324
+large,main_regprice,GBM,factor,FLOOD_COASTAL,East South Central,13,-0.0013587552049090013
+large,main_regprice,GBM,factor,LAND_AG_VALUE_ACRE,East South Central,13,-0.00916063992987064
+large,main_regprice,GBM,factor,LAND_FARM_SHARE_PCT,East South Central,13,0.0009642778873548252
+large,main_regprice,GBM,factor,LAND_RES_VALUE_ACRE,East South Central,13,0.007801884724961727
+large,main_regprice,GBM,factor,CLIMATE_CDD_ANNUAL,East South Central,13,0.0003506465044927465
+large,main_regprice,GBM,factor,HAZF_EARTHQUAKE,East South Central,13,0.0014464168310322379
+large,main_regprice,GBM,factor,HAZF_HURRICANE,East South Central,13,0.00863467017313171
+large,main_regprice,GBM,factor,HAZF_TORNADO,East South Central,13,-0.001534078457155319
+large,main_regprice,GBM,factor,HAZF_WILDFIRE,East South Central,13,0.002673679596756551
+large,main_regprice,GBM,factor,HAZF_HAIL,East South Central,13,-0.0006136313828621232
+large,main_regprice,GBM,factor,HAZF_ICE_STORM,East South Central,13,0.0034626342318650805
+large,main_regprice,GBM,factor,HAZF_HEAT_WAVE,East South Central,13,-0.005566513258820916
+large,main_regprice,GBM,factor,HAZF_STRONG_WIND,East South Central,13,-0.0009642778873547586
+large,main_regprice,GBM,factor,HAZF_LIGHTNING,East South Central,13,-0.005873328950251988
+large,main_regprice,GBM,factor,POP_DENSITY_SQKM,East South Central,13,0.02209072978303752
+large,main_regprice,GBM,factor,POP_GROWTH_2020_23,East South Central,13,-0.00933596318211698
+large,main_regprice,GBM,factor,RUCC_2023,East South Central,13,0.03085689239535396
+large,main_regprice,GBM,factor,EDU_BACHELORS_PCT,East South Central,13,-0.004733727810650868
+large,main_regprice,GBM,factor,UNEMP_RATE_2023,East South Central,13,0.0021038790269560124
+large,main_regprice,GBM,factor,MED_HH_INCOME_2022,East South Central,13,0.013149243918474718
+large,main_regprice,GBM,factor,POP_WITHIN_100KM,East South Central,13,-0.00495288187595877
+large,main_regprice,GBM,factor,TAX_DC_INCENTIVE,East South Central,13,0.0
+large,main_regprice,GBM,factor,TAX_NO_SALES_TAX,East South Central,13,0.0
+large,main_regprice,GBM,factor,AREA_SQKM,East South Central,13,0.014113521805829499
+large,main_regprice,GBM,factor,LAND_RES_MISSING,East South Central,13,0.0
+large,main_regprice,GBM,factor,ELEC_RETAIL_CHOICE,East South Central,13,0.0
+large,main_regprice,GBM,group,Electricity,East South Central,13,0.005215866754328324
+large,main_regprice,GBM,group,Grid,East South Central,13,-0.002147709840017531
+large,main_regprice,GBM,group,Water,East South Central,13,0.01113302651764192
+large,main_regprice,GBM,group,Hazards,East South Central,13,0.02704361165899629
+large,main_regprice,GBM,group,Land,East South Central,13,-0.00863467017313171
+large,main_regprice,GBM,group,Climate,East South Central,13,0.00021915406530796931
+large,main_regprice,GBM,group,People,East South Central,13,0.24391847468770544
+large,main_regprice,GBM,group,Tax,East South Central,13,0.0
+large,main_regprice,GBM,group,Control,East South Central,13,0.014376506684199009
+large,main_regprice,GBM,factor,ELEC_IND_PRICE_CKWH,Mid-Atlantic,7,0.0
+large,main_regprice,GBM,factor,GRID_GEN_MW_50KM,Mid-Atlantic,7,0.005994005994005925
+large,main_regprice,GBM,factor,GRID_HV_PLANTS_50KM,Mid-Atlantic,7,-0.00899100899100902
+large,main_regprice,GBM,factor,GRID_DIST_345KV_KM,Mid-Atlantic,7,-0.0017982017982018483
+large,main_regprice,GBM,factor,WATER_STRESS,Mid-Atlantic,7,-0.018581418581418617
+large,main_regprice,GBM,factor,WATER_IAV,Mid-Atlantic,7,0.005794205794205731
+large,main_regprice,GBM,factor,WATER_SEV,Mid-Atlantic,7,0.016983016983016963
+large,main_regprice,GBM,factor,WATER_GW_DECLINE,Mid-Atlantic,7,-0.00019980019980019302
+large,main_regprice,GBM,factor,WATER_DROUGHT,Mid-Atlantic,7,0.00019980019980021525
+large,main_regprice,GBM,factor,FLOOD_RIVERINE,Mid-Atlantic,7,0.0007992007992007278
+large,main_regprice,GBM,factor,FLOOD_COASTAL,Mid-Atlantic,7,-0.043756243756243804
+large,main_regprice,GBM,factor,LAND_AG_VALUE_ACRE,Mid-Atlantic,7,-0.004995004995005048
+large,main_regprice,GBM,factor,LAND_FARM_SHARE_PCT,Mid-Atlantic,7,-0.0017982017982018262
+large,main_regprice,GBM,factor,LAND_RES_VALUE_ACRE,Mid-Atlantic,7,0.05434565434565428
+large,main_regprice,GBM,factor,CLIMATE_CDD_ANNUAL,Mid-Atlantic,7,0.02177822177822173
+large,main_regprice,GBM,factor,HAZF_EARTHQUAKE,Mid-Atlantic,7,0.0019980019980019303
+large,main_regprice,GBM,factor,HAZF_HURRICANE,Mid-Atlantic,7,-0.14825174825174825
+large,main_regprice,GBM,factor,HAZF_TORNADO,Mid-Atlantic,7,-0.004195804195804276
+large,main_regprice,GBM,factor,HAZF_WILDFIRE,Mid-Atlantic,7,-0.0133866133866134
+large,main_regprice,GBM,factor,HAZF_HAIL,Mid-Atlantic,7,-0.004195804195804231
+large,main_regprice,GBM,factor,HAZF_ICE_STORM,Mid-Atlantic,7,0.011188811188811144
+large,main_regprice,GBM,factor,HAZF_HEAT_WAVE,Mid-Atlantic,7,0.01898101898101894
+large,main_regprice,GBM,factor,HAZF_STRONG_WIND,Mid-Atlantic,7,0.00019980019980017082
+large,main_regprice,GBM,factor,HAZF_LIGHTNING,Mid-Atlantic,7,-0.004395604395604424
+large,main_regprice,GBM,factor,POP_DENSITY_SQKM,Mid-Atlantic,7,0.04655344655344658
+large,main_regprice,GBM,factor,POP_GROWTH_2020_23,Mid-Atlantic,7,0.002797202797202791
+large,main_regprice,GBM,factor,RUCC_2023,Mid-Atlantic,7,-0.002197802197802212
+large,main_regprice,GBM,factor,EDU_BACHELORS_PCT,Mid-Atlantic,7,0.018781218781218745
+large,main_regprice,GBM,factor,UNEMP_RATE_2023,Mid-Atlantic,7,0.002597402597402576
+large,main_regprice,GBM,factor,MED_HH_INCOME_2022,Mid-Atlantic,7,0.016183816183816147
+large,main_regprice,GBM,factor,POP_WITHIN_100KM,Mid-Atlantic,7,-0.0015984015984016552
+large,main_regprice,GBM,factor,TAX_DC_INCENTIVE,Mid-Atlantic,7,0.0
+large,main_regprice,GBM,factor,TAX_NO_SALES_TAX,Mid-Atlantic,7,0.0
+large,main_regprice,GBM,factor,AREA_SQKM,Mid-Atlantic,7,-0.03516483516483524
+large,main_regprice,GBM,factor,LAND_RES_MISSING,Mid-Atlantic,7,0.0
+large,main_regprice,GBM,factor,ELEC_RETAIL_CHOICE,Mid-Atlantic,7,0.0
+large,main_regprice,GBM,group,Electricity,Mid-Atlantic,7,0.0
+large,main_regprice,GBM,group,Grid,Mid-Atlantic,7,-0.0019980019980020193
+large,main_regprice,GBM,group,Water,Mid-Atlantic,7,0.012587412587412517
+large,main_regprice,GBM,group,Hazards,Mid-Atlantic,7,-0.1398601398601399
+large,main_regprice,GBM,group,Land,Mid-Atlantic,7,0.028571428571428515
+large,main_regprice,GBM,group,Climate,Mid-Atlantic,7,0.017982017982017907
+large,main_regprice,GBM,group,People,Mid-Atlantic,7,0.08391608391608388
+large,main_regprice,GBM,group,Tax,Mid-Atlantic,7,0.0
+large,main_regprice,GBM,group,Control,Mid-Atlantic,7,-0.0355644355644356
+large,main_regprice,GBM,factor,ELEC_IND_PRICE_CKWH,Mountain,9,0.007598039215686225
+large,main_regprice,GBM,factor,GRID_GEN_MW_50KM,Mountain,9,0.05555555555555549
+large,main_regprice,GBM,factor,GRID_HV_PLANTS_50KM,Mountain,9,0.018464052287581634
+large,main_regprice,GBM,factor,GRID_DIST_345KV_KM,Mountain,9,0.07026143790849666
+large,main_regprice,GBM,factor,WATER_STRESS,Mountain,9,0.00694444444444442
+large,main_regprice,GBM,factor,WATER_IAV,Mountain,9,-0.0007352941176471007
+large,main_regprice,GBM,factor,WATER_SEV,Mountain,9,-0.00106209150326797
+large,main_regprice,GBM,factor,WATER_GW_DECLINE,Mountain,9,0.00016339869281045694
+large,main_regprice,GBM,factor,WATER_DROUGHT,Mountain,9,0.00016339869281045694
+large,main_regprice,GBM,factor,FLOOD_RIVERINE,Mountain,9,-0.0038398692810458048
+large,main_regprice,GBM,factor,FLOOD_COASTAL,Mountain,9,8.169934640522847e-05
+large,main_regprice,GBM,factor,LAND_AG_VALUE_ACRE,Mountain,9,-0.00686274509803928
+large,main_regprice,GBM,factor,LAND_FARM_SHARE_PCT,Mountain,9,-0.06813725490196088
+large,main_regprice,GBM,factor,LAND_RES_VALUE_ACRE,Mountain,9,-0.016911764705882425
+large,main_regprice,GBM,factor,CLIMATE_CDD_ANNUAL,Mountain,9,0.017483660130718892
+large,main_regprice,GBM,factor,HAZF_EARTHQUAKE,Mountain,9,0.031699346405228666
+large,main_regprice,GBM,factor,HAZF_HURRICANE,Mountain,9,0.0049836601307189365
+large,main_regprice,GBM,factor,HAZF_TORNADO,Mountain,9,0.03300653594771237
+large,main_regprice,GBM,factor,HAZF_WILDFIRE,Mountain,9,0.007107843137254877
+large,main_regprice,GBM,factor,HAZF_HAIL,Mountain,9,-0.007843137254901999
+large,main_regprice,GBM,factor,HAZF_ICE_STORM,Mountain,9,-0.004901960784313775
+large,main_regprice,GBM,factor,HAZF_HEAT_WAVE,Mountain,9,-0.008006535947712412
+large,main_regprice,GBM,factor,HAZF_STRONG_WIND,Mountain,9,0.002287581699346397
+large,main_regprice,GBM,factor,HAZF_LIGHTNING,Mountain,9,-0.0012254901960784936
+large,main_regprice,GBM,factor,POP_DENSITY_SQKM,Mountain,9,0.030800653594771153
+large,main_regprice,GBM,factor,POP_GROWTH_2020_23,Mountain,9,0.0062091503267973636
+large,main_regprice,GBM,factor,RUCC_2023,Mountain,9,0.11053921568627448
+large,main_regprice,GBM,factor,EDU_BACHELORS_PCT,Mountain,9,-0.03112745098039227
+large,main_regprice,GBM,factor,UNEMP_RATE_2023,Mountain,9,0.016748366013071836
+large,main_regprice,GBM,factor,MED_HH_INCOME_2022,Mountain,9,0.029084967320261355
+large,main_regprice,GBM,factor,POP_WITHIN_100KM,Mountain,9,-0.008741830065359535
+large,main_regprice,GBM,factor,TAX_DC_INCENTIVE,Mountain,9,0.0
+large,main_regprice,GBM,factor,TAX_NO_SALES_TAX,Mountain,9,0.0
+large,main_regprice,GBM,factor,AREA_SQKM,Mountain,9,0.004656862745097934
+large,main_regprice,GBM,factor,LAND_RES_MISSING,Mountain,9,0.0
+large,main_regprice,GBM,factor,ELEC_RETAIL_CHOICE,Mountain,9,0.0
+large,main_regprice,GBM,group,Electricity,Mountain,9,-0.004575163398692861
+large,main_regprice,GBM,group,Grid,Mountain,9,0.15114379084967317
+large,main_regprice,GBM,group,Water,Mountain,9,-0.018055555555555602
+large,main_regprice,GBM,group,Hazards,Mountain,9,-0.0008169934640523291
+large,main_regprice,GBM,group,Land,Mountain,9,-0.06552287581699352
+large,main_regprice,GBM,group,Climate,Mountain,9,0.017728758169934578
+large,main_regprice,GBM,group,People,Mountain,9,0.06960784313725481
+large,main_regprice,GBM,group,Tax,Mountain,9,0.0
+large,main_regprice,GBM,group,Control,Mountain,9,-0.002124183006536051
+large,main_regprice,GBM,factor,ELEC_IND_PRICE_CKWH,Pacific,9,-0.019892473118279685
+large,main_regprice,GBM,factor,GRID_GEN_MW_50KM,Pacific,9,-0.004480286738351302
+large,main_regprice,GBM,factor,GRID_HV_PLANTS_50KM,Pacific,9,0.019892473118279474
+large,main_regprice,GBM,factor,GRID_DIST_345KV_KM,Pacific,9,0.03440860215053756
+large,main_regprice,GBM,factor,WATER_STRESS,Pacific,9,0.010035842293906782
+large,main_regprice,GBM,factor,WATER_IAV,Pacific,9,0.010931899641576991
+large,main_regprice,GBM,factor,WATER_SEV,Pacific,9,-0.005017921146953453
+large,main_regprice,GBM,factor,WATER_GW_DECLINE,Pacific,9,-0.011648745519713354
+large,main_regprice,GBM,factor,WATER_DROUGHT,Pacific,9,-0.0010752688172043668
+large,main_regprice,GBM,factor,FLOOD_RIVERINE,Pacific,9,0.010394265232974842
+large,main_regprice,GBM,factor,FLOOD_COASTAL,Pacific,9,-0.005555555555555624
+large,main_regprice,GBM,factor,LAND_AG_VALUE_ACRE,Pacific,9,0.006630824372759791
+large,main_regprice,GBM,factor,LAND_FARM_SHARE_PCT,Pacific,9,-0.005017921146953474
+large,main_regprice,GBM,factor,LAND_RES_VALUE_ACRE,Pacific,9,0.0005376344086020724
+large,main_regprice,GBM,factor,CLIMATE_CDD_ANNUAL,Pacific,9,-0.015232974910394348
+large,main_regprice,GBM,factor,HAZF_EARTHQUAKE,Pacific,9,-0.018100358422939132
+large,main_regprice,GBM,factor,HAZF_HURRICANE,Pacific,9,0.001612903225806317
+large,main_regprice,GBM,factor,HAZF_TORNADO,Pacific,9,-0.00017921146953412404
+large,main_regprice,GBM,factor,HAZF_WILDFIRE,Pacific,9,-0.012186379928315505
+large,main_regprice,GBM,factor,HAZF_HAIL,Pacific,9,0.0
+large,main_regprice,GBM,factor,HAZF_ICE_STORM,Pacific,9,0.01792114695340492
+large,main_regprice,GBM,factor,HAZF_HEAT_WAVE,Pacific,9,0.014695340501792054
+large,main_regprice,GBM,factor,HAZF_STRONG_WIND,Pacific,9,0.0
+large,main_regprice,GBM,factor,HAZF_LIGHTNING,Pacific,9,0.0
+large,main_regprice,GBM,factor,POP_DENSITY_SQKM,Pacific,9,0.005913978494623562
+large,main_regprice,GBM,factor,POP_GROWTH_2020_23,Pacific,9,-0.005555555555555603
+large,main_regprice,GBM,factor,RUCC_2023,Pacific,9,-0.0471326164874553
+large,main_regprice,GBM,factor,EDU_BACHELORS_PCT,Pacific,9,-0.03136200716845885
+large,main_regprice,GBM,factor,UNEMP_RATE_2023,Pacific,9,-0.010931899641577147
+large,main_regprice,GBM,factor,MED_HH_INCOME_2022,Pacific,9,0.011827956989247202
+large,main_regprice,GBM,factor,POP_WITHIN_100KM,Pacific,9,-0.0035842293906810487
+large,main_regprice,GBM,factor,TAX_DC_INCENTIVE,Pacific,9,0.0010752688172042334
+large,main_regprice,GBM,factor,TAX_NO_SALES_TAX,Pacific,9,0.0
+large,main_regprice,GBM,factor,AREA_SQKM,Pacific,9,0.032437275985663004
+large,main_regprice,GBM,factor,LAND_RES_MISSING,Pacific,9,0.0
+large,main_regprice,GBM,factor,ELEC_RETAIL_CHOICE,Pacific,9,0.0
+large,main_regprice,GBM,group,Electricity,Pacific,9,-0.00681003584229396
+large,main_regprice,GBM,group,Grid,Pacific,9,0.02849462365591391
+large,main_regprice,GBM,group,Water,Pacific,9,-0.016308243727598648
+large,main_regprice,GBM,group,Hazards,Pacific,9,0.006272401433691654
+large,main_regprice,GBM,group,Land,Pacific,9,-0.00698924731182804
+large,main_regprice,GBM,group,Climate,Pacific,9,-0.0005376344086022389
+large,main_regprice,GBM,group,People,Pacific,9,0.012544802867383454
+large,main_regprice,GBM,group,Tax,Pacific,9,0.0023297491039425467
+large,main_regprice,GBM,group,Control,Pacific,9,0.011290322580645084
+large,main_regprice,GBM,factor,ELEC_IND_PRICE_CKWH,South Atlantic,25,0.000554174067495472
+large,main_regprice,GBM,factor,GRID_GEN_MW_50KM,South Atlantic,25,0.0038365896980461223
+large,main_regprice,GBM,factor,GRID_HV_PLANTS_50KM,South Atlantic,25,0.004163410301953796
+large,main_regprice,GBM,factor,GRID_DIST_345KV_KM,South Atlantic,25,0.0068632326820603495
+large,main_regprice,GBM,factor,WATER_STRESS,South Atlantic,25,0.0051154529307282145
+large,main_regprice,GBM,factor,WATER_IAV,South Atlantic,25,0.004504440497335671
+large,main_regprice,GBM,factor,WATER_SEV,South Atlantic,25,-0.011822380106571972
+large,main_regprice,GBM,factor,WATER_GW_DECLINE,South Atlantic,25,-0.0030124333925400037
+large,main_regprice,GBM,factor,WATER_DROUGHT,South Atlantic,25,-0.006735346358792249
+large,main_regprice,GBM,factor,FLOOD_RIVERINE,South Atlantic,25,-0.0016767317939609505
+large,main_regprice,GBM,factor,FLOOD_COASTAL,South Atlantic,25,0.0
+large,main_regprice,GBM,factor,LAND_AG_VALUE_ACRE,South Atlantic,25,-0.00024156305506219943
+large,main_regprice,GBM,factor,LAND_FARM_SHARE_PCT,South Atlantic,25,-0.0036092362344583018
+large,main_regprice,GBM,factor,LAND_RES_VALUE_ACRE,South Atlantic,25,0.016127886323268135
+large,main_regprice,GBM,factor,CLIMATE_CDD_ANNUAL,South Atlantic,25,-0.015886323268206114
+large,main_regprice,GBM,factor,HAZF_EARTHQUAKE,South Atlantic,25,0.023531083481349892
+large,main_regprice,GBM,factor,HAZF_HURRICANE,South Atlantic,25,0.011950266429840118
+large,main_regprice,GBM,factor,HAZF_TORNADO,South Atlantic,25,-0.007047957371225655
+large,main_regprice,GBM,factor,HAZF_WILDFIRE,South Atlantic,25,0.003182948490230797
+large,main_regprice,GBM,factor,HAZF_HAIL,South Atlantic,25,-0.003921847246891685
+large,main_regprice,GBM,factor,HAZF_ICE_STORM,South Atlantic,25,-0.005072824156305567
+large,main_regprice,GBM,factor,HAZF_HEAT_WAVE,South Atlantic,25,-0.030934280639431665
+large,main_regprice,GBM,factor,HAZF_STRONG_WIND,South Atlantic,25,-0.004404973357016018
+large,main_regprice,GBM,factor,HAZF_LIGHTNING,South Atlantic,25,0.002841918294848944
+large,main_regprice,GBM,factor,POP_DENSITY_SQKM,South Atlantic,25,0.04976198934280636
+large,main_regprice,GBM,factor,POP_GROWTH_2020_23,South Atlantic,25,0.00018472468916514996
+large,main_regprice,GBM,factor,RUCC_2023,South Atlantic,25,0.023417406749555926
+large,main_regprice,GBM,factor,EDU_BACHELORS_PCT,South Atlantic,25,0.0170799289520426
+large,main_regprice,GBM,factor,UNEMP_RATE_2023,South Atlantic,25,0.0021172291296624344
+large,main_regprice,GBM,factor,MED_HH_INCOME_2022,South Atlantic,25,-0.002529307282415649
+large,main_regprice,GBM,factor,POP_WITHIN_100KM,South Atlantic,25,0.010500888099467098
+large,main_regprice,GBM,factor,TAX_DC_INCENTIVE,South Atlantic,25,5.683836589689406e-05
+large,main_regprice,GBM,factor,TAX_NO_SALES_TAX,South Atlantic,25,-0.00045470692717588526
+large,main_regprice,GBM,factor,AREA_SQKM,South Atlantic,25,0.0064369449378330005
+large,main_regprice,GBM,factor,LAND_RES_MISSING,South Atlantic,25,0.0014635879218472202
+large,main_regprice,GBM,factor,ELEC_RETAIL_CHOICE,South Atlantic,25,0.0
+large,main_regprice,GBM,group,Electricity,South Atlantic,25,0.00106571936056834
+large,main_regprice,GBM,group,Grid,South Atlantic,25,0.004490230905861425
+large,main_regprice,GBM,group,Water,South Atlantic,25,-0.00986145648312613
+large,main_regprice,GBM,group,Hazards,South Atlantic,25,-0.012902309058614624
+large,main_regprice,GBM,group,Land,South Atlantic,25,0.00952042628774421
+large,main_regprice,GBM,group,Climate,South Atlantic,25,-0.009321492007104793
+large,main_regprice,GBM,group,People,South Atlantic,25,0.2100461811722912
+large,main_regprice,GBM,group,Tax,South Atlantic,25,-8.525754884547432e-05
+large,main_regprice,GBM,group,Control,South Atlantic,25,0.0035808170515096993
+large,main_regprice,GBM,factor,ELEC_IND_PRICE_CKWH,West North Central,14,0.004068117313150377
+large,main_regprice,GBM,factor,GRID_GEN_MW_50KM,West North Central,14,0.011849574266792806
+large,main_regprice,GBM,factor,GRID_HV_PLANTS_50KM,West North Central,14,-0.00674077578051091
+large,main_regprice,GBM,factor,GRID_DIST_345KV_KM,West North Central,14,0.012890255439924326
+large,main_regprice,GBM,factor,WATER_STRESS,West North Central,14,-0.0003784295175023766
+large,main_regprice,GBM,factor,WATER_IAV,West North Central,14,-0.011849574266792872
+large,main_regprice,GBM,factor,WATER_SEV,West North Central,14,-0.00028382213812678804
+large,main_regprice,GBM,factor,WATER_GW_DECLINE,West North Central,14,-0.0025307473982970397
+large,main_regprice,GBM,factor,WATER_DROUGHT,West North Central,14,0.0012771996215704463
+large,main_regprice,GBM,factor,FLOOD_RIVERINE,West North Central,14,-0.0032876064333018594
+large,main_regprice,GBM,factor,FLOOD_COASTAL,West North Central,14,0.0
+large,main_regprice,GBM,factor,LAND_AG_VALUE_ACRE,West North Central,14,-0.003595080416272456
+large,main_regprice,GBM,factor,LAND_FARM_SHARE_PCT,West North Central,14,-0.003973509933774854
+large,main_regprice,GBM,factor,LAND_RES_VALUE_ACRE,West North Central,14,0.026584673604541108
+large,main_regprice,GBM,factor,CLIMATE_CDD_ANNUAL,West North Central,14,0.003405865657521234
+large,main_regprice,GBM,factor,HAZF_EARTHQUAKE,West North Central,14,-0.006504257332071916
+large,main_regprice,GBM,factor,HAZF_HURRICANE,West North Central,14,0.0034768211920530147
+large,main_regprice,GBM,factor,HAZF_TORNADO,West North Central,14,-0.00047303689687794304
+large,main_regprice,GBM,factor,HAZF_WILDFIRE,West North Central,14,0.006764427625354741
+large,main_regprice,GBM,factor,HAZF_HAIL,West North Central,14,-0.00281456953642385
+large,main_regprice,GBM,factor,HAZF_ICE_STORM,West North Central,14,0.004162724692526032
+large,main_regprice,GBM,factor,HAZF_HEAT_WAVE,West North Central,14,-0.00146641438032169
+large,main_regprice,GBM,factor,HAZF_STRONG_WIND,West North Central,14,0.0027672658467360555
+large,main_regprice,GBM,factor,HAZF_LIGHTNING,West North Central,14,0.002412488174077576
+large,main_regprice,GBM,factor,POP_DENSITY_SQKM,West North Central,14,0.06180227057710501
+large,main_regprice,GBM,factor,POP_GROWTH_2020_23,West North Central,14,-0.009342478713339708
+large,main_regprice,GBM,factor,RUCC_2023,West North Central,14,0.11182592242194889
+large,main_regprice,GBM,factor,EDU_BACHELORS_PCT,West North Central,14,0.008845789971617756
+large,main_regprice,GBM,factor,UNEMP_RATE_2023,West North Central,14,-0.015491958372753033
+large,main_regprice,GBM,factor,MED_HH_INCOME_2022,West North Central,14,0.014380321665089891
+large,main_regprice,GBM,factor,POP_WITHIN_100KM,West North Central,14,-2.3651844843897153e-05
+large,main_regprice,GBM,factor,TAX_DC_INCENTIVE,West North Central,14,0.0
+large,main_regprice,GBM,factor,TAX_NO_SALES_TAX,West North Central,14,0.0
+large,main_regprice,GBM,factor,AREA_SQKM,West North Central,14,0.049124881740775804
+large,main_regprice,GBM,factor,LAND_RES_MISSING,West North Central,14,0.0
+large,main_regprice,GBM,factor,ELEC_RETAIL_CHOICE,West North Central,14,0.0
+large,main_regprice,GBM,group,Electricity,West North Central,14,0.006196783349101254
+large,main_regprice,GBM,group,Grid,West North Central,14,0.028595080416272435
+large,main_regprice,GBM,group,Water,West North Central,14,-0.019962157048249773
+large,main_regprice,GBM,group,Hazards,West North Central,14,0.016296121097445604
+large,main_regprice,GBM,group,Land,West North Central,14,0.024314096499526917
+large,main_regprice,GBM,group,Climate,West North Central,14,0.003547776726584684
+large,main_regprice,GBM,group,People,West North Central,14,0.22845316934720908
+large,main_regprice,GBM,group,Tax,West North Central,14,0.0
+large,main_regprice,GBM,group,Control,West North Central,14,0.04810785241248816
+large,main_regprice,GBM,factor,ELEC_IND_PRICE_CKWH,West South Central,19,-0.010619675574746235
+large,main_regprice,GBM,factor,GRID_GEN_MW_50KM,West South Central,19,0.022126269109580977
+large,main_regprice,GBM,factor,GRID_HV_PLANTS_50KM,West South Central,19,-0.006908624110164641
+large,main_regprice,GBM,factor,GRID_DIST_345KV_KM,West South Central,19,0.008495740459796841
+large,main_regprice,GBM,factor,WATER_STRESS,West South Central,19,-0.007842221962889528
+large,main_regprice,GBM,factor,WATER_IAV,West South Central,19,-0.001470416618041881
+large,main_regprice,GBM,factor,WATER_SEV,West South Central,19,-0.009149258956704421
+large,main_regprice,GBM,factor,WATER_GW_DECLINE,West South Central,19,7.001983895431607e-05
+large,main_regprice,GBM,factor,WATER_DROUGHT,West South Central,19,-0.00014003967790880977
+large,main_regprice,GBM,factor,FLOOD_RIVERINE,West South Central,19,0.0016804761349048293
+large,main_regprice,GBM,factor,FLOOD_COASTAL,West South Central,19,-0.0021939549539036875
+large,main_regprice,GBM,factor,LAND_AG_VALUE_ACRE,West South Central,19,-0.0019838954370405616
+large,main_regprice,GBM,factor,LAND_FARM_SHARE_PCT,West South Central,19,0.001166997315906082
+large,main_regprice,GBM,factor,LAND_RES_VALUE_ACRE,West South Central,19,-0.006978643949119001
+large,main_regprice,GBM,factor,CLIMATE_CDD_ANNUAL,West South Central,19,-0.002380674524448656
+large,main_regprice,GBM,factor,HAZF_EARTHQUAKE,West South Central,19,-0.0014937565643599493
+large,main_regprice,GBM,factor,HAZF_HURRICANE,West South Central,19,0.00802894153343443
+large,main_regprice,GBM,factor,HAZF_TORNADO,West South Central,19,-0.0022873147391761607
+large,main_regprice,GBM,factor,HAZF_WILDFIRE,West South Central,19,0.0013070369938148253
+large,main_regprice,GBM,factor,HAZF_HAIL,West South Central,19,-0.0008869179600887511
+large,main_regprice,GBM,factor,HAZF_ICE_STORM,West South Central,19,-0.0002567394094994624
+large,main_regprice,GBM,factor,HAZF_HEAT_WAVE,West South Central,19,-0.006301785505893398
+large,main_regprice,GBM,factor,HAZF_STRONG_WIND,West South Central,19,0.00039677908740805013
+large,main_regprice,GBM,factor,HAZF_LIGHTNING,West South Central,19,-0.0016571361885868053
+large,main_regprice,GBM,factor,POP_DENSITY_SQKM,West South Central,19,0.0030575329676741482
+large,main_regprice,GBM,factor,POP_GROWTH_2020_23,West South Central,19,0.0020772552223129017
+large,main_regprice,GBM,factor,RUCC_2023,West South Central,19,0.00338429221612786
+large,main_regprice,GBM,factor,EDU_BACHELORS_PCT,West South Central,19,-0.012790290582331743
+large,main_regprice,GBM,factor,UNEMP_RATE_2023,West South Central,19,0.004434589800443378
+large,main_regprice,GBM,factor,MED_HH_INCOME_2022,West South Central,19,0.00919593884934058
+large,main_regprice,GBM,factor,POP_WITHIN_100KM,West South Central,19,0.004271210176216544
+large,main_regprice,GBM,factor,TAX_DC_INCENTIVE,West South Central,19,0.0
+large,main_regprice,GBM,factor,TAX_NO_SALES_TAX,West South Central,19,0.0
+large,main_regprice,GBM,factor,AREA_SQKM,West South Central,19,0.021682810129536635
+large,main_regprice,GBM,factor,LAND_RES_MISSING,West South Central,19,0.002987513128719743
+large,main_regprice,GBM,factor,ELEC_RETAIL_CHOICE,West South Central,19,0.0
+large,main_regprice,GBM,group,Electricity,West South Central,19,-0.012113432139106161
+large,main_regprice,GBM,group,Grid,West South Central,19,0.030178550589333563
+large,main_regprice,GBM,group,Water,West South Central,19,-0.013583848757147887
+large,main_regprice,GBM,group,Hazards,West South Central,19,0.015941183335278254
+large,main_regprice,GBM,group,Land,West South Central,19,0.005088108297350846
+large,main_regprice,GBM,group,Climate,West South Central,19,-0.002497374256039264
+large,main_regprice,GBM,group,People,West South Central,19,0.11242852141440066
+large,main_regprice,GBM,group,Tax,West South Central,19,0.0
+large,main_regprice,GBM,group,Control,West South Central,19,0.02926829268292679
