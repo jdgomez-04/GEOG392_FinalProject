@@ -10,7 +10,7 @@ These are the exact files used to build the database. A rebuild from them matche
 | `aqueduct/` | `aqueduct40_us.gpkg` | WRI Aqueduct 4.0, CC BY 4.0 ([zip](https://files.wri.org/aqueduct/aqueduct-4-0-water-risk-data.zip)). A US-only extract of `Aq40_Y2023D07M05.gdb` with the same results |
 | `land/` | `NASSAgCensusDownload2022_175maps_Links.xlsx` | USDA NASS 2022 Census of Agriculture ([xlsx](https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Ag_Census_Web_Maps/Data_download/NASSAgCensusDownload2022_175maps_Links.xlsx)) |
 | `land/` | `Land-Prices_2024_20_June.xlsx` | FHFA WP 19-01 land prices, June 2024 ([xlsx](https://www.fhfa.gov/document/land-prices_2024_20_june.xlsx)) |
-| `noaa/` | `climdiv-norm-cddccy-v1.0.0-20261105.txt` | NOAA nClimDiv county cooling degree day normals 1991–2020 ([folder](https://www.ncei.noaa.gov/pub/data/cirs/climdiv/)) |
+| `noaa/` | `climdiv-norm-cddccy-v1.0.0-20261105.txt` | NOAA nClimDiv county cooling degree day normals 1991 to 2020 ([folder](https://www.ncei.noaa.gov/pub/data/cirs/climdiv/)) |
 | `nri/` | `NRI_Table_Counties.csv` | FEMA National Risk Index v1.20, Dec 2025 ([zip](https://www.fema.gov/about/reports-and-data/openfema/nri/v120/NRI_Table_Counties.zip)) |
 | `ers/` | `PopulationEstimates.xlsx`, `Education2023.xlsx`, `Unemployment2023.xlsx` | USDA ERS County-Level Data Sets ([page](https://www.ers.usda.gov/data-products/county-level-data-sets/county-level-data-sets-download-data)) |
 | `peeringdb/` | `us_ix_facilities.csv` | PeeringDB, Nov 11 2026: run `python scripts/fetch_peeringdb.py` on the [CAIDA snapshot](https://publicdata.caida.org/datasets/peeringdb/2026/11/peeringdb_2_dump_2026_11_11.json) |

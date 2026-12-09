@@ -145,7 +145,7 @@ def build_datacenters(atlas, out):
     The atlas maps one facility up to three times (campus, building, point), and features on a
     county line appear twice. Each facility is counted once: every campus, buildings not inside
     a campus, and points not inside either. Footprints under 2,000 sq ft (container units,
-    server rooms) are dropped. Large = footprint >= 250,000 sq ft (hyperscale scale).
+    server rooms) are dropped. Large = footprint >= 250,000 sq ft (hyperscale size).
     """
     MIN_SQFT, LARGE_SQFT = 2000, 250_000
 
@@ -215,7 +215,7 @@ def build_electricity(raw, out):
       sales are dropped so a tiny co-op can't set a county's price.
     - County price = average over the bundled utilities serving the county (Service Territory
       file), weighted by each utility's industrial sales in the state.
-    - No bundled utility -> state average (ELEC_PRICE_SOURCE says which).
+    - Counties with no bundled utility get the state average (ELEC_PRICE_SOURCE says which).
     """
     # Retail-choice states: most load buys from competitive suppliers, so bundled utilities
     # cover only part of the market. Flagged so the analysis can test the effect.
@@ -308,7 +308,7 @@ def build_grid(raw, out):
       GRID_GEN_MW_50KM        operating capacity (MW) within 50 km
       GRID_HV_PLANTS_50KM     plants connected at >= 230 kV within 50 km
       GRID_DIST_345KV_KM      km to the nearest plant connected at >= 345 kV
-      GRID_PROPOSED_MW_50KM   proposed capacity within 50 km (partly built *for* data
+      GRID_PROPOSED_MW_50KM   proposed capacity within 50 km (partly built to serve data
                               centers, so treated as an outcome and left out of the main model)
     """
     pl = pd.read_excel(f"{raw}/2___Plant_Y2025.xlsx", "Plant", header=1)
@@ -523,7 +523,7 @@ def build_hazards(raw, out):
     rows = pd.concat([b.merge(n, on="FIPS", how="left"), n[n["FIPS"].str.startswith("091")]])
     filled = fill_ct(rows, new).drop_duplicates("FIPS").drop(columns="CT_FILLED")
     res = b.merge(filled, on="FIPS", how="left")
-    # A blank per-hazard value in a scored county means the hazard doesn't occur there -> 0
+    # In a scored county, a blank hazard value means the hazard doesn't occur there, so use 0
     hz = [f"HAZ_{v}" for v in HZ.values()] + [f"HAZF_{v}" for v in HZ.values()]
     scored = res["HAZ_RISK_SCORE"].notna()
     res.loc[scored, hz] = res.loc[scored, hz].fillna(0)
